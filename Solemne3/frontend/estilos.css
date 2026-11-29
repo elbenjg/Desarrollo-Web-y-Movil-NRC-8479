@@ -211,3 +211,12 @@ body {
 .footer-text { color: var(--mocha); }
 .footer-line { border-top: 2px solid white; opacity: 1; margin: 15px 0 10px 0; }
 footer a.footer-text { text-decoration: none; }
+
+@media (max-width: 576px) {
+    .tabla-movil thead { display: none; }
+    .tabla-movil, .tabla-movil tbody, .tabla-movil tr { display: block; width: 100%; }
+    .tabla-movil tr { border: 1px solid #dee2e6; border-radius: 10px; margin-bottom: 0.75rem; padding: 0.35rem 0.75rem; background: #fff; }
+    .tabla-movil td { display: flex; justify-content: space-between; align-items: center; gap: 0.75rem; border: 0; padding: 0.3rem 0; text-align: right; }
+    .tabla-movil td::before { content: attr(data-etiqueta); font-weight: 600; text-align: left; }
+    .tabla-movil td input[type=number] { max-width: 8rem; }
+}

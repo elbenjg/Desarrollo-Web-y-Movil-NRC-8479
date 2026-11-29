@@ -61,6 +61,7 @@ CAMPOS_PUBLICOS = {
     "imagen": 1,
     "descripcion": 1,
     "disponible": 1,
+    "agotado": {"$lte": ["$stock", 0]},
 }
 
 

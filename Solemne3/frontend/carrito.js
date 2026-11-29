@@ -1,3 +1,6 @@
+// Carrito de compras guardado en el navegador; el precio y el total definitivos los calcula el servidor al crear el pedido.
+const MAX_POR_PRODUCTO = 50;
+
 function mostrarAvisoFlotante(texto) {
     let aviso = document.getElementById("aviso-flotante");
     if (!aviso) {
@@ -39,6 +42,10 @@ function agregarAlCarrito(idProducto, cantidad = 1) {
     const carrito = obtenerCarrito();
     const item = carrito.find(i => i.id === Number(idProducto));
     if (item) {
+        if (item.cantidad + cantidad > MAX_POR_PRODUCTO) {
+            mostrarAvisoFlotante(`Puedes pedir hasta ${MAX_POR_PRODUCTO} unidades de un producto.`);
+            return;
+        }
         item.cantidad += cantidad;
     } else {
         carrito.push({ id: Number(idProducto), cantidad: cantidad });
@@ -51,19 +58,20 @@ function quitarDelCarrito(idProducto) {
     let carrito = obtenerCarrito();
     carrito = carrito.filter(i => i.id !== Number(idProducto));
     guardarCarrito(carrito);
-    if (document.getElementById("contenedor-carrito")) renderizarCarrito();
+    if (document.getElementById("contenedor-carrito")) renderizarCarrito(false);
 }
 
 function cambiarCantidadCarrito(idProducto, cantidad) {
     const carrito = obtenerCarrito();
     const item = carrito.find(i => i.id === Number(idProducto));
     if (!item) return;
-    item.cantidad = Math.max(1, Number(cantidad) || 1);
+    const pedida = Math.max(1, Number(cantidad) || 1);
+    item.cantidad = Math.min(MAX_POR_PRODUCTO, pedida);
+    if (pedida > MAX_POR_PRODUCTO) mostrarAvisoFlotante(`Puedes pedir hasta ${MAX_POR_PRODUCTO} unidades de un producto.`);
     guardarCarrito(carrito);
-    if (document.getElementById("contenedor-carrito")) renderizarCarrito();
+    if (document.getElementById("contenedor-carrito")) renderizarCarrito(false);
 }
 
-/** Une el carrito (id + cantidad) con los datos del producto. */
 function obtenerCarritoDetallado() {
     return obtenerCarrito()
         .map(item => {
@@ -92,4 +100,8 @@ function actualizarBadgeCarrito() {
     const total = contarItemsCarrito();
     badge.textContent = total;
     badge.style.display = total > 0 ? "inline-block" : "none";
+}
+
+function vaciarCarrito() {
+    guardarCarrito([]);
 }

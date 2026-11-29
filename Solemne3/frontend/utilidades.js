@@ -55,3 +55,49 @@ function limpiarError(idInput, idError) {
     if (input) input.classList.remove("is-invalid");
     if (error) error.classList.remove("mostrar");
 }
+function crearElemento(etiqueta, clase, texto) {
+    const elemento = document.createElement(etiqueta);
+    if (clase) elemento.className = clase;
+    if (texto !== undefined && texto !== null) elemento.textContent = texto;
+    return elemento;
+}
+
+function formatoFecha(iso) {
+    return iso ? new Date(iso).toLocaleString("es-CL") : "";
+}
+
+function mostrarAlerta(alerta, tipo, texto) {
+    alerta.className = `alert alert-${tipo}`;
+    alerta.textContent = texto;
+}
+
+function alertaDeError(alerta, prefijo, error) {
+    mostrarAlerta(alerta, "danger", `${prefijo}${error.message} (ref. ${error.correlacion})`);
+}
+
+function celdaTabla(contenido) {
+    const celda = document.createElement("td");
+    if (contenido instanceof Node) celda.append(contenido);
+    else celda.textContent = contenido ?? "";
+    return celda;
+}
+
+function botonAccion(texto, clase, alHacerClic) {
+    const boton = crearElemento("button", `btn btn-sm ${clase} me-1 mb-1`, texto);
+    boton.type = "button";
+    boton.addEventListener("click", alHacerClic);
+    return boton;
+}
+
+function etiquetarTablasMoviles() {
+    document.querySelectorAll("table.tabla-movil").forEach((tabla) => {
+        const etiquetar = () => {
+            const titulos = [...tabla.querySelectorAll("thead th")].map((th) => th.textContent.trim());
+            tabla.querySelectorAll("tbody tr").forEach((fila) => {
+                [...fila.children].forEach((celda, i) => { celda.dataset.etiqueta = titulos[i] || ""; });
+            });
+        };
+        etiquetar();
+        new MutationObserver(etiquetar).observe(tabla, { childList: true, subtree: true });
+    });
+}

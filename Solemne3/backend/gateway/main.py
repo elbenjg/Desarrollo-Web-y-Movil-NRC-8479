@@ -310,7 +310,7 @@ async def eventos_despacho(request: Request, secretos: dict):
             pb.SeguirRequest(desde_seq=desde), metadata=metadata, timeout=SSE_DURACION_S
         )
         try:
-            yield "retry: 3000\n\n"
+            yield f"id: {desde}\nretry: 3000\n\n"
             async for ev in stream:
                 datos = {
                     "order_id": ev.order_id,
