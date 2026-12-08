@@ -1,0 +1,14 @@
+2026-11-27 02:59:17,278 gateway cid=61c2ed3a-108a-4a52-a613-6599f87770e7 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-27 02:59:17,315 auth cid=61c2ed3a-108a-4a52-a613-6599f87770e7 POST /login -> 200 (35.2 ms)
+2026-11-27 02:59:17,315 auth cid=61c2ed3a-108a-4a52-a613-6599f87770e7 login correcto: sesión creada para user_id=CLI-ANA roles=cliente
+2026-11-27 02:59:17,316 gateway cid=61c2ed3a-108a-4a52-a613-6599f87770e7 POST /api/v1/auth/login -> 200 (38.8 ms)
+2026-11-27 02:59:17,397 auth cid=b4794813-0700-4803-bcf8-51ab576745f3 POST /introspect -> 200 (2.0 ms)
+2026-11-27 02:59:17,397 auth cid=b4794813-0700-4803-bcf8-51ab576745f3 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:59:17,398 gateway cid=b4794813-0700-4803-bcf8-51ab576745f3 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:59:17,398 gateway cid=b4794813-0700-4803-bcf8-51ab576745f3 S11 permitido (cliente), enrutado a clients GET /clients/me
+2026-11-27 02:59:17,401 clients cid=b4794813-0700-4803-bcf8-51ab576745f3 GET /clients/me -> 200 (2.0 ms)
+2026-11-27 02:59:17,402 gateway cid=b4794813-0700-4803-bcf8-51ab576745f3 GET /api/v1/clients/me -> 200 (8.7 ms)
+2026-11-27 02:59:17,461 auth cid=ad6fc930-f8a3-42dc-8ae6-1ef3aca37ac9 POST /introspect -> 200 (2.1 ms)
+2026-11-27 02:59:17,461 auth cid=ad6fc930-f8a3-42dc-8ae6-1ef3aca37ac9 introspect: token sin sesión, inactivo
+2026-11-27 02:59:17,462 gateway cid=ad6fc930-f8a3-42dc-8ae6-1ef3aca37ac9 Auth Service: token inválido o expirado
+2026-11-27 02:59:17,462 gateway cid=ad6fc930-f8a3-42dc-8ae6-1ef3aca37ac9 PUT /api/v1/clients/me -> 401 (5.0 ms)

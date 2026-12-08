@@ -1,0 +1,29 @@
+[
+  {
+    "hora": "2026-11-26T23:56:49-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "cid": "fe5f80a4-57f1-4307-bf0a-0f15391fe783",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:56:49-03:00",
+    "metodo": "GET",
+    "ruta": "/clients/me",
+    "estado": 200,
+    "cid": "acac287b-e8ce-4b2c-91c8-76d75b9b9809",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:56:49-03:00",
+    "metodo": "PUT",
+    "ruta": "/clients/me",
+    "estado": 401,
+    "cid": "31427c19-3327-4b82-855c-10464c3673bc",
+    "cuerpo_solicitud": "{\"nombreCompleto\":\"Ana Pérez Soto\",\"telefono\":\"+56 9 1111 2222\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  }
+]

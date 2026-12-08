@@ -1,0 +1,47 @@
+[
+  {
+    "hora": "2026-11-26T23:35:44-03:00",
+    "metodo": "GET",
+    "ruta": "/clients/me",
+    "estado": 200,
+    "cid": "3a4126f0-dc41-4c8f-a153-c1ade7a56826",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:35:44-03:00",
+    "metodo": "PUT",
+    "ruta": "/clients/me",
+    "estado": 200,
+    "cid": "e77f22c7-345b-4692-8e2d-699bc01cca9d",
+    "cuerpo_solicitud": "{\"nombreCompleto\":\"Ana Pérez Soto\",\"telefono\":\"+56 9 1111 2222\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:35:44-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/logout",
+    "estado": 200,
+    "cid": "5b2d508d-0c5f-4501-a00e-6d833df146cd",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:35:44-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "cid": "69244f23-e011-42a9-ac42-bbec7ea955b5",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:35:44-03:00",
+    "metodo": "GET",
+    "ruta": "/clients/me",
+    "estado": 200,
+    "cid": "bd2e874e-e58c-4ce4-9510-9fee58245c42",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"user_id\":\"CLI-ANA\",\"run\":\"11111111-1\",\"nombreCompleto\":\"Ana Pérez Soto\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"ana@correo.cl\",\"telefono\":\"+56 9 1111 2222\",\"email_verificado\":true,\"activo\":true}"
+  }
+]

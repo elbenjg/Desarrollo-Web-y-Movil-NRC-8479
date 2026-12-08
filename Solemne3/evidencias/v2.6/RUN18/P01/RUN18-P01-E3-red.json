@@ -1,0 +1,38 @@
+[
+  {
+    "hora": "2026-11-28T14:58:39-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "cid": "9249bd78-f247-427f-89b1-9cd77cb6f316",
+    "cuerpo_solicitud": "{\"email\":\"admin@frionatural.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-28T14:58:39-03:00",
+    "metodo": "GET",
+    "ruta": "/products",
+    "estado": 200,
+    "cid": "79a55537-bf5c-4065-adb3-2befc999d9b0",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-28T14:58:39-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/logout",
+    "estado": 200,
+    "cid": "d14230b1-a20c-40dd-9950-36c82c7bc7b8",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-28T14:58:40-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "cid": "66faf276-0d08-4f6c-9f81-657f72759c5f",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  }
+]

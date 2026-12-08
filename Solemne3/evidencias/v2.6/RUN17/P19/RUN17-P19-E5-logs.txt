@@ -1,0 +1,12 @@
+2026-11-28 17:58:15,669 gateway cid=544b0f30-429b-4eee-8e3e-749483fa97d3 S09 permitido (anonimo), enrutado a clients POST /clients
+2026-11-28 17:58:15,726 auth cid=544b0f30-429b-4eee-8e3e-749483fa97d3 POST /users -> 201 (32.8 ms)
+2026-11-28 17:58:15,740 clients cid=544b0f30-429b-4eee-8e3e-749483fa97d3 POST /clients -> 201 (58.2 ms)
+2026-11-28 17:58:15,742 gateway cid=544b0f30-429b-4eee-8e3e-749483fa97d3 POST /api/v1/clients -> 201 (72.9 ms)
+2026-11-28 17:58:15,833 gateway cid=29bf86a1-d307-41a4-8bc0-f4662600fbea S10 permitido (anonimo), enrutado a clients POST /clients/verify-email
+2026-11-28 17:58:15,839 auth cid=29bf86a1-d307-41a4-8bc0-f4662600fbea POST /internal/users/CLI-1529AD57/verify -> 200 (1.8 ms)
+2026-11-28 17:58:15,841 clients cid=29bf86a1-d307-41a4-8bc0-f4662600fbea POST /clients/verify-email -> 200 (6.9 ms)
+2026-11-28 17:58:15,842 gateway cid=29bf86a1-d307-41a4-8bc0-f4662600fbea POST /api/v1/clients/verify-email -> 200 (9.7 ms)
+2026-11-28 17:58:16,336 gateway cid=f8d683cb-5aa8-45e1-a6c7-b6cfe83b73e8 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-28 17:58:16,372 auth cid=f8d683cb-5aa8-45e1-a6c7-b6cfe83b73e8 login correcto: sesión creada para user_id=CLI-1529AD57 roles=cliente
+2026-11-28 17:58:16,373 auth cid=f8d683cb-5aa8-45e1-a6c7-b6cfe83b73e8 POST /login -> 200 (35.3 ms)
+2026-11-28 17:58:16,374 gateway cid=f8d683cb-5aa8-45e1-a6c7-b6cfe83b73e8 POST /api/v1/auth/login -> 200 (38.2 ms)

@@ -168,6 +168,7 @@ def test_catalogo_anonimo_solo_campos_publicos():
         "imagen",
         "descripcion",
         "disponible",
+        "agotado",
     }
 
 
@@ -212,6 +213,12 @@ def test_admin_ve_stock_y_mantiene_productos():
         json={"disponible": False},
     )
     assert r.status_code == 200 and r.json()["disponible"] is False
+    r = http.patch(
+        f"{GW}/products/{pid}/availability",
+        headers=h(ADMIN),
+        json={"disponible": True, "stock": 0},
+    )
+    assert r.status_code == 200 and http.get(f"{GW}/products/{pid}").json()["agotado"] is True
     assert http.delete(f"{GW}/products/{pid}", headers=h(ADMIN)).status_code == 204
     assert http.get(f"{GW}/products/{pid}").status_code == 404
 

@@ -1,0 +1,56 @@
+[
+  {
+    "hora": "2026-11-27T00:07:25-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "26d0bf0d-d894-4a14-9d02-36c175485d09",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":5,\"pedidos\":[{\"id\":\"PED-000006\",\"estado\":\"PAGADO\",\"items\":[{\"product_id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"precio_unitario\":7900,\"cantidad\":1,\"subtotal\":7900}],\"total\":7900,\"creado\":\"2026-11-27T03:07:23.275000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:07:23.275000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:07:24.047000+00:00\",\"por\":\"payments\"}],\"motivo_anulacion\":null,\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000005\",\"estado\":\"EN_PREPARACION\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:07:15.589000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:07:15.589000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:07:16.337000+00:00\",\"por\":\"payments\"},{\"estado\":\"EN_PREPARACION\",\"fecha\":\"2026-11-27T03:07:17.769000+00:00\",\"por\":\"USR-DESPACHO\"}],\"motivo_anulacion\":null,\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000004\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":1,\"subtotal\":6500}],\"total\":6500,\"creado\":\"2026-11-27T03:07:01.186000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:07:01.186000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":2,\"subtotal\":13000}],\"total\":13000,\"creado\":\"2026-11-27T03:06:59.906000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:06:59.906000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"ANULADO\",\"fecha\":\"2026-11-27T03:07:00.219000+00:00\",\"por\":\"CLI-ANA\",\"motivo\":\"Me equivoqué de sabor\"}],\"motivo_anulacion\":\"Me equivoqué de sabor\",\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"total\":12200,\"creado\":\"2026-11-27T03:06:38.919000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:06:38.919000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:06:43.169000+00:00\",\"por\":\"payments\"}],\"motivo_anulacion\":null,\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-27T00:07:25-03:00",
+    "metodo": "POST",
+    "ruta": "/orders/PED-000001/receipt",
+    "estado": 201,
+    "cid": "221a67e8-027a-4fde-92cf-c6bf9773d99e",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"numero\":1,\"order_id\":\"PED-000001\",\"user_id\":\"CLI-ANA\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"neto\":10252,\"iva\":1948,\"total\":12200,\"fecha\":\"2026-11-27T03:07:25.375968+00:00\",\"emitida_por\":\"USR-CAJERO\",\"enviada\":true}"
+  },
+  {
+    "hora": "2026-11-27T00:07:25-03:00",
+    "metodo": "POST",
+    "ruta": "/orders/PED-000001/receipt",
+    "estado": 201,
+    "cid": "71578c0a-f5e2-41b7-9497-197d71f98a33",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"numero\":1,\"order_id\":\"PED-000001\",\"user_id\":\"CLI-ANA\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"neto\":10252,\"iva\":1948,\"total\":12200,\"fecha\":\"2026-11-27T03:07:25.375000+00:00\",\"emitida_por\":\"USR-CAJERO\",\"enviada\":true}"
+  },
+  {
+    "hora": "2026-11-27T00:07:26-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "c7c83b84-6556-4bc8-bbd9-d0ee2bc10110",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "{\"data\":{\"pedidos\":{\"total\":5,\"pedidos\":[{\"id\":\"PED-000006\",\"estado\":\"PAGADO\",\"total\":7900,\"creado\":\"2026-11-27T03:07:23.275000+00:00\"},{\"id\":\"PED-000005\",\"estado\":\"EN_PREPARACION\",\"total\":3800,\"creado\":\"2026-11-27T03:07:15.589000+00:00\"},{\"id\":\"PED-000004\",\"estado\":\"PENDIENTE_PAGO\",\"total\":6500,\"creado\":\"2026-11-27T03:07:01.186000+00:00\"},{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"total\":13000,\"creado\":\"2026-11-27T03:06:59.906000+00:00\"},{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T03:06:38.919000+00:00\"}]}}}\n"
+  },
+  {
+    "hora": "2026-11-27T00:07:26-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "2c650895-472e-458c-87c0-5ce2dbcea06a",
+    "cuerpo_solicitud": "{\"query\":\"query($id: ID!) {\\n  resumenPedido(id: $id) {\\n    id estado total creado motivoAnulacion\\n    items { nombre cantidad subtotal producto { categoria disponible } }\\n    pagos { estado metodo monto }\\n    envio { direccion comuna provincia region }\\n  }\\n}\",\"variables\":{\"id\":\"PED-000001\"}}",
+    "cuerpo_respuesta": "{\"data\":{\"resumenPedido\":{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T03:06:38.919000+00:00\",\"motivoAnulacion\":null,\"items\":[{\"nombre\":\"Cono Vainilla Crunch\",\"cantidad\":2,\"subtotal\":7000,\"producto\":{\"categoria\":\"Conos Clásicos\",\"disponible\":true}},{\"nombre\":\"Copa Frutos Rojos\",\"cantidad\":1,\"subtotal\":5200,\"producto\":{\"categoria\":\"Especialidades\",\"disponible\":true}}],\"pagos\":[{\"estado\":\"APROBADO\",\"metodo\":\"Webpay\",\"monto\":12200}],\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}}}\n"
+  },
+  {
+    "hora": "2026-11-27T00:07:26-03:00",
+    "metodo": "GET",
+    "ruta": "/orders/PED-000001/receipt",
+    "estado": 200,
+    "cid": "57130f3d-a763-449e-b659-095e345ea366",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"numero\":1,\"order_id\":\"PED-000001\",\"user_id\":\"CLI-ANA\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"neto\":10252,\"iva\":1948,\"total\":12200,\"fecha\":\"2026-11-27T03:07:25.375000+00:00\",\"emitida_por\":\"USR-CAJERO\",\"enviada\":true}"
+  }
+]

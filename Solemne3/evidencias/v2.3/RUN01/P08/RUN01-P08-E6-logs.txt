@@ -1,0 +1,31 @@
+2026-11-27 02:35:14,215 gateway cid=7a768fbe-541a-417f-b631-af5f550a1abc S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 02:35:14,217 inventory cid=7a768fbe-541a-417f-b631-af5f550a1abc secreto interno verificado
+2026-11-27 02:35:14,219 inventory cid=7a768fbe-541a-417f-b631-af5f550a1abc GET /products -> 200 (2.7 ms)
+2026-11-27 02:35:14,219 inventory cid=7a768fbe-541a-417f-b631-af5f550a1abc MongoDB fn_inventory.products find: filtro={'disponible': True} -> 7 productos
+2026-11-27 02:35:14,221 gateway cid=7a768fbe-541a-417f-b631-af5f550a1abc GET /api/v1/products -> 200 (6.0 ms)
+2026-11-27 02:35:14,502 gateway cid=aux-run01-p08-9fdbd428 S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 02:35:14,504 inventory cid=aux-run01-p08-9fdbd428 secreto interno verificado
+2026-11-27 02:35:14,506 inventory cid=aux-run01-p08-9fdbd428 GET /products -> 200 (2.4 ms)
+2026-11-27 02:35:14,506 inventory cid=aux-run01-p08-9fdbd428 MongoDB fn_inventory.products find: filtro={'disponible': True} -> 7 productos
+2026-11-27 02:35:14,507 gateway cid=aux-run01-p08-9fdbd428 GET /api/v1/products -> 200 (5.3 ms)
+2026-11-27 02:35:15,134 auth cid=aux-run01-p08-89967bd2 POST /introspect -> 200 (2.4 ms)
+2026-11-27 02:35:15,134 auth cid=aux-run01-p08-89967bd2 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:15,135 gateway cid=aux-run01-p08-89967bd2 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:15,135 gateway cid=aux-run01-p08-89967bd2 S05 permitido (admin/dueno), enrutado a inventory PATCH /products/6/availability
+2026-11-27 02:35:15,137 inventory cid=aux-run01-p08-89967bd2 secreto interno verificado
+2026-11-27 02:35:15,138 inventory cid=aux-run01-p08-89967bd2 MongoDB fn_inventory.products update_one: id=6 $set {'disponible': False} -> modificados=1
+2026-11-27 02:35:15,139 inventory cid=aux-run01-p08-89967bd2 PATCH /products/6/availability -> 200 (3.5 ms)
+2026-11-27 02:35:15,140 gateway cid=aux-run01-p08-89967bd2 PATCH /api/v1/products/6/availability -> 200 (10.1 ms)
+2026-11-27 02:35:15,158 gateway cid=80de125e-e941-4308-96fa-49d2f9dbc0d1 S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 02:35:15,160 inventory cid=80de125e-e941-4308-96fa-49d2f9dbc0d1 secreto interno verificado
+2026-11-27 02:35:15,161 inventory cid=80de125e-e941-4308-96fa-49d2f9dbc0d1 GET /products -> 200 (2.3 ms)
+2026-11-27 02:35:15,161 inventory cid=80de125e-e941-4308-96fa-49d2f9dbc0d1 MongoDB fn_inventory.products find: filtro={'disponible': True} -> 6 productos
+2026-11-27 02:35:15,163 gateway cid=80de125e-e941-4308-96fa-49d2f9dbc0d1 GET /api/v1/products -> 200 (5.4 ms)
+2026-11-27 02:35:15,809 auth cid=aux-run01-p08-103e5754 POST /introspect -> 200 (1.8 ms)
+2026-11-27 02:35:15,809 auth cid=aux-run01-p08-103e5754 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:15,810 gateway cid=aux-run01-p08-103e5754 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:15,810 gateway cid=aux-run01-p08-103e5754 S05 permitido (admin/dueno), enrutado a inventory PATCH /products/6/availability
+2026-11-27 02:35:15,812 inventory cid=aux-run01-p08-103e5754 secreto interno verificado
+2026-11-27 02:35:15,813 inventory cid=aux-run01-p08-103e5754 MongoDB fn_inventory.products update_one: id=6 $set {'disponible': True} -> modificados=1
+2026-11-27 02:35:15,814 inventory cid=aux-run01-p08-103e5754 PATCH /products/6/availability -> 200 (2.9 ms)
+2026-11-27 02:35:15,815 gateway cid=aux-run01-p08-103e5754 PATCH /api/v1/products/6/availability -> 200 (9.4 ms)

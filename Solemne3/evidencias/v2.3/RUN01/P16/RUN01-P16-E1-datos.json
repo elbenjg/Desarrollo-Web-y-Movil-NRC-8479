@@ -1,0 +1,7 @@
+{
+  "estado": 400,
+  "errores": [
+    "Consulta demasiado profunda (máximo 5)"
+  ],
+  "datos": null
+}

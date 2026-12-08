@@ -1,0 +1,27 @@
+{
+  "usuario": {
+    "user_id": "CLI-3FD4D746",
+    "email": "camila.run12.movil@correo.cl",
+    "roles": [
+      "cliente"
+    ],
+    "activo": true,
+    "email_verificado": true
+  },
+  "cliente": {
+    "nombreCompleto": "Camila Rojas",
+    "direccion": "Calle 1",
+    "comuna": "Maipú",
+    "provincia": "Santiago",
+    "region": "Metropolitana",
+    "fechaNacimiento": "2000-01-15",
+    "sexo": "Femenino",
+    "telefono": "+56 9 8765 4321",
+    "run": "20749062-8",
+    "correo": "camila.run12.movil@correo.cl",
+    "user_id": "CLI-3FD4D746",
+    "email_verificado": true,
+    "activo": true,
+    "creado": "2026-11-27 03:11:02.911000+00:00"
+  }
+}

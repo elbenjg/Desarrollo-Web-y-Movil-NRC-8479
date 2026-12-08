@@ -1,0 +1,41 @@
+{
+  "id": "PED-000001",
+  "estado": "PAGADO",
+  "items": [
+    {
+      "product_id": 1,
+      "nombre": "Cono Vainilla Crunch",
+      "precio_unitario": 3500,
+      "cantidad": 2,
+      "subtotal": 7000
+    },
+    {
+      "product_id": 3,
+      "nombre": "Copa Frutos Rojos",
+      "precio_unitario": 5200,
+      "cantidad": 1,
+      "subtotal": 5200
+    }
+  ],
+  "total": 12200,
+  "creado": "2026-11-27T02:27:42.332000+00:00",
+  "historial": [
+    {
+      "estado": "PENDIENTE_PAGO",
+      "fecha": "2026-11-27T02:27:42.332000+00:00",
+      "por": "CLI-ANA"
+    },
+    {
+      "estado": "PAGADO",
+      "fecha": "2026-11-27T02:28:00.139000+00:00",
+      "por": "payments"
+    }
+  ],
+  "motivo_anulacion": null,
+  "envio": {
+    "direccion": "Av. Pajaritos 1234",
+    "comuna": "Maipú",
+    "provincia": "Santiago",
+    "region": "Metropolitana"
+  }
+}

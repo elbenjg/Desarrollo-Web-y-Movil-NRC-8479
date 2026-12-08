@@ -1,0 +1,20 @@
+2026-11-28 17:59:16,826 auth cid=0db2b630-412c-4940-b514-74e0242ce311 POST /introspect -> 200 (2.6 ms)
+2026-11-28 17:59:16,826 auth cid=0db2b630-412c-4940-b514-74e0242ce311 introspect: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-28 17:59:16,827 gateway cid=0db2b630-412c-4940-b514-74e0242ce311 Auth Service: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-28 17:59:16,827 gateway cid=0db2b630-412c-4940-b514-74e0242ce311 S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-28 17:59:16,834 orders cid=0db2b630-412c-4940-b514-74e0242ce311 GET /orders -> 200 (3.1 ms)
+2026-11-28 17:59:16,836 gateway cid=0db2b630-412c-4940-b514-74e0242ce311 POST /api/v1/graphql -> 200 (14.5 ms)
+2026-11-28 17:59:17,385 auth cid=00e66e05-b52b-40a9-a169-f2abb24b43b4 POST /introspect -> 200 (2.4 ms)
+2026-11-28 17:59:17,385 auth cid=00e66e05-b52b-40a9-a169-f2abb24b43b4 introspect: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-28 17:59:17,387 gateway cid=00e66e05-b52b-40a9-a169-f2abb24b43b4 Auth Service: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-28 17:59:17,387 gateway cid=00e66e05-b52b-40a9-a169-f2abb24b43b4 S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-28 17:59:17,392 orders cid=00e66e05-b52b-40a9-a169-f2abb24b43b4 GET /orders/PED-000001 -> 404 (1.9 ms)
+2026-11-28 17:59:17,393 gateway cid=00e66e05-b52b-40a9-a169-f2abb24b43b4 POST /api/v1/graphql -> 200 (11.5 ms)
+2026-11-28 17:59:17,664 auth cid=aux-run18-p14-965e5880 POST /introspect -> 200 (2.0 ms)
+2026-11-28 17:59:17,664 auth cid=aux-run18-p14-965e5880 introspect: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-28 17:59:17,665 gateway cid=aux-run18-p14-965e5880 Auth Service: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-28 17:59:17,665 gateway cid=aux-run18-p14-965e5880 S20 permitido (sesion), enrutado a orders GET /orders/PED-000001
+2026-11-28 17:59:17,668 orders cid=aux-run18-p14-965e5880 GET /orders/PED-000001 -> 404 (1.7 ms)
+2026-11-28 17:59:17,670 gateway cid=aux-run18-p14-965e5880 GET /api/v1/orders/PED-000001 -> 404 (9.3 ms)
+cid=00e66e05-b52b-40a9-a169-f2abb24b43b4 POST / -> 200 (5 ms)
+cid=0db2b630-412c-4940-b514-74e0242ce311 POST / -> 200 (7 ms)

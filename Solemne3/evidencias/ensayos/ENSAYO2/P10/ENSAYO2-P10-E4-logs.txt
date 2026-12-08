@@ -1,0 +1,32 @@
+2026-11-27 02:31:58,586 auth cid=aux-ensayo2-p10-bb559269 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:31:58,587 auth cid=aux-ensayo2-p10-bb559269 POST /introspect -> 200 (1.9 ms)
+2026-11-27 02:31:58,588 gateway cid=aux-ensayo2-p10-bb559269 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:31:58,588 gateway cid=aux-ensayo2-p10-bb559269 S05 permitido (admin/dueno), enrutado a inventory PATCH /products/5/availability
+2026-11-27 02:31:58,589 inventory cid=aux-ensayo2-p10-bb559269 secreto interno verificado
+2026-11-27 02:31:58,591 inventory cid=aux-ensayo2-p10-bb559269 MongoDB fn_inventory.products update_one: id=5 $set {'disponible': True, 'stock': 3} -> modificados=1
+2026-11-27 02:31:58,592 inventory cid=aux-ensayo2-p10-bb559269 PATCH /products/5/availability -> 200 (3.4 ms)
+2026-11-27 02:31:58,593 gateway cid=aux-ensayo2-p10-bb559269 PATCH /api/v1/products/5/availability -> 200 (9.6 ms)
+2026-11-27 02:31:58,813 auth cid=710b21c7-dfd6-43f0-b1e7-ee76c3a648ec introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:31:58,814 auth cid=710b21c7-dfd6-43f0-b1e7-ee76c3a648ec POST /introspect -> 200 (2.1 ms)
+2026-11-27 02:31:58,815 gateway cid=710b21c7-dfd6-43f0-b1e7-ee76c3a648ec Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:31:58,815 gateway cid=710b21c7-dfd6-43f0-b1e7-ee76c3a648ec S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 02:31:58,816 inventory cid=710b21c7-dfd6-43f0-b1e7-ee76c3a648ec secreto interno verificado
+2026-11-27 02:31:58,818 inventory cid=710b21c7-dfd6-43f0-b1e7-ee76c3a648ec MongoDB fn_inventory.products find: filtro={'disponible': True} -> 7 productos
+2026-11-27 02:31:58,819 inventory cid=710b21c7-dfd6-43f0-b1e7-ee76c3a648ec GET /products -> 200 (3.1 ms)
+2026-11-27 02:31:58,820 gateway cid=710b21c7-dfd6-43f0-b1e7-ee76c3a648ec GET /api/v1/products -> 200 (10.7 ms)
+2026-11-27 02:31:58,917 auth cid=6a7ffeea-23c4-4a64-bb6c-c23e05435be8 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:31:58,918 auth cid=6a7ffeea-23c4-4a64-bb6c-c23e05435be8 POST /introspect -> 200 (2.0 ms)
+2026-11-27 02:31:58,919 gateway cid=6a7ffeea-23c4-4a64-bb6c-c23e05435be8 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:31:58,919 gateway cid=6a7ffeea-23c4-4a64-bb6c-c23e05435be8 S18 permitido (cliente), enrutado a orders POST /orders
+2026-11-27 02:31:58,924 inventory cid=6a7ffeea-23c4-4a64-bb6c-c23e05435be8 secreto interno verificado
+2026-11-27 02:31:58,926 inventory cid=6a7ffeea-23c4-4a64-bb6c-c23e05435be8 POST /internal/reserve -> 409 (2.9 ms)
+2026-11-27 02:31:58,927 orders cid=6a7ffeea-23c4-4a64-bb6c-c23e05435be8 POST /orders -> 409 (7.4 ms)
+2026-11-27 02:31:58,928 gateway cid=6a7ffeea-23c4-4a64-bb6c-c23e05435be8 POST /api/v1/orders -> 409 (14.1 ms)
+2026-11-27 02:31:59,556 auth cid=aux-ensayo2-p10-015ad334 POST /introspect -> 200 (2.0 ms)
+2026-11-27 02:31:59,556 auth cid=aux-ensayo2-p10-015ad334 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:31:59,557 gateway cid=aux-ensayo2-p10-015ad334 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:31:59,557 gateway cid=aux-ensayo2-p10-015ad334 S05 permitido (admin/dueno), enrutado a inventory PATCH /products/5/availability
+2026-11-27 02:31:59,559 inventory cid=aux-ensayo2-p10-015ad334 secreto interno verificado
+2026-11-27 02:31:59,560 inventory cid=aux-ensayo2-p10-015ad334 MongoDB fn_inventory.products update_one: id=5 $set {'disponible': True, 'stock': 50} -> modificados=1
+2026-11-27 02:31:59,561 inventory cid=aux-ensayo2-p10-015ad334 PATCH /products/5/availability -> 200 (2.9 ms)
+2026-11-27 02:31:59,562 gateway cid=aux-ensayo2-p10-015ad334 PATCH /api/v1/products/5/availability -> 200 (9.5 ms)

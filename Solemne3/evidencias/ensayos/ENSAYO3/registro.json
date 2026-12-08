@@ -1,0 +1,1120 @@
+{
+  "Ejecución": "ENSAYO3",
+  "Fecha y hora de inicio": "2026-11-26T23:32:31-03:00",
+  "Ejecutor": "Ensayo de depuración (no formal)",
+  "Versión": "v1.3 con cambios sin registrar",
+  "Protocolo": "v1 (27-11-2026)",
+  "Entorno": "Docker Compose local, Windows 11; límite general del gateway 600/min (el de inicio de sesión se mantiene en 20/min)",
+  "Estado inicial": "Restaurado con docker compose down -v y up (datos de seed.py)",
+  "Navegador": "Google Chrome 158.0.8127.88 controlado por Playwright",
+  "Viewport": "movil 390 x 844 (emulación móvil de Chrome)",
+  "Pruebas": "P01, P02, P03, P04, P05, P06, P07, P08, P09, P10, P33, P11, P12, P13, P14, P15, P19, P20, P21, P22",
+  "Fecha y hora de término": "2026-11-26T23:33:24-03:00",
+  "resultados": [
+    {
+      "prueba": "P01",
+      "flujo": "F01",
+      "criterio": "CA01",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:31-03:00",
+      "duracion_s": 1.8,
+      "esperado": [
+        "admin llega a inventario.html y la cabecera muestra su correo y los enlaces de su rol.",
+        "ana llega a index.html con los enlaces Mis pedidos y Mi cuenta.",
+        "S07 responde 200 en ambos casos."
+      ],
+      "observado": [
+        "La página llega a /inventario.html.",
+        "La pantalla muestra \"admin@frionatural.cl\" en #top-auth-links.",
+        "La cabecera del admin incluye Administración.",
+        "La página llega a /index.html.",
+        "La página llega a /index.html.",
+        "La pantalla muestra \"Mis pedidos\" en #top-auth-links.",
+        "La cabecera de ana incluye Mi cuenta.",
+        "S07 respondió [200, 200] (se esperaba [200, 200])."
+      ],
+      "cids_frontend": [
+        "2c347a8a-3cb1-42cd-999e-7d034687aae6",
+        "86fb75af-10d6-4b9e-932e-acfb0b8241cb",
+        "ad990dbf-4297-4288-b9da-a630291a807f",
+        "b3cd25f0-bb90-4983-9ecc-951531d76ce1"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P01-E1",
+          "tipo": "captura",
+          "descripcion": "Destino del admin después de iniciar sesión",
+          "archivo": "evidencias/ensayos/ENSAYO3/P01/ENSAYO3-P01-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P01-E2",
+          "tipo": "captura",
+          "descripcion": "Destino de ana después de iniciar sesión",
+          "archivo": "evidencias/ensayos/ENSAYO3/P01/ENSAYO3-P01-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P01-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P01/ENSAYO3-P01-E3-red.json"
+        },
+        {
+          "id": "ENSAYO3-P01-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P01/ENSAYO3-P01-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P02",
+      "flujo": "F01",
+      "criterio": "CA01",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:33-03:00",
+      "duracion_s": 1.0,
+      "esperado": [
+        "La interfaz muestra \"Correo o contraseña incorrectos.\"",
+        "S07 responde 401.",
+        "No queda sesión en el navegador."
+      ],
+      "observado": [
+        "La pantalla muestra \"Correo o contraseña incorrectos.\" en #error-login-general.",
+        "No queda sesión guardada en el navegador.",
+        "S07 respondió 401."
+      ],
+      "cids_frontend": [
+        "ffe74154-25a3-4ce7-8dcd-d69801fa212e"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P02-E1",
+          "tipo": "captura",
+          "descripcion": "Mensaje de credenciales incorrectas",
+          "archivo": "evidencias/ensayos/ENSAYO3/P02/ENSAYO3-P02-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P02-E2",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P02/ENSAYO3-P02-E2-red.json"
+        },
+        {
+          "id": "ENSAYO3-P02-E3",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P02/ENSAYO3-P02-E3-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P03",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:34-03:00",
+      "duracion_s": 2.8,
+      "esperado": [
+        "Aviso \"Se actualizó …\".",
+        "S05 responde 200.",
+        "Tras recargar, la fila muestra 37 y no disponible.",
+        "fn_inventory.products tiene stock 37 y disponible=false para el producto 2."
+      ],
+      "observado": [
+        "La pantalla muestra \"Se actualizó\" en #aviso-inventario.",
+        "Tras recargar, el producto 2 muestra stock 37 y no disponible.",
+        "MongoDB: stock 37, disponible False.",
+        "S05 respondió 200.",
+        "La pantalla muestra \"Se actualizó\" en #aviso-inventario.",
+        "Restauración: el producto 2 vuelve a stock 50 y disponible."
+      ],
+      "cids_frontend": [
+        "31543d6d-7bb3-4ab7-8dd5-86d135a803e7",
+        "317726d6-8130-4124-a011-6f0c38e0c69e",
+        "41259e98-a1e2-45f3-bafe-a02ca8c61823",
+        "76fd1564-ad25-4234-b19a-0a2820cf8f7d",
+        "b27da3ce-816a-4ed8-abba-7ab9421e823a",
+        "d3ff95c6-543f-4ab2-bc4b-7e3160ca929d"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P03-E1",
+          "tipo": "captura",
+          "descripcion": "Inventario antes del cambio",
+          "archivo": "evidencias/ensayos/ENSAYO3/P03/ENSAYO3-P03-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P03-E2",
+          "tipo": "captura",
+          "descripcion": "Inventario después de recargar",
+          "archivo": "evidencias/ensayos/ENSAYO3/P03/ENSAYO3-P03-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P03-E3",
+          "tipo": "datos",
+          "descripcion": "Producto 2 en fn_inventory.products después del cambio",
+          "archivo": "evidencias/ensayos/ENSAYO3/P03/ENSAYO3-P03-E3-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P03-E4",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P03/ENSAYO3-P03-E4-red.json"
+        },
+        {
+          "id": "ENSAYO3-P03-E5",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P03/ENSAYO3-P03-E5-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P04",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:37-03:00",
+      "duracion_s": 2.9,
+      "esperado": [
+        "Avisos de agregado, guardado y eliminado.",
+        "S03 201, S04 200, S06 204.",
+        "En MongoDB el producto existe con precio 4100 antes de eliminarlo y no existe después."
+      ],
+      "observado": [
+        "La pantalla muestra \"Se agregó Cono Menta\" en #aviso-inventario.",
+        "La pantalla muestra \"Se guardaron los cambios de Cono Menta\" en #aviso-inventario.",
+        "MongoDB: el producto 8 tiene precio 4100.",
+        "La pantalla muestra \"Se eliminó Cono Menta\" en #aviso-inventario.",
+        "MongoDB: el producto 8 ya no existe.",
+        "Respuestas de S03, S04 y S06: [('POST', 201), ('PUT', 200), ('DELETE', 204)]."
+      ],
+      "cids_frontend": [
+        "2ee8dd9a-6674-46e7-bca2-8fdafbe44f53",
+        "30ad7cfa-4387-4a65-a5e5-1bd38c49fe85",
+        "700fc2e6-c8a3-4890-b595-618ae8bec9a6",
+        "75ed91eb-9e51-4aa2-9c89-96cce1b41ef6",
+        "8ba2a242-756f-4b9b-9bee-e9203dc13211",
+        "cefc3985-f9c7-4c81-ae58-92ec3ac5d3eb",
+        "fc123cfa-78bd-4294-b14d-1185f5141b9e"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P04-E1",
+          "tipo": "captura",
+          "descripcion": "Producto agregado",
+          "archivo": "evidencias/ensayos/ENSAYO3/P04/ENSAYO3-P04-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P04-E2",
+          "tipo": "datos",
+          "descripcion": "Producto 8 en MongoDB después de editarlo",
+          "archivo": "evidencias/ensayos/ENSAYO3/P04/ENSAYO3-P04-E2-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P04-E3",
+          "tipo": "captura",
+          "descripcion": "Producto eliminado",
+          "archivo": "evidencias/ensayos/ENSAYO3/P04/ENSAYO3-P04-E3-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P04-E4",
+          "tipo": "datos",
+          "descripcion": "Búsqueda del producto 8 en MongoDB después de eliminarlo",
+          "archivo": "evidencias/ensayos/ENSAYO3/P04/ENSAYO3-P04-E4-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P04-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P04/ENSAYO3-P04-E5-red.json"
+        },
+        {
+          "id": "ENSAYO3-P04-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P04/ENSAYO3-P04-E6-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P05",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:40-03:00",
+      "duracion_s": 1.2,
+      "esperado": [
+        "La pantalla no muestra el formulario de productos.",
+        "S03 responde 403 \"Rol sin permiso para esta operación\".",
+        "No se crea ningún producto en MongoDB."
+      ],
+      "observado": [
+        "La pantalla del dueño no muestra el formulario de productos.",
+        "S03 forzado desde la consola respondió 403.",
+        "MongoDB sigue con 7 productos."
+      ],
+      "cids_frontend": [
+        "621b952a-f899-4b32-8d8f-8a2d75ce4b6d",
+        "7086e0f8-2f42-4b50-94fc-a0b92d4ad625"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P05-E1",
+          "tipo": "captura",
+          "descripcion": "Inventario visto por el dueño",
+          "archivo": "evidencias/ensayos/ENSAYO3/P05/ENSAYO3-P05-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P05-E2",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P05/ENSAYO3-P05-E2-red.json"
+        },
+        {
+          "id": "ENSAYO3-P05-E3",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P05/ENSAYO3-P05-E3-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P06",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:41-03:00",
+      "duracion_s": 1.8,
+      "esperado": [
+        "Aviso \"El stock de … debe ser un número entero entre 0 y 100.000.\"",
+        "No se envía ninguna solicitud S05.",
+        "El stock del producto 3 no cambia en MongoDB."
+      ],
+      "observado": [
+        "La pantalla muestra \"debe ser un número entero entre 0 y 100.000\" en #aviso-inventario.",
+        "No se envió ninguna solicitud S05.",
+        "MongoDB: el stock del producto 3 sigue en 50."
+      ],
+      "cids_frontend": [
+        "26016974-d023-45e7-9d89-f90798bfd7f7"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P06-E1",
+          "tipo": "captura",
+          "descripcion": "Aviso de stock inválido",
+          "archivo": "evidencias/ensayos/ENSAYO3/P06/ENSAYO3-P06-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P06-E2",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P06/ENSAYO3-P06-E2-red.json"
+        },
+        {
+          "id": "ENSAYO3-P06-E3",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P06/ENSAYO3-P06-E3-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P07",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:43-03:00",
+      "duracion_s": 10.5,
+      "esperado": [
+        "Mensaje \"No se pudo cargar el inventario: Error al comunicarse con el servicio (ref. …)\" con el cid de la solicitud.",
+        "El gateway responde 502.",
+        "Al volver el servicio, la tabla muestra los productos."
+      ],
+      "observado": [
+        "Se detuvo el contenedor inventory.",
+        "La pantalla muestra \"No se pudo cargar el inventario: Error al comunicarse con el servicio\" en #estado-inventario.",
+        "El mensaje incluye la referencia de la solicitud.",
+        "El gateway respondió 502.",
+        "Se volvió a iniciar inventory.",
+        "Al volver el servicio, la tabla muestra los productos."
+      ],
+      "cids_frontend": [
+        "03d1eb41-4d34-409c-a239-591498fd449b",
+        "3e3e600e-b1f5-41d4-8451-211bc3f3a91c",
+        "468cce82-98d0-462f-838c-b264f418c7b6"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P07-E1",
+          "tipo": "captura",
+          "descripcion": "Inventario con el servicio detenido",
+          "archivo": "evidencias/ensayos/ENSAYO3/P07/ENSAYO3-P07-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P07-E2",
+          "tipo": "captura",
+          "descripcion": "Inventario recuperado",
+          "archivo": "evidencias/ensayos/ENSAYO3/P07/ENSAYO3-P07-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P07-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P07/ENSAYO3-P07-E3-red.json"
+        },
+        {
+          "id": "ENSAYO3-P07-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P07/ENSAYO3-P07-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P08",
+      "flujo": "F03",
+      "criterio": "CA03",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:53-03:00",
+      "duracion_s": 2.3,
+      "esperado": [
+        "Los productos y precios de la carta son los de S01 con disponible=true.",
+        "Tras el cambio, el producto 6 no aparece."
+      ],
+      "observado": [
+        "La carta muestra los productos [1, 2, 3, 4, 5, 6, 7], los mismos de S01.",
+        "Los nombres de la carta coinciden con S01.",
+        "El admin marcó el producto 6 como no disponible.",
+        "Tras recargar, el producto 6 ya no aparece en la carta.",
+        "Restauración: el producto 6 vuelve a estar disponible."
+      ],
+      "cids_frontend": [
+        "b2745243-aa44-4db8-bffa-851899a33a97",
+        "f237052a-abd0-4eda-925e-105889f155b3"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P08-E1",
+          "tipo": "datos",
+          "descripcion": "Productos de S01 (available=true)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P08/ENSAYO3-P08-E1-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P08-E2",
+          "tipo": "captura",
+          "descripcion": "Carta con todos los productos disponibles",
+          "archivo": "evidencias/ensayos/ENSAYO3/P08/ENSAYO3-P08-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P08-E3",
+          "tipo": "captura",
+          "descripcion": "Carta sin el producto 6",
+          "archivo": "evidencias/ensayos/ENSAYO3/P08/ENSAYO3-P08-E3-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P08-E4",
+          "tipo": "datos",
+          "descripcion": "Producto 6 en MongoDB",
+          "archivo": "evidencias/ensayos/ENSAYO3/P08/ENSAYO3-P08-E4-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P08-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P08/ENSAYO3-P08-E5-red.json"
+        },
+        {
+          "id": "ENSAYO3-P08-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P08/ENSAYO3-P08-E6-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P09",
+      "flujo": "F04",
+      "criterio": "CA04",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:55-03:00",
+      "duracion_s": 1.8,
+      "esperado": [
+        "S18 responde 201 y la página pasa a pago.html?pedido=PED-…",
+        "El pedido queda PENDIENTE_PAGO con total 12.200 calculado por el servidor.",
+        "El stock de los productos 1 y 3 baja en 2 y 1."
+      ],
+      "observado": [
+        "La página llega a /pago.html?pedido=PED-000001.",
+        "MongoDB: PED-000001 en PENDIENTE_PAGO con total 12200.",
+        "El stock bajó de {1: 50, 3: 50} a {1: 48, 3: 49}.",
+        "S18 respondió 201."
+      ],
+      "cids_frontend": [
+        "234ad970-dbaa-422a-b6db-f819f3349fff",
+        "9afe8f00-2011-4dc5-9de0-b13652ea44cc",
+        "a116893f-6433-4c3c-80af-17874a9ac0d6",
+        "a3eec1e1-e3b5-4cbe-951d-caf535c4145c"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P09-E1",
+          "tipo": "captura",
+          "descripcion": "Carrito con dos productos y datos de envío",
+          "archivo": "evidencias/ensayos/ENSAYO3/P09/ENSAYO3-P09-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P09-E2",
+          "tipo": "captura",
+          "descripcion": "Página de pago con el pedido creado",
+          "archivo": "evidencias/ensayos/ENSAYO3/P09/ENSAYO3-P09-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P09-E3",
+          "tipo": "datos",
+          "descripcion": "Pedido PED-000001 en fn_orders.orders",
+          "archivo": "evidencias/ensayos/ENSAYO3/P09/ENSAYO3-P09-E3-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P09-E4",
+          "tipo": "datos",
+          "descripcion": "Stock de los productos 1 y 3 antes y después",
+          "archivo": "evidencias/ensayos/ENSAYO3/P09/ENSAYO3-P09-E4-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P09-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P09/ENSAYO3-P09-E5-red.json"
+        },
+        {
+          "id": "ENSAYO3-P09-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P09/ENSAYO3-P09-E6-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P10",
+      "flujo": "F04",
+      "criterio": "CA04",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:57-03:00",
+      "duracion_s": 1.5,
+      "esperado": [
+        "Mensaje \"No se pudo crear el pedido: Producto 5 sin stock o no disponible (ref. …)\".",
+        "S18 responde 409.",
+        "No se crea pedido y el stock del producto 5 sigue en 3."
+      ],
+      "observado": [
+        "Preparación: el admin dejó el producto 5 con stock 3.",
+        "La pantalla muestra \"Producto 5 sin stock o no disponible\" en #aviso-carrito.",
+        "S18 respondió 409.",
+        "No se creó ningún pedido.",
+        "El stock del producto 5 sigue en 3.",
+        "Restauración: el producto 5 vuelve a stock 50 y el carrito queda vacío."
+      ],
+      "cids_frontend": [
+        "39147154-dfdc-4285-a34a-baec90da875c",
+        "6d0e5c93-28ba-4f72-b7a2-ebc129f54dda"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P10-E1",
+          "tipo": "captura",
+          "descripcion": "Rechazo por falta de stock",
+          "archivo": "evidencias/ensayos/ENSAYO3/P10/ENSAYO3-P10-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P10-E2",
+          "tipo": "datos",
+          "descripcion": "Producto 5 en MongoDB después del rechazo",
+          "archivo": "evidencias/ensayos/ENSAYO3/P10/ENSAYO3-P10-E2-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P10-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P10/ENSAYO3-P10-E3-red.json"
+        },
+        {
+          "id": "ENSAYO3-P10-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P10/ENSAYO3-P10-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P33",
+      "flujo": "F04",
+      "criterio": "CA04",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:32:59-03:00",
+      "duracion_s": 0.9,
+      "esperado": [
+        "La cantidad queda en 50 y aparece el aviso \"Puedes pedir hasta 50 unidades de un producto.\"",
+        "No se envía ninguna solicitud al servidor."
+      ],
+      "observado": [
+        "La pantalla muestra \"Puedes pedir hasta 50 unidades de un producto.\" en #aviso-flotante.",
+        "El carrito quedó con [{'id': 1, 'cantidad': 50}].",
+        "La cantidad en pantalla quedó en 50.",
+        "No se envió ninguna solicitud al servidor."
+      ],
+      "cids_frontend": [
+        "5a43b4f6-83b1-469f-8f6d-ea8707e17313"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P33-E1",
+          "tipo": "datos",
+          "descripcion": "Carrito guardado en el navegador",
+          "archivo": "evidencias/ensayos/ENSAYO3/P33/ENSAYO3-P33-E1-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P33-E2",
+          "tipo": "captura",
+          "descripcion": "Cantidad limitada a 50",
+          "archivo": "evidencias/ensayos/ENSAYO3/P33/ENSAYO3-P33-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P33-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P33/ENSAYO3-P33-E3-red.json"
+        },
+        {
+          "id": "ENSAYO3-P33-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P33/ENSAYO3-P33-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P11",
+      "flujo": "F05",
+      "criterio": "CA05",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:00-03:00",
+      "duracion_s": 3.2,
+      "esperado": [
+        "S26 201 con estado PENDIENTE y referencia SBX-…",
+        "La pantalla muestra \"Pago aprobado. Tu pedido … quedó pagado.\"",
+        "En MongoDB el pago queda APROBADO y el pedido PAGADO."
+      ],
+      "observado": [
+        "La pantalla muestra \"Esperando la confirmación del proveedor\" en #estado-pago.",
+        "S28 procesó el aviso APROBADO.",
+        "La pantalla muestra \"Pago aprobado. Tu pedido PED-000001 quedó pagado.\" en #estado-pago.",
+        "MongoDB: pago APROBADO, pedido PAGADO.",
+        "S26 respondió 201."
+      ],
+      "cids_frontend": [
+        "2cd314a4-fdf7-4443-8b02-6dcf989826ba",
+        "556327ca-6462-4353-9c99-10569da5cd49",
+        "dbcce5b7-792f-49a7-8f36-633207a46577"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P11-E1",
+          "tipo": "captura",
+          "descripcion": "Pago iniciado, esperando al proveedor",
+          "archivo": "evidencias/ensayos/ENSAYO3/P11/ENSAYO3-P11-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P11-E2",
+          "tipo": "datos",
+          "descripcion": "Aviso firmado del proveedor de prueba y su respuesta",
+          "archivo": "evidencias/ensayos/ENSAYO3/P11/ENSAYO3-P11-E2-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P11-E3",
+          "tipo": "captura",
+          "descripcion": "Pago aprobado en la pantalla",
+          "archivo": "evidencias/ensayos/ENSAYO3/P11/ENSAYO3-P11-E3-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P11-E4",
+          "tipo": "datos",
+          "descripcion": "Pago y pedido en MongoDB después del aviso",
+          "archivo": "evidencias/ensayos/ENSAYO3/P11/ENSAYO3-P11-E4-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P11-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P11/ENSAYO3-P11-E5-red.json"
+        },
+        {
+          "id": "ENSAYO3-P11-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P11/ENSAYO3-P11-E6-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P12",
+      "flujo": "F05",
+      "criterio": "CA05",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:03-03:00",
+      "duracion_s": 0.7,
+      "esperado": [
+        "S28 responde {\"procesado\": false, \"duplicado\": true}.",
+        "En MongoDB hay un solo pago para el pedido y su historial tiene un solo paso a PAGADO."
+      ],
+      "observado": [
+        "S28 respondió {'procesado': False, 'duplicado': True}.",
+        "Hay 1 pago y 1 paso a PAGADO."
+      ],
+      "cids_frontend": [],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P12-E1",
+          "tipo": "datos",
+          "descripcion": "Reenvío del mismo aviso y su respuesta",
+          "archivo": "evidencias/ensayos/ENSAYO3/P12/ENSAYO3-P12-E1-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P12-E2",
+          "tipo": "datos",
+          "descripcion": "Pagos e historial del pedido después del reenvío",
+          "archivo": "evidencias/ensayos/ENSAYO3/P12/ENSAYO3-P12-E2-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P12-E3",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P12/ENSAYO3-P12-E3-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P13",
+      "flujo": "F06",
+      "criterio": "CA06",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:03-03:00",
+      "duracion_s": 1.4,
+      "esperado": [
+        "La lista muestra el pedido con su estado y total.",
+        "El detalle (G01) muestra ítems con categoría, pago Webpay APROBADO y envío.",
+        "Los valores coinciden con S20 y con MongoDB."
+      ],
+      "observado": [
+        "El detalle muestra el estado PAGADO y el total $12.200.",
+        "El detalle muestra el pago Webpay APROBADO (payments).",
+        "El detalle muestra la categoría de cada producto (inventory).",
+        "El detalle no tiene avisos de información incompleta.",
+        "Las consultas GraphQL respondieron 200."
+      ],
+      "cids_frontend": [
+        "0af58b1c-f0e1-4a6c-8751-fb71bffeb03b",
+        "186b5fa1-9664-4efe-9030-fba0ddc8a295"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P13-E1",
+          "tipo": "datos",
+          "descripcion": "S20 del pedido PED-000001 (lectura autorizada posterior)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P13/ENSAYO3-P13-E1-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P13-E2",
+          "tipo": "captura",
+          "descripcion": "Detalle del pedido en Mis pedidos",
+          "archivo": "evidencias/ensayos/ENSAYO3/P13/ENSAYO3-P13-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P13-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P13/ENSAYO3-P13-E3-red.json"
+        },
+        {
+          "id": "ENSAYO3-P13-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P13/ENSAYO3-P13-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P14",
+      "flujo": "F06",
+      "criterio": "CA06",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:05-03:00",
+      "duracion_s": 1.9,
+      "esperado": [
+        "La lista de pedro no incluye el pedido de ana.",
+        "El detalle muestra un error y no muestra ítems, pagos ni envío.",
+        "S20 directo responde 404."
+      ],
+      "observado": [
+        "La lista de pedro no incluye el pedido de ana.",
+        "La pantalla muestra \"No se pudo cargar el pedido\" en #cuerpo-detalle .alert-danger.",
+        "El detalle no revela pagos ni envío del pedido ajeno.",
+        "S20 directo respondió 404."
+      ],
+      "cids_frontend": [
+        "49e80372-dfa6-4cd3-a3bf-4cbeb696ff7c",
+        "958862db-3fcc-4cfe-949b-73d1d81e7db0"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P14-E1",
+          "tipo": "datos",
+          "descripcion": "S20 del pedido de ana pedido por pedro",
+          "archivo": "evidencias/ensayos/ENSAYO3/P14/ENSAYO3-P14-E1-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P14-E2",
+          "tipo": "captura",
+          "descripcion": "Intento de ver un pedido ajeno",
+          "archivo": "evidencias/ensayos/ENSAYO3/P14/ENSAYO3-P14-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P14-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P14/ENSAYO3-P14-E3-red.json"
+        },
+        {
+          "id": "ENSAYO3-P14-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P14/ENSAYO3-P14-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P15",
+      "flujo": "F06",
+      "criterio": "CA06",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:07-03:00",
+      "duracion_s": 9.6,
+      "esperado": [
+        "Aviso \"Parte de la información no está disponible…\" y categoría \"No disponible\"; pagos y envío sí aparecen.",
+        "La respuesta GraphQL trae errors con código SERVICE_UNAVAILABLE.",
+        "Al volver el servicio, el detalle sale completo y sin aviso."
+      ],
+      "observado": [
+        "Se detuvo el contenedor inventory.",
+        "La pantalla muestra \"Parte de la información no está disponible\" en #aviso-detalle-incompleto.",
+        "Los productos aparecen como No disponible; el pago sí aparece.",
+        "La respuesta GraphQL trae errors con SERVICE_UNAVAILABLE.",
+        "Se volvió a iniciar inventory.",
+        "Con inventory de vuelta, el detalle sale completo y sin aviso."
+      ],
+      "cids_frontend": [
+        "093b78d5-4489-477f-8fde-46f5b7689ad1",
+        "274a4af6-9088-45c6-a52b-35cdd95de109",
+        "a2d64b2e-1831-4a0f-9eac-edf5f59fda68",
+        "d38cb202-d52d-4ce4-9704-0c7a5599e7e2"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P15-E1",
+          "tipo": "captura",
+          "descripcion": "Detalle incompleto con inventory detenido",
+          "archivo": "evidencias/ensayos/ENSAYO3/P15/ENSAYO3-P15-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P15-E2",
+          "tipo": "captura",
+          "descripcion": "Detalle completo tras la recuperación",
+          "archivo": "evidencias/ensayos/ENSAYO3/P15/ENSAYO3-P15-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P15-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P15/ENSAYO3-P15-E3-red.json"
+        },
+        {
+          "id": "ENSAYO3-P15-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P15/ENSAYO3-P15-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P19",
+      "flujo": "F08",
+      "criterio": "CA08",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:16-03:00",
+      "duracion_s": 1.7,
+      "esperado": [
+        "S09 201 y paso a verificar_correo.html.",
+        "S10 200 con aviso de correo verificado.",
+        "S07 200 y sesión de cliente."
+      ],
+      "observado": [
+        "La página llega a /verificar_correo.html.",
+        "La pantalla muestra \"camila.ensayo3.movil@correo.cl\" en #aviso-verificacion.",
+        "Se leyó el código de verificación desde la bandeja de prueba fn_clients.outbox (doble de prueba del correo).",
+        "La pantalla muestra \"Tu correo quedó verificado.\" en #aviso-verificacion.",
+        "La página llega a /index.html.",
+        "La pantalla muestra \"camila.ensayo3.movil@correo.cl\" en #top-auth-links.",
+        "MongoDB: la cuenta quedó verificada en auth y clients.",
+        "Respuestas: [('/clients', 201), ('/clients/verify-email', 200), ('/auth/login', 200)]."
+      ],
+      "cids_frontend": [
+        "b92eabac-6829-4fc6-b5ef-464849c02d43",
+        "d87d8827-6057-4cb9-8a1f-ec7e302a617f",
+        "f36be76d-8de1-42af-aa47-28e4b9b402c9"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P19-E1",
+          "tipo": "captura",
+          "descripcion": "Correo verificado",
+          "archivo": "evidencias/ensayos/ENSAYO3/P19/ENSAYO3-P19-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P19-E2",
+          "tipo": "datos",
+          "descripcion": "Usuario y cliente creados",
+          "archivo": "evidencias/ensayos/ENSAYO3/P19/ENSAYO3-P19-E2-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P19-E3",
+          "tipo": "captura",
+          "descripcion": "Sesión iniciada con la cuenta nueva",
+          "archivo": "evidencias/ensayos/ENSAYO3/P19/ENSAYO3-P19-E3-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P19-E4",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P19/ENSAYO3-P19-E4-red.json"
+        },
+        {
+          "id": "ENSAYO3-P19-E5",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P19/ENSAYO3-P19-E5-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P20",
+      "flujo": "F08",
+      "criterio": "CA08",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:18-03:00",
+      "duracion_s": 2.1,
+      "esperado": [
+        "Mensaje \"RUT inválido. Formato: 12.345.678-5.\" sin enviar S09.",
+        "S07 403 \"Debes verificar tu correo antes de iniciar sesión\".",
+        "S10 400 y mensaje \"El código no es válido o ya se usó.\""
+      ],
+      "observado": [
+        "La pantalla muestra \"RUT inválido. Formato: 12.345.678-5.\" en #error-run.",
+        "No se envió S09 con el RUT inválido.",
+        "La página llega a /verificar_correo.html.",
+        "La pantalla muestra \"El código no es válido o ya se usó.\" en #aviso-verificacion.",
+        "La pantalla muestra \"Debes verificar tu correo antes de iniciar sesión\" en #error-login-general.",
+        "Respuestas: [('/clients', 201), ('/clients/verify-email', 400), ('/auth/login', 403)].",
+        "MongoDB: la cuenta sigue sin verificar."
+      ],
+      "cids_frontend": [
+        "13af97d6-3cf9-4c93-a623-17107abc83d0",
+        "146be97f-2389-48c2-bba9-cd94f1c09ba2",
+        "6f13a61e-d704-4e4c-98fd-e19258b4346b"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P20-E1",
+          "tipo": "captura",
+          "descripcion": "RUT inválido rechazado",
+          "archivo": "evidencias/ensayos/ENSAYO3/P20/ENSAYO3-P20-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P20-E2",
+          "tipo": "captura",
+          "descripcion": "Código inválido rechazado",
+          "archivo": "evidencias/ensayos/ENSAYO3/P20/ENSAYO3-P20-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P20-E3",
+          "tipo": "captura",
+          "descripcion": "Inicio de sesión sin verificar rechazado",
+          "archivo": "evidencias/ensayos/ENSAYO3/P20/ENSAYO3-P20-E3-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P20-E4",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P20/ENSAYO3-P20-E4-red.json"
+        },
+        {
+          "id": "ENSAYO3-P20-E5",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P20/ENSAYO3-P20-E5-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P21",
+      "flujo": "F09",
+      "criterio": "CA09",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:20-03:00",
+      "duracion_s": 1.6,
+      "esperado": [
+        "Aviso \"Tus datos quedaron guardados.\" y S12 200.",
+        "En la nueva sesión el teléfono sigue cambiado.",
+        "fn_clients.clients tiene el teléfono nuevo."
+      ],
+      "observado": [
+        "La pantalla muestra \"Tus datos quedaron guardados.\" en #aviso-cuenta.",
+        "La página llega a /index.html.",
+        "La página llega a /index.html.",
+        "En la nueva sesión el teléfono sigue cambiado.",
+        "MongoDB tiene el teléfono nuevo."
+      ],
+      "cids_frontend": [
+        "45389e0f-ae98-44c9-a042-174d4722064c",
+        "81c145e3-7c71-4ef4-b9e7-d94315df6c5f",
+        "a3b76b89-354f-424e-aaf4-b7ed874e7167",
+        "d5b27c6f-45f7-48da-9503-a3ad04b40393",
+        "f1d30fb2-cb93-4c37-ad36-c20950d4abd7"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P21-E1",
+          "tipo": "captura",
+          "descripcion": "Datos guardados",
+          "archivo": "evidencias/ensayos/ENSAYO3/P21/ENSAYO3-P21-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P21-E2",
+          "tipo": "captura",
+          "descripcion": "Mi cuenta en una nueva sesión",
+          "archivo": "evidencias/ensayos/ENSAYO3/P21/ENSAYO3-P21-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P21-E3",
+          "tipo": "datos",
+          "descripcion": "Cliente ana en fn_clients.clients",
+          "archivo": "evidencias/ensayos/ENSAYO3/P21/ENSAYO3-P21-E3-datos.json"
+        },
+        {
+          "id": "ENSAYO3-P21-E4",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P21/ENSAYO3-P21-E4-red.json"
+        },
+        {
+          "id": "ENSAYO3-P21-E5",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P21/ENSAYO3-P21-E5-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P22",
+      "flujo": "F09",
+      "criterio": "CA09",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-26T23:33:22-03:00",
+      "duracion_s": 2.4,
+      "esperado": [
+        "Mensaje \"Para ver esta página debes iniciar sesión.\" sin llamadas a S11.",
+        "La acción con la sesión revocada recibe 401 y la página vuelve al login con \"Tu sesión expiró. Inicia sesión de nuevo.\""
+      ],
+      "observado": [
+        "La pantalla muestra \"Para ver esta página debes iniciar sesión.\" en #aviso-cuenta.",
+        "No se llamó a S11 sin sesión.",
+        "La página llega a /index.html.",
+        "Se revocaron en el servidor las 3 sesiones de ana (fn_auth.sessions).",
+        "La página llega a /iniciar_sesion.html?expirada=1.",
+        "La pantalla muestra \"Tu sesión expiró. Inicia sesión de nuevo.\" en #error-login-general.",
+        "S12 con la sesión revocada respondió 401."
+      ],
+      "cids_frontend": [
+        "0d800a22-0137-4c3b-a5e6-49d93960a2f8",
+        "5d7b6e13-f7b0-4b13-ad95-0238134cc8d3",
+        "831ae9ea-d132-4973-a492-ee4dd674d9fa"
+      ],
+      "evidencias": [
+        {
+          "id": "ENSAYO3-P22-E1",
+          "tipo": "captura",
+          "descripcion": "Mi cuenta sin sesión",
+          "archivo": "evidencias/ensayos/ENSAYO3/P22/ENSAYO3-P22-E1-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P22-E2",
+          "tipo": "captura",
+          "descripcion": "Vuelta al login con la sesión revocada",
+          "archivo": "evidencias/ensayos/ENSAYO3/P22/ENSAYO3-P22-E2-captura.jpg"
+        },
+        {
+          "id": "ENSAYO3-P22-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/ensayos/ENSAYO3/P22/ENSAYO3-P22-E3-red.json"
+        },
+        {
+          "id": "ENSAYO3-P22-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/ensayos/ENSAYO3/P22/ENSAYO3-P22-E4-logs.txt"
+        }
+      ]
+    }
+  ]
+}

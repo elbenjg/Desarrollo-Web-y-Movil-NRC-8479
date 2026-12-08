@@ -1,0 +1,20 @@
+[
+  {
+    "hora": "2026-11-26T23:38:01-03:00",
+    "metodo": "GET",
+    "ruta": "/products?available=true",
+    "estado": 200,
+    "cid": "d58b1d2f-5fa1-428f-8e7a-c2342909a693",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:38:02-03:00",
+    "metodo": "GET",
+    "ruta": "/products?available=true",
+    "estado": 200,
+    "cid": "96701227-66d2-47b5-9e30-e580af86bc8c",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"categoria\":\"Conos Clásicos\",\"precio\":3500,\"imagen\":\"https://static.vecteezy.com/system/resources/thumbnails/015/762/278/small/vanilla-ice-cream-scoop-in-a-waffle-cone-photo.jpg\",\"descripcion\":\"Cono Vainilla Crunch artesanal\",\"disponible\":true},{\"id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"categoria\":\"Conos Clásicos\",\"precio\":3800,\"imagen\":\"https://images.unsplash.com/photo-1559703248-dcaaec9fab78?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Cono Chocolate Suizo artesanal\",\"disponible\":true},{\"id\":3,\"nombre\":\"Copa Frutos Rojos\",\"categoria\":\"Especialidades\",\"precio\":5200,\"imagen\":\"https://es.hellorecipes.net/thumb/768/helado-de-frutos-rojos-saludable.webp\",\"descripcion\":\"Copa Frutos Rojos artesanal\",\"disponible\":true},{\"id\":4,\"nombre\":\"Banana Split\",\"categoria\":\"Especialidades\",\"precio\":6500,\"imagen\":\"https://thumbs.dreamstime.com/b/banana-split-sundae-dessert-umbrella-48261592.jpg\",\"descripcion\":\"Banana Split artesanal\",\"disponible\":true},{\"id\":5,\"nombre\":\"Pote Familiar 1L\",\"categoria\":\"Para Llevar\",\"precio\":12900,\"imagen\":\"https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Pote Familiar 1L artesanal\",\"disponible\":true},{\"id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"categoria\":\"Para Llevar\",\"precio\":7900,\"imagen\":\"https://img.magnific.com/fotos-premium/tres-cucharadas-helado-chocolate-taza-marron_1077802-451766.jpg?semt=ais_hybrid&w=740&q=80\",\"descripcion\":\"Envase 500ml Chocolate artesanal\",\"disponible\":true}]"
+  }
+]

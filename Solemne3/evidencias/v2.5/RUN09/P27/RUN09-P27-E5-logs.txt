@@ -1,0 +1,57 @@
+2026-11-27 03:07:15,307 auth cid=0844c21b-65da-40bc-bfe6-6c875a93d1fb POST /introspect -> 200 (3.4 ms)
+2026-11-27 03:07:15,307 auth cid=0844c21b-65da-40bc-bfe6-6c875a93d1fb introspect: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:15,307 auth cid=b836b863-18d5-4289-ba51-2d15c7a9f73f POST /introspect -> 200 (2.7 ms)
+2026-11-27 03:07:15,307 auth cid=b836b863-18d5-4289-ba51-2d15c7a9f73f introspect: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:15,309 gateway cid=0844c21b-65da-40bc-bfe6-6c875a93d1fb Auth Service: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:15,309 gateway cid=0844c21b-65da-40bc-bfe6-6c875a93d1fb S33 permitido (despacho/admin), enrutado a orders-grpc GET SeguirEventos
+2026-11-27 03:07:15,309 gateway cid=b836b863-18d5-4289-ba51-2d15c7a9f73f Auth Service: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:15,309 gateway cid=b836b863-18d5-4289-ba51-2d15c7a9f73f S19 permitido (sesion), enrutado a orders GET /orders
+2026-11-27 03:07:15,312 orders.grpc cid=0844c21b-65da-40bc-bfe6-6c875a93d1fb UltimoSeq consumidor=gateway
+2026-11-27 03:07:15,314 gateway cid=0844c21b-65da-40bc-bfe6-6c875a93d1fb GET /api/v1/dispatch/events -> 200 (12.1 ms)
+2026-11-27 03:07:15,315 orders cid=b836b863-18d5-4289-ba51-2d15c7a9f73f GET /orders -> 200 (4.4 ms)
+2026-11-27 03:07:15,316 gateway cid=b836b863-18d5-4289-ba51-2d15c7a9f73f GET /api/v1/orders -> 200 (14.3 ms)
+2026-11-27 03:07:15,316 orders.grpc cid=0844c21b-65da-40bc-bfe6-6c875a93d1fb SeguirEventos consumidor=gateway
+2026-11-27 03:07:15,575 auth cid=aux-run09-p27-8c67c181 POST /introspect -> 200 (1.9 ms)
+2026-11-27 03:07:15,575 auth cid=aux-run09-p27-8c67c181 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 03:07:15,576 gateway cid=aux-run09-p27-8c67c181 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 03:07:15,576 gateway cid=aux-run09-p27-8c67c181 S18 permitido (cliente), enrutado a orders POST /orders
+2026-11-27 03:07:15,586 inventory cid=aux-run09-p27-8c67c181 secreto interno verificado
+2026-11-27 03:07:15,588 inventory cid=aux-run09-p27-8c67c181 POST /internal/reserve -> 200 (3.2 ms)
+2026-11-27 03:07:15,591 orders cid=aux-run09-p27-8c67c181 POST /orders -> 201 (14.3 ms)
+2026-11-27 03:07:15,592 gateway cid=aux-run09-p27-8c67c181 POST /api/v1/orders -> 201 (21.1 ms)
+2026-11-27 03:07:15,840 auth cid=aux-run09-p27-2f25f6a3 POST /introspect -> 200 (1.9 ms)
+2026-11-27 03:07:15,840 auth cid=aux-run09-p27-2f25f6a3 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 03:07:15,841 gateway cid=aux-run09-p27-2f25f6a3 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 03:07:15,841 gateway cid=aux-run09-p27-2f25f6a3 S26 permitido (cliente), enrutado a payments POST /payments
+2026-11-27 03:07:15,848 orders cid=aux-run09-p27-2f25f6a3 GET /orders/PED-000005 -> 200 (1.6 ms)
+2026-11-27 03:07:15,851 payments cid=aux-run09-p27-2f25f6a3 POST /payments -> 201 (7.9 ms)
+2026-11-27 03:07:15,852 gateway cid=aux-run09-p27-2f25f6a3 POST /api/v1/payments -> 201 (15.6 ms)
+2026-11-27 03:07:15,932 auth cid=ea9ae67d-e35c-4105-96a5-452414668342 introspect: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:15,933 auth cid=ea9ae67d-e35c-4105-96a5-452414668342 POST /introspect -> 200 (1.9 ms)
+2026-11-27 03:07:15,934 gateway cid=ea9ae67d-e35c-4105-96a5-452414668342 Auth Service: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:15,934 gateway cid=ea9ae67d-e35c-4105-96a5-452414668342 S19 permitido (sesion), enrutado a orders GET /orders
+2026-11-27 03:07:15,938 orders cid=ea9ae67d-e35c-4105-96a5-452414668342 GET /orders -> 200 (2.8 ms)
+2026-11-27 03:07:15,940 gateway cid=ea9ae67d-e35c-4105-96a5-452414668342 GET /api/v1/orders -> 200 (10.5 ms)
+2026-11-27 03:07:16,331 gateway cid=aux-run09-p27-f32d02c6 Vault: secretos leídos de secret/gateway (caché 60 s)
+2026-11-27 03:07:16,332 gateway cid=aux-run09-p27-f32d02c6 S28 permitido (anonimo), enrutado a payments POST /webhook
+2026-11-27 03:07:16,339 orders cid=aux-run09-p27-f32d02c6 POST /internal/orders/PED-000005/paid -> 200 (3.4 ms)
+2026-11-27 03:07:16,341 payments cid=aux-run09-p27-f32d02c6 POST /webhook -> 200 (8.4 ms)
+2026-11-27 03:07:16,342 gateway cid=aux-run09-p27-f32d02c6 POST /api/v1/payments/webhook -> 200 (15.4 ms)
+2026-11-27 03:07:16,841 auth cid=de5e3a3a-e0a9-4d06-a66b-e28a699c0110 POST /introspect -> 200 (1.7 ms)
+2026-11-27 03:07:16,841 auth cid=de5e3a3a-e0a9-4d06-a66b-e28a699c0110 introspect: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:16,842 gateway cid=de5e3a3a-e0a9-4d06-a66b-e28a699c0110 Auth Service: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:16,842 gateway cid=de5e3a3a-e0a9-4d06-a66b-e28a699c0110 S19 permitido (sesion), enrutado a orders GET /orders
+2026-11-27 03:07:16,846 orders cid=de5e3a3a-e0a9-4d06-a66b-e28a699c0110 GET /orders -> 200 (2.6 ms)
+2026-11-27 03:07:16,847 gateway cid=de5e3a3a-e0a9-4d06-a66b-e28a699c0110 GET /api/v1/orders -> 200 (8.9 ms)
+2026-11-27 03:07:17,764 auth cid=3054af0b-5996-4bd1-a064-c7164a64b4c4 POST /introspect -> 200 (2.0 ms)
+2026-11-27 03:07:17,764 auth cid=3054af0b-5996-4bd1-a064-c7164a64b4c4 introspect: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:17,766 gateway cid=3054af0b-5996-4bd1-a064-c7164a64b4c4 Auth Service: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:17,766 gateway cid=3054af0b-5996-4bd1-a064-c7164a64b4c4 S22 permitido (despacho/admin), enrutado a orders PATCH /orders/PED-000005/status
+2026-11-27 03:07:17,772 orders cid=3054af0b-5996-4bd1-a064-c7164a64b4c4 PATCH /orders/PED-000005/status -> 200 (4.8 ms)
+2026-11-27 03:07:17,773 gateway cid=3054af0b-5996-4bd1-a064-c7164a64b4c4 PATCH /api/v1/orders/PED-000005/status -> 200 (12.4 ms)
+2026-11-27 03:07:17,779 auth cid=f37216c8-423a-45ec-9d09-b7adbecbbeff POST /introspect -> 200 (2.0 ms)
+2026-11-27 03:07:17,779 auth cid=f37216c8-423a-45ec-9d09-b7adbecbbeff introspect: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:17,780 gateway cid=f37216c8-423a-45ec-9d09-b7adbecbbeff Auth Service: token válido, user_id=USR-DESPACHO roles=despacho
+2026-11-27 03:07:17,780 gateway cid=f37216c8-423a-45ec-9d09-b7adbecbbeff S19 permitido (sesion), enrutado a orders GET /orders
+2026-11-27 03:07:17,784 orders cid=f37216c8-423a-45ec-9d09-b7adbecbbeff GET /orders -> 200 (3.0 ms)
+2026-11-27 03:07:17,786 gateway cid=f37216c8-423a-45ec-9d09-b7adbecbbeff GET /api/v1/orders -> 200 (9.9 ms)

@@ -1,0 +1,56 @@
+[
+  {
+    "hora": "2026-11-27T00:06:20-03:00",
+    "metodo": "GET",
+    "ruta": "/products",
+    "estado": 200,
+    "cid": "260fad99-ed5e-468f-91d5-18321c418e0a",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-27T00:06:20-03:00",
+    "metodo": "PATCH",
+    "ruta": "/products/2/availability",
+    "estado": 200,
+    "cid": "a7f730a2-e1a8-4344-8fb3-41d9f82799b7",
+    "cuerpo_solicitud": "{\"disponible\":false,\"stock\":37}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-27T00:06:20-03:00",
+    "metodo": "GET",
+    "ruta": "/products",
+    "estado": 200,
+    "cid": "5273d186-c7db-4667-bf5f-c3d3f5543316",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-27T00:06:20-03:00",
+    "metodo": "GET",
+    "ruta": "/products",
+    "estado": 200,
+    "cid": "e5d325bf-8a96-4a68-a000-ca095f83f19d",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"categoria\":\"Conos Clásicos\",\"precio\":3500,\"imagen\":\"https://static.vecteezy.com/system/resources/thumbnails/015/762/278/small/vanilla-ice-cream-scoop-in-a-waffle-cone-photo.jpg\",\"descripcion\":\"Cono Vainilla Crunch artesanal\",\"disponible\":true,\"stock\":50},{\"id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"categoria\":\"Conos Clásicos\",\"precio\":3800,\"imagen\":\"https://images.unsplash.com/photo-1559703248-dcaaec9fab78?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Cono Chocolate Suizo artesanal\",\"disponible\":false,\"stock\":37},{\"id\":3,\"nombre\":\"Copa Frutos Rojos\",\"categoria\":\"Especialidades\",\"precio\":5200,\"imagen\":\"https://es.hellorecipes.net/thumb/768/helado-de-frutos-rojos-saludable.webp\",\"descripcion\":\"Copa Frutos Rojos artesanal\",\"disponible\":true,\"stock\":50},{\"id\":4,\"nombre\":\"Banana Split\",\"categoria\":\"Especialidades\",\"precio\":6500,\"imagen\":\"https://thumbs.dreamstime.com/b/banana-split-sundae-dessert-umbrella-48261592.jpg\",\"descripcion\":\"Banana Split artesanal\",\"disponible\":true,\"stock\":50},{\"id\":5,\"nombre\":\"Pote Familiar 1L\",\"categoria\":\"Para Llevar\",\"precio\":12900,\"imagen\":\"https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Pote Familiar 1L artesanal\",\"disponible\":true,\"stock\":50},{\"id\":6,\"nombre\":\"Cono Pistacho\",\"categoria\":\"Conos Clásicos\",\"precio\":4200,\"imagen\":\"https://thumbs.dreamstime.com/b/una-bola-de-helado-pistacho-en-un-cono-waffle-rodeada-pistachos-crujientes-sobre-superficie-verde-brillante-imagen-creada-con-420490286.jpg\",\"descripcion\":\"Cono Pistacho artesanal\",\"disponible\":true,\"stock\":50},{\"id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"categoria\":\"Para Llevar\",\"precio\":7900,\"imagen\":\"https://img.magnific.com/fotos-premium/tres-cucharadas-helado-chocolate-taza-marron_1077802-451766.jpg?semt=ais_hybrid&w=740&q=80\",\"descripcion\":\"Envase 500ml Chocolate artesanal\",\"disponible\":true,\"stock\":50}]"
+  },
+  {
+    "hora": "2026-11-27T00:06:21-03:00",
+    "metodo": "PATCH",
+    "ruta": "/products/2/availability",
+    "estado": 200,
+    "cid": "7d49e6da-1be1-4434-b325-2502d285abb9",
+    "cuerpo_solicitud": "{\"disponible\":true,\"stock\":50}",
+    "cuerpo_respuesta": "{\"id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"categoria\":\"Conos Clásicos\",\"precio\":3800,\"imagen\":\"https://images.unsplash.com/photo-1559703248-dcaaec9fab78?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Cono Chocolate Suizo artesanal\",\"disponible\":true,\"stock\":50}"
+  },
+  {
+    "hora": "2026-11-27T00:06:21-03:00",
+    "metodo": "GET",
+    "ruta": "/products",
+    "estado": 200,
+    "cid": "e1ab435c-f026-4fbc-ac2b-7d99e0e1d01b",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"categoria\":\"Conos Clásicos\",\"precio\":3500,\"imagen\":\"https://static.vecteezy.com/system/resources/thumbnails/015/762/278/small/vanilla-ice-cream-scoop-in-a-waffle-cone-photo.jpg\",\"descripcion\":\"Cono Vainilla Crunch artesanal\",\"disponible\":true,\"stock\":50},{\"id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"categoria\":\"Conos Clásicos\",\"precio\":3800,\"imagen\":\"https://images.unsplash.com/photo-1559703248-dcaaec9fab78?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Cono Chocolate Suizo artesanal\",\"disponible\":true,\"stock\":50},{\"id\":3,\"nombre\":\"Copa Frutos Rojos\",\"categoria\":\"Especialidades\",\"precio\":5200,\"imagen\":\"https://es.hellorecipes.net/thumb/768/helado-de-frutos-rojos-saludable.webp\",\"descripcion\":\"Copa Frutos Rojos artesanal\",\"disponible\":true,\"stock\":50},{\"id\":4,\"nombre\":\"Banana Split\",\"categoria\":\"Especialidades\",\"precio\":6500,\"imagen\":\"https://thumbs.dreamstime.com/b/banana-split-sundae-dessert-umbrella-48261592.jpg\",\"descripcion\":\"Banana Split artesanal\",\"disponible\":true,\"stock\":50},{\"id\":5,\"nombre\":\"Pote Familiar 1L\",\"categoria\":\"Para Llevar\",\"precio\":12900,\"imagen\":\"https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Pote Familiar 1L artesanal\",\"disponible\":true,\"stock\":50},{\"id\":6,\"nombre\":\"Cono Pistacho\",\"categoria\":\"Conos Clásicos\",\"precio\":4200,\"imagen\":\"https://thumbs.dreamstime.com/b/una-bola-de-helado-pistacho-en-un-cono-waffle-rodeada-pistachos-crujientes-sobre-superficie-verde-brillante-imagen-creada-con-420490286.jpg\",\"descripcion\":\"Cono Pistacho artesanal\",\"disponible\":true,\"stock\":50},{\"id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"categoria\":\"Para Llevar\",\"precio\":7900,\"imagen\":\"https://img.magnific.com/fotos-premium/tres-cucharadas-helado-chocolate-taza-marron_1077802-451766.jpg?semt=ais_hybrid&w=740&q=80\",\"descripcion\":\"Envase 500ml Chocolate artesanal\",\"disponible\":true,\"stock\":50}]"
+  }
+]

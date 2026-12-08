@@ -1,0 +1,8 @@
+2026-11-27 03:10:44,974 auth cid=3fa9cfaa-44cd-4b28-b1fa-162377e7348c POST /introspect -> 200 (2.4 ms)
+2026-11-27 03:10:44,974 auth cid=3fa9cfaa-44cd-4b28-b1fa-162377e7348c introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 03:10:44,975 gateway cid=3fa9cfaa-44cd-4b28-b1fa-162377e7348c Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 03:10:44,975 gateway cid=3fa9cfaa-44cd-4b28-b1fa-162377e7348c S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 03:10:44,976 inventory cid=3fa9cfaa-44cd-4b28-b1fa-162377e7348c secreto interno verificado
+2026-11-27 03:10:44,978 inventory cid=3fa9cfaa-44cd-4b28-b1fa-162377e7348c MongoDB fn_inventory.products find: filtro={'disponible': True} -> 7 productos
+2026-11-27 03:10:44,979 inventory cid=3fa9cfaa-44cd-4b28-b1fa-162377e7348c GET /products -> 200 (2.5 ms)
+2026-11-27 03:10:44,980 gateway cid=3fa9cfaa-44cd-4b28-b1fa-162377e7348c GET /api/v1/products -> 200 (11.0 ms)

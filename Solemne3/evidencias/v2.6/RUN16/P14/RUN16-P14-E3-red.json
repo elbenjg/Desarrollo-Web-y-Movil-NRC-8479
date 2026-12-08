@@ -1,0 +1,20 @@
+[
+  {
+    "hora": "2026-11-28T14:56:49-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "41c77b42-7254-49d9-b151-2414deeecb1b",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "{\"data\":{\"pedidos\":{\"total\":0,\"pedidos\":[]}}}\n"
+  },
+  {
+    "hora": "2026-11-28T14:56:50-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "3f4398b3-04b6-405b-96f1-9443cd9e61bd",
+    "cuerpo_solicitud": "{\"query\":\"query($id: ID!) {\\n  resumenPedido(id: $id) {\\n    id estado total creado motivoAnulacion\\n    items { nombre cantidad subtotal producto { categoria disponible } }\\n    pagos { estado metodo monto }\\n    envio { direccion comuna provincia region }\\n  }\\n}\",\"variables\":{\"id\":\"PED-000001\"}}",
+    "cuerpo_respuesta": "{\"data\":{\"resumenPedido\":null}}\n"
+  }
+]

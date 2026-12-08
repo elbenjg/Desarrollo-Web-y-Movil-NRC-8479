@@ -1,0 +1,65 @@
+[
+  {
+    "hora": "2026-11-27T00:11:54-03:00",
+    "metodo": "GET",
+    "ruta": "/dispatch/events",
+    "estado": 200,
+    "cid": "d44cc74e-bba8-4214-9887-adedc4703356",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(flujo SSE)"
+  },
+  {
+    "hora": "2026-11-27T00:11:54-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "2db0882a-480b-4bd6-bbe0-5b1aeef40491",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":0,\"pedidos\":[]}"
+  },
+  {
+    "hora": "2026-11-27T00:11:56-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "da081935-5078-467f-8d89-8e924049108b",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:11:55.565000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:11:55.565000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-27T00:11:56-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "c8d43ff5-709d-473f-bcd2-ff8a2331167e",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:11:55.565000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:11:55.565000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:11:56.307000+00:00\",\"por\":\"payments\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-27T00:11:57-03:00",
+    "metodo": "PATCH",
+    "ruta": "/orders/PED-000001/status",
+    "estado": 200,
+    "cid": "46d88146-25b0-433b-bdeb-7ea38018806e",
+    "cuerpo_solicitud": "{\"estado\":\"EN_PREPARACION\"}",
+    "cuerpo_respuesta": "{\"id\":\"PED-000001\",\"estado\":\"EN_PREPARACION\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:11:55.565000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:11:55.565000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:11:56.307000+00:00\",\"por\":\"payments\"},{\"estado\":\"EN_PREPARACION\",\"fecha\":\"2026-11-27T03:11:57.315000+00:00\",\"por\":\"USR-DESPACHO\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}"
+  },
+  {
+    "hora": "2026-11-27T00:11:57-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "8df1d299-51fc-439c-80fd-95f0a6756720",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"EN_PREPARACION\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:11:55.565000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:11:55.565000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:11:56.307000+00:00\",\"por\":\"payments\"},{\"estado\":\"EN_PREPARACION\",\"fecha\":\"2026-11-27T03:11:57.315000+00:00\",\"por\":\"USR-DESPACHO\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-27T00:11:57-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "b252ab34-1aa3-4e83-b9cb-d92563ee237e",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"EN_PREPARACION\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:11:55.565000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:11:55.565000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:11:56.307000+00:00\",\"por\":\"payments\"},{\"estado\":\"EN_PREPARACION\",\"fecha\":\"2026-11-27T03:11:57.315000+00:00\",\"por\":\"USR-DESPACHO\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  }
+]

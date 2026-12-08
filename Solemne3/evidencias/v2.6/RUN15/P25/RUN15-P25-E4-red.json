@@ -1,0 +1,83 @@
+[
+  {
+    "hora": "2026-11-28T14:55:36-03:00",
+    "metodo": "GET",
+    "ruta": "/admin/users",
+    "estado": 200,
+    "cid": "fc42398c-63a8-4992-879e-8dd9902dab50",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"USR-ADMIN\",\"email\":\"admin@frionatural.cl\",\"roles\":[\"admin\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-ANA\",\"email\":\"ana@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-CAJERO\",\"email\":\"cajero@frionatural.cl\",\"roles\":[\"cajero\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-47F15E60\",\"email\":\"camila.run15.escritorio@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DESPACHO\",\"email\":\"despacho@frionatural.cl\",\"roles\":[\"despacho\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DUENO\",\"email\":\"dueno@frionatural.cl\",\"roles\":[\"dueno\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-PEDRO\",\"email\":\"pedro@correo.cl\",\"roles\":[\"cliente\"],\"activo\":false,\"email_verificado\":true},{\"user_id\":\"CLI-908D0032\",\"email\":\"sinverificar.run15.escritorio@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":false}]"
+  },
+  {
+    "hora": "2026-11-28T14:55:36-03:00",
+    "metodo": "GET",
+    "ruta": "/clients?skip=0&limit=10",
+    "estado": 200,
+    "cid": "7b652a79-557e-407d-a56e-3627ba360c6b",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"CLI-908D0032\",\"run\":\"45888528-1\",\"nombreCompleto\":\"Camila Rojas\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"sinverificar.run15.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"email_verificado\":false,\"activo\":true},{\"user_id\":\"CLI-47F15E60\",\"run\":\"20888526-K\",\"nombreCompleto\":\"Camila Rojas\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"camila.run15.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-ANA\",\"run\":\"11111111-1\",\"nombreCompleto\":\"Ana Pérez Soto\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"ana@correo.cl\",\"telefono\":\"+56 9 1111 2222\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-PEDRO\",\"run\":\"22222222-2\",\"nombreCompleto\":\"Pedro González Rojas\",\"direccion\":\"Los Pinos 456\",\"comuna\":\"Ñuñoa\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"pedro@correo.cl\",\"telefono\":\"+56 9 1234 5678\",\"email_verificado\":true,\"activo\":false}]"
+  },
+  {
+    "hora": "2026-11-28T14:55:36-03:00",
+    "metodo": "POST",
+    "ruta": "/admin/users",
+    "estado": 201,
+    "cid": "5ea13ac8-0de3-4409-9eeb-ec5b59da0189",
+    "cuerpo_solicitud": "{\"email\":\"cajero2.run15.escritorio@frionatural.cl\",\"password\":\"<oculto>\",\"roles\":[\"cajero\"]}",
+    "cuerpo_respuesta": "{\"user_id\":\"USR-C6D36971\",\"email\":\"cajero2.run15.escritorio@frionatural.cl\",\"roles\":[\"cajero\"],\"activo\":true,\"email_verificado\":true}"
+  },
+  {
+    "hora": "2026-11-28T14:55:36-03:00",
+    "metodo": "GET",
+    "ruta": "/admin/users",
+    "estado": 200,
+    "cid": "36319ba7-02ba-4399-82c5-8fadaccddad5",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"USR-ADMIN\",\"email\":\"admin@frionatural.cl\",\"roles\":[\"admin\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-ANA\",\"email\":\"ana@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-C6D36971\",\"email\":\"cajero2.run15.escritorio@frionatural.cl\",\"roles\":[\"cajero\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-CAJERO\",\"email\":\"cajero@frionatural.cl\",\"roles\":[\"cajero\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-47F15E60\",\"email\":\"camila.run15.escritorio@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DESPACHO\",\"email\":\"despacho@frionatural.cl\",\"roles\":[\"despacho\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DUENO\",\"email\":\"dueno@frionatural.cl\",\"roles\":[\"dueno\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-PEDRO\",\"email\":\"pedro@correo.cl\",\"roles\":[\"cliente\"],\"activo\":false,\"email_verificado\":true},{\"user_id\":\"CLI-908D0032\",\"email\":\"sinverificar.run15.escritorio@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":false}]"
+  },
+  {
+    "hora": "2026-11-28T14:55:36-03:00",
+    "metodo": "PUT",
+    "ruta": "/admin/users/USR-C6D36971",
+    "estado": 200,
+    "cid": "ebb1de77-7752-4285-8b62-08e5e0fb5852",
+    "cuerpo_solicitud": "{\"roles\":[\"despacho\"],\"activo\":true}",
+    "cuerpo_respuesta": "{\"user_id\":\"USR-C6D36971\",\"email\":\"cajero2.run15.escritorio@frionatural.cl\",\"roles\":[\"despacho\"],\"activo\":true,\"email_verificado\":true}"
+  },
+  {
+    "hora": "2026-11-28T14:55:36-03:00",
+    "metodo": "GET",
+    "ruta": "/admin/users",
+    "estado": 200,
+    "cid": "fa82d089-74a0-48d8-9208-c69ec37e2f97",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"USR-ADMIN\",\"email\":\"admin@frionatural.cl\",\"roles\":[\"admin\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-ANA\",\"email\":\"ana@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-C6D36971\",\"email\":\"cajero2.run15.escritorio@frionatural.cl\",\"roles\":[\"despacho\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-CAJERO\",\"email\":\"cajero@frionatural.cl\",\"roles\":[\"cajero\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-47F15E60\",\"email\":\"camila.run15.escritorio@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DESPACHO\",\"email\":\"despacho@frionatural.cl\",\"roles\":[\"despacho\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DUENO\",\"email\":\"dueno@frionatural.cl\",\"roles\":[\"dueno\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-PEDRO\",\"email\":\"pedro@correo.cl\",\"roles\":[\"cliente\"],\"activo\":false,\"email_verificado\":true},{\"user_id\":\"CLI-908D0032\",\"email\":\"sinverificar.run15.escritorio@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":false}]"
+  },
+  {
+    "hora": "2026-11-28T14:55:37-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "cid": "7965a17a-db6c-4772-8fcf-4dc14dd44fea",
+    "cuerpo_solicitud": "{\"email\":\"cajero2.run15.escritorio@frionatural.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-28T14:55:37-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "d8b0bc08-aaf7-4794-9632-712c1c27eb1a",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":3,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"total\":12200,\"creado\":\"2026-11-28T17:55:02.623000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-28T17:55:02.623000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-28T17:55:06.900000+00:00\",\"por\":\"payments\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":2,\"subtotal\":13000}],\"total\":13000,\"creado\":\"2026-11-28T17:55:23.690000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-28T17:55:23.690000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"ANULADO\",\"fecha\":\"2026-11-28T17:55:24.239000+00:00\",\"por\":\"CLI-ANA\",\"motivo\":\"Me equivoqué de sabor\"}],\"motivo_anulacion\":\"Me equivoqué de sabor\",\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000004\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":1,\"subtotal\":6500}],\"total\":6500,\"creado\":\"2026-11-28T17:55:25.227000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-28T17:55:25.227000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-28T14:55:37-03:00",
+    "metodo": "GET",
+    "ruta": "/dispatch/events",
+    "estado": 200,
+    "cid": "b0882204-429c-48c5-998b-dccdd7564c04",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(flujo SSE)"
+  }
+]

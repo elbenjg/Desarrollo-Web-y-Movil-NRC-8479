@@ -1,0 +1,20 @@
+[
+  {
+    "hora": "2026-11-27T00:06:58-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "fee49ac3-59cf-4a24-b99c-91413af9d9a1",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "{\"data\":{\"pedidos\":{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T03:06:38.919000+00:00\"}]}}}\n"
+  },
+  {
+    "hora": "2026-11-27T00:06:59-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 400,
+    "cid": "a81e215e-5f68-418c-9a30-2f13ee7bc6e7",
+    "cuerpo_solicitud": "{\"query\":\"{ pedidos { pedidos { items { producto { id { x } } } } } }\"}",
+    "cuerpo_respuesta": "{\"errors\":[{\"message\":\"Consulta demasiado profunda (máximo 5)\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"}},{\"message\":\"Field \\\"id\\\" must not have a selection since type \\\"Int!\\\" has no subfields.\",\"extensions\":{\"code\":\"GRAPHQL_VALIDATION_FAILED\"}}]}\n"
+  }
+]

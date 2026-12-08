@@ -1,0 +1,28 @@
+{
+  "pago": {
+    "id": "PAG-6ACDE2EC72",
+    "order_id": "PED-000001",
+    "user_id": "CLI-ANA",
+    "monto": 12200,
+    "metodo": "Webpay",
+    "estado": "APROBADO",
+    "provider_ref": "SBX-a7d8f043d4397ced",
+    "creado": "2026-11-27 02:38:08.224000+00:00"
+  },
+  "pedido": {
+    "id": "PED-000001",
+    "estado": "PAGADO",
+    "historial": [
+      {
+        "estado": "PENDIENTE_PAGO",
+        "fecha": "2026-11-27 02:38:04.428000+00:00",
+        "por": "CLI-ANA"
+      },
+      {
+        "estado": "PAGADO",
+        "fecha": "2026-11-27 02:38:09.175000+00:00",
+        "por": "payments"
+      }
+    ]
+  }
+}

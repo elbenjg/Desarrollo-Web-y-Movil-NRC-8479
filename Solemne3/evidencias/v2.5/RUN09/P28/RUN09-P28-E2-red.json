@@ -1,0 +1,38 @@
+[
+  {
+    "hora": "2026-11-27T00:07:18-03:00",
+    "metodo": "GET",
+    "ruta": "/dispatch/events",
+    "estado": 200,
+    "cid": "d48a111a-26d0-4204-b005-00768dd1ec70",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(flujo SSE)"
+  },
+  {
+    "hora": "2026-11-27T00:07:18-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "45fcdd86-1aea-4486-93f4-80198131f8c4",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":4,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"total\":12200,\"creado\":\"2026-11-27T03:06:38.919000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:06:38.919000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:06:43.169000+00:00\",\"por\":\"payments\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":2,\"subtotal\":13000}],\"total\":13000,\"creado\":\"2026-11-27T03:06:59.906000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:06:59.906000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"ANULADO\",\"fecha\":\"2026-11-27T03:07:00.219000+00:00\",\"por\":\"CLI-ANA\",\"motivo\":\"Me equivoqué de sabor\"}],\"motivo_anulacion\":\"Me equivoqué de sabor\",\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000004\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":1,\"subtotal\":6500}],\"total\":6500,\"creado\":\"2026-11-27T03:07:01.186000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:07:01.186000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000005\",\"estado\":\"EN_PREPARACION\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:07:15.589000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:07:15.589000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:07:16.337000+00:00\",\"por\":\"payments\"},{\"estado\":\"EN_PREPARACION\",\"fecha\":\"2026-11-27T03:07:17.769000+00:00\",\"por\":\"USR-DESPACHO\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-27T00:07:24-03:00",
+    "metodo": "GET",
+    "ruta": "/dispatch/events",
+    "estado": 200,
+    "cid": "42559c9c-c7aa-4816-99ed-ccff213a9db4",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(flujo SSE)"
+  },
+  {
+    "hora": "2026-11-27T00:07:24-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "e3b265a1-113a-4db5-a256-fe7ba925b1e7",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":5,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"total\":12200,\"creado\":\"2026-11-27T03:06:38.919000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:06:38.919000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:06:43.169000+00:00\",\"por\":\"payments\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":2,\"subtotal\":13000}],\"total\":13000,\"creado\":\"2026-11-27T03:06:59.906000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:06:59.906000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"ANULADO\",\"fecha\":\"2026-11-27T03:07:00.219000+00:00\",\"por\":\"CLI-ANA\",\"motivo\":\"Me equivoqué de sabor\"}],\"motivo_anulacion\":\"Me equivoqué de sabor\",\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000004\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":1,\"subtotal\":6500}],\"total\":6500,\"creado\":\"2026-11-27T03:07:01.186000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:07:01.186000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000005\",\"estado\":\"EN_PREPARACION\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:07:15.589000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:07:15.589000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:07:16.337000+00:00\",\"por\":\"payments\"},{\"estado\":\"EN_PREPARACION\",\"fecha\":\"2026-11-27T03:07:17.769000+00:00\",\"por\":\"USR-DESPACHO\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000006\",\"estado\":\"PAGADO\",\"items\":[{\"product_id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"precio_unitario\":7900,\"cantidad\":1,\"subtotal\":7900}],\"total\":7900,\"creado\":\"2026-11-27T03:07:23.275000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:07:23.275000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:07:24.047000+00:00\",\"por\":\"payments\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  }
+]

@@ -1,0 +1,4 @@
+2026-11-27 03:07:55,710 gateway cid=ab9a4e34-1cac-4065-99b4-dce6aa0d1fad S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-27 03:07:55,743 auth cid=ab9a4e34-1cac-4065-99b4-dce6aa0d1fad login rechazado: credenciales inválidas
+2026-11-27 03:07:55,744 auth cid=ab9a4e34-1cac-4065-99b4-dce6aa0d1fad POST /login -> 401 (32.6 ms)
+2026-11-27 03:07:55,745 gateway cid=ab9a4e34-1cac-4065-99b4-dce6aa0d1fad POST /api/v1/auth/login -> 401 (36.1 ms)

@@ -1,0 +1,12 @@
+2026-11-28 17:57:01,094 gateway cid=2f28b53c-1935-4023-9ead-e553f558fd73 S09 permitido (anonimo), enrutado a clients POST /clients
+2026-11-28 17:57:01,152 auth cid=2f28b53c-1935-4023-9ead-e553f558fd73 POST /users -> 201 (33.9 ms)
+2026-11-28 17:57:01,166 clients cid=2f28b53c-1935-4023-9ead-e553f558fd73 POST /clients -> 201 (58.4 ms)
+2026-11-28 17:57:01,168 gateway cid=2f28b53c-1935-4023-9ead-e553f558fd73 POST /api/v1/clients -> 201 (74.0 ms)
+2026-11-28 17:57:01,259 gateway cid=5bd20b15-a3b6-47c9-902b-ccea5f5d10a7 S10 permitido (anonimo), enrutado a clients POST /clients/verify-email
+2026-11-28 17:57:01,265 auth cid=5bd20b15-a3b6-47c9-902b-ccea5f5d10a7 POST /internal/users/CLI-88C168DB/verify -> 200 (1.7 ms)
+2026-11-28 17:57:01,267 clients cid=5bd20b15-a3b6-47c9-902b-ccea5f5d10a7 POST /clients/verify-email -> 200 (6.7 ms)
+2026-11-28 17:57:01,268 gateway cid=5bd20b15-a3b6-47c9-902b-ccea5f5d10a7 POST /api/v1/clients/verify-email -> 200 (9.8 ms)
+2026-11-28 17:57:01,709 gateway cid=26818879-b047-4aaa-8cf5-503c96286082 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-28 17:57:01,742 auth cid=26818879-b047-4aaa-8cf5-503c96286082 login correcto: sesión creada para user_id=CLI-88C168DB roles=cliente
+2026-11-28 17:57:01,743 auth cid=26818879-b047-4aaa-8cf5-503c96286082 POST /login -> 200 (32.9 ms)
+2026-11-28 17:57:01,744 gateway cid=26818879-b047-4aaa-8cf5-503c96286082 POST /api/v1/auth/login -> 200 (36.1 ms)

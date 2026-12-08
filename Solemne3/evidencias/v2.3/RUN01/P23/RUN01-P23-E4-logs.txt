@@ -1,0 +1,3 @@
+2026-11-27 02:35:47,315 gateway cid=ad8ebacb-1423-40e0-96ef-023a26a73980 S17 permitido (anonimo), enrutado a clients POST /contact
+2026-11-27 02:35:47,329 clients cid=ad8ebacb-1423-40e0-96ef-023a26a73980 POST /contact -> 201 (12.8 ms)
+2026-11-27 02:35:47,330 gateway cid=ad8ebacb-1423-40e0-96ef-023a26a73980 POST /api/v1/contact -> 201 (15.9 ms)

@@ -1,0 +1,65 @@
+[
+  {
+    "hora": "2026-11-26T23:35:48-03:00",
+    "metodo": "GET",
+    "ruta": "/admin/users",
+    "estado": 200,
+    "cid": "940e37ba-7e21-4f3b-b5d7-5552d38cdf9d",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"USR-ADMIN\",\"email\":\"admin@frionatural.cl\",\"roles\":[\"admin\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-ANA\",\"email\":\"ana@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-CAJERO\",\"email\":\"cajero@frionatural.cl\",\"roles\":[\"cajero\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-7D9020B3\",\"email\":\"camila.run01.escritorio@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DESPACHO\",\"email\":\"despacho@frionatural.cl\",\"roles\":[\"despacho\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DUENO\",\"email\":\"dueno@frionatural.cl\",\"roles\":[\"dueno\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-PEDRO\",\"email\":\"pedro@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-4B428BFF\",\"email\":\"sinverificar.run01.escritorio@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":false}]"
+  },
+  {
+    "hora": "2026-11-26T23:35:48-03:00",
+    "metodo": "GET",
+    "ruta": "/clients?skip=0&limit=10",
+    "estado": 200,
+    "cid": "24124288-c0b4-432c-9704-106815747d63",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"CLI-4B428BFF\",\"run\":\"45746942-K\",\"nombreCompleto\":\"Camila Rojas\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"sinverificar.run01.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"email_verificado\":false,\"activo\":true},{\"user_id\":\"CLI-7D9020B3\",\"run\":\"20746940-8\",\"nombreCompleto\":\"Camila Rojas\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"camila.run01.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-ANA\",\"run\":\"11111111-1\",\"nombreCompleto\":\"Ana Pérez Soto\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"ana@correo.cl\",\"telefono\":\"+56 9 1111 2222\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-PEDRO\",\"run\":\"22222222-2\",\"nombreCompleto\":\"Pedro González Rojas\",\"direccion\":\"Los Pinos 456\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"pedro@correo.cl\",\"telefono\":\"+56 9 1234 5678\",\"email_verificado\":true,\"activo\":true}]"
+  },
+  {
+    "hora": "2026-11-26T23:35:48-03:00",
+    "metodo": "PUT",
+    "ruta": "/clients/CLI-PEDRO",
+    "estado": 200,
+    "cid": "ca9dcb49-7f8d-49e5-b3d4-5c80e5dee875",
+    "cuerpo_solicitud": "{\"nombreCompleto\":\"Pedro González Rojas\",\"telefono\":\"+56 9 1234 5678\",\"direccion\":\"Los Pinos 456\",\"comuna\":\"Ñuñoa\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\"}",
+    "cuerpo_respuesta": "{\"user_id\":\"CLI-PEDRO\",\"run\":\"22222222-2\",\"nombreCompleto\":\"Pedro González Rojas\",\"direccion\":\"Los Pinos 456\",\"comuna\":\"Ñuñoa\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"pedro@correo.cl\",\"telefono\":\"+56 9 1234 5678\",\"email_verificado\":true,\"activo\":true}"
+  },
+  {
+    "hora": "2026-11-26T23:35:48-03:00",
+    "metodo": "GET",
+    "ruta": "/clients?skip=0&limit=10",
+    "estado": 200,
+    "cid": "0cb51b53-1fcc-4423-8c52-0098d3d3f362",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"CLI-4B428BFF\",\"run\":\"45746942-K\",\"nombreCompleto\":\"Camila Rojas\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"sinverificar.run01.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"email_verificado\":false,\"activo\":true},{\"user_id\":\"CLI-7D9020B3\",\"run\":\"20746940-8\",\"nombreCompleto\":\"Camila Rojas\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"camila.run01.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-ANA\",\"run\":\"11111111-1\",\"nombreCompleto\":\"Ana Pérez Soto\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"ana@correo.cl\",\"telefono\":\"+56 9 1111 2222\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-PEDRO\",\"run\":\"22222222-2\",\"nombreCompleto\":\"Pedro González Rojas\",\"direccion\":\"Los Pinos 456\",\"comuna\":\"Ñuñoa\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"pedro@correo.cl\",\"telefono\":\"+56 9 1234 5678\",\"email_verificado\":true,\"activo\":true}]"
+  },
+  {
+    "hora": "2026-11-26T23:35:48-03:00",
+    "metodo": "DELETE",
+    "ruta": "/clients/CLI-PEDRO",
+    "estado": 204,
+    "cid": "16694287-068f-4c07-9ed4-717875564903",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": ""
+  },
+  {
+    "hora": "2026-11-26T23:35:48-03:00",
+    "metodo": "GET",
+    "ruta": "/clients?skip=0&limit=10",
+    "estado": 200,
+    "cid": "2bd4741c-53a7-4fd3-b8a4-67221f737313",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"CLI-4B428BFF\",\"run\":\"45746942-K\",\"nombreCompleto\":\"Camila Rojas\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"sinverificar.run01.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"email_verificado\":false,\"activo\":true},{\"user_id\":\"CLI-7D9020B3\",\"run\":\"20746940-8\",\"nombreCompleto\":\"Camila Rojas\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"camila.run01.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-ANA\",\"run\":\"11111111-1\",\"nombreCompleto\":\"Ana Pérez Soto\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"ana@correo.cl\",\"telefono\":\"+56 9 1111 2222\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-PEDRO\",\"run\":\"22222222-2\",\"nombreCompleto\":\"Pedro González Rojas\",\"direccion\":\"Los Pinos 456\",\"comuna\":\"Ñuñoa\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"pedro@correo.cl\",\"telefono\":\"+56 9 1234 5678\",\"email_verificado\":true,\"activo\":false}]"
+  },
+  {
+    "hora": "2026-11-26T23:35:49-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 403,
+    "cid": "5ccb7952-bd7c-4ea1-a454-88f6d41e05e2",
+    "cuerpo_solicitud": "{\"email\":\"pedro@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Cuenta deshabilitada\"}"
+  }
+]

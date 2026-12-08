@@ -1,0 +1,30 @@
+2026-11-27 02:32:56,231 auth cid=9afe8f00-2011-4dc5-9de0-b13652ea44cc introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:56,232 auth cid=9afe8f00-2011-4dc5-9de0-b13652ea44cc POST /introspect -> 200 (2.0 ms)
+2026-11-27 02:32:56,232 gateway cid=9afe8f00-2011-4dc5-9de0-b13652ea44cc Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:56,232 gateway cid=9afe8f00-2011-4dc5-9de0-b13652ea44cc S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 02:32:56,234 inventory cid=9afe8f00-2011-4dc5-9de0-b13652ea44cc secreto interno verificado
+2026-11-27 02:32:56,235 inventory cid=9afe8f00-2011-4dc5-9de0-b13652ea44cc MongoDB fn_inventory.products find: filtro={'disponible': True} -> 7 productos
+2026-11-27 02:32:56,236 inventory cid=9afe8f00-2011-4dc5-9de0-b13652ea44cc GET /products -> 200 (2.2 ms)
+2026-11-27 02:32:56,237 gateway cid=9afe8f00-2011-4dc5-9de0-b13652ea44cc GET /api/v1/products -> 200 (8.7 ms)
+2026-11-27 02:32:56,409 auth cid=234ad970-dbaa-422a-b6db-f819f3349fff POST /introspect -> 200 (2.7 ms)
+2026-11-27 02:32:56,409 auth cid=234ad970-dbaa-422a-b6db-f819f3349fff introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:56,410 gateway cid=234ad970-dbaa-422a-b6db-f819f3349fff Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:56,410 gateway cid=234ad970-dbaa-422a-b6db-f819f3349fff S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 02:32:56,412 inventory cid=234ad970-dbaa-422a-b6db-f819f3349fff secreto interno verificado
+2026-11-27 02:32:56,414 inventory cid=234ad970-dbaa-422a-b6db-f819f3349fff GET /products -> 200 (3.3 ms)
+2026-11-27 02:32:56,414 inventory cid=234ad970-dbaa-422a-b6db-f819f3349fff MongoDB fn_inventory.products find: filtro={'disponible': True} -> 7 productos
+2026-11-27 02:32:56,416 gateway cid=234ad970-dbaa-422a-b6db-f819f3349fff GET /api/v1/products -> 200 (11.1 ms)
+2026-11-27 02:32:56,897 auth cid=a3eec1e1-e3b5-4cbe-951d-caf535c4145c introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:56,898 auth cid=a3eec1e1-e3b5-4cbe-951d-caf535c4145c POST /introspect -> 200 (2.0 ms)
+2026-11-27 02:32:56,899 gateway cid=a3eec1e1-e3b5-4cbe-951d-caf535c4145c Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:56,899 gateway cid=a3eec1e1-e3b5-4cbe-951d-caf535c4145c S18 permitido (cliente), enrutado a orders POST /orders
+2026-11-27 02:32:56,930 inventory cid=a3eec1e1-e3b5-4cbe-951d-caf535c4145c secreto interno verificado
+2026-11-27 02:32:56,933 inventory cid=a3eec1e1-e3b5-4cbe-951d-caf535c4145c POST /internal/reserve -> 200 (4.1 ms)
+2026-11-27 02:32:56,937 orders cid=a3eec1e1-e3b5-4cbe-951d-caf535c4145c POST /orders -> 201 (24.9 ms)
+2026-11-27 02:32:56,938 gateway cid=a3eec1e1-e3b5-4cbe-951d-caf535c4145c POST /api/v1/orders -> 201 (44.9 ms)
+2026-11-27 02:32:56,961 auth cid=a116893f-6433-4c3c-80af-17874a9ac0d6 POST /introspect -> 200 (2.6 ms)
+2026-11-27 02:32:56,961 auth cid=a116893f-6433-4c3c-80af-17874a9ac0d6 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:56,962 gateway cid=a116893f-6433-4c3c-80af-17874a9ac0d6 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:56,962 gateway cid=a116893f-6433-4c3c-80af-17874a9ac0d6 S20 permitido (sesion), enrutado a orders GET /orders/PED-000001
+2026-11-27 02:32:56,965 orders cid=a116893f-6433-4c3c-80af-17874a9ac0d6 GET /orders/PED-000001 -> 200 (2.1 ms)
+2026-11-27 02:32:56,966 gateway cid=a116893f-6433-4c3c-80af-17874a9ac0d6 GET /api/v1/orders/PED-000001 -> 200 (9.9 ms)

@@ -1,0 +1,54 @@
+2026-11-27 02:35:38,242 auth cid=aux-run01-p17-538ac85e POST /introspect -> 200 (1.8 ms)
+2026-11-27 02:35:38,242 auth cid=aux-run01-p17-538ac85e introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,243 gateway cid=aux-run01-p17-538ac85e Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,243 gateway cid=aux-run01-p17-538ac85e S18 permitido (cliente), enrutado a orders POST /orders
+2026-11-27 02:35:38,251 inventory cid=aux-run01-p17-538ac85e secreto interno verificado
+2026-11-27 02:35:38,253 inventory cid=aux-run01-p17-538ac85e POST /internal/reserve -> 200 (3.2 ms)
+2026-11-27 02:35:38,256 orders cid=aux-run01-p17-538ac85e POST /orders -> 201 (10.2 ms)
+2026-11-27 02:35:38,257 gateway cid=aux-run01-p17-538ac85e POST /api/v1/orders -> 201 (17.6 ms)
+2026-11-27 02:35:38,386 auth cid=8a0d34a9-519e-4766-9ca7-12d01538fdcb POST /introspect -> 200 (1.9 ms)
+2026-11-27 02:35:38,386 auth cid=8a0d34a9-519e-4766-9ca7-12d01538fdcb introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,387 gateway cid=8a0d34a9-519e-4766-9ca7-12d01538fdcb Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,387 gateway cid=8a0d34a9-519e-4766-9ca7-12d01538fdcb S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:35:38,393 orders cid=8a0d34a9-519e-4766-9ca7-12d01538fdcb GET /orders -> 200 (2.8 ms)
+2026-11-27 02:35:38,395 gateway cid=8a0d34a9-519e-4766-9ca7-12d01538fdcb POST /api/v1/graphql -> 200 (12.0 ms)
+2026-11-27 02:35:38,477 auth cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 POST /introspect -> 200 (2.4 ms)
+2026-11-27 02:35:38,477 auth cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,478 gateway cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,479 gateway cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:35:38,483 orders cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 GET /orders/PED-000003 -> 200 (2.0 ms)
+2026-11-27 02:35:38,486 inventory cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 secreto interno verificado
+2026-11-27 02:35:38,487 inventory cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 GET /products -> 200 (2.1 ms)
+2026-11-27 02:35:38,487 inventory cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 MongoDB fn_inventory.products find: filtro={'id': {'$in': [4]}} -> 1 productos
+2026-11-27 02:35:38,487 payments cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 GET /payments -> 200 (2.0 ms)
+2026-11-27 02:35:38,490 gateway cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 POST /api/v1/graphql -> 200 (16.5 ms)
+2026-11-27 02:35:38,562 auth cid=be4eae5b-13ec-4d77-830d-739d8533dc5e POST /introspect -> 200 (2.4 ms)
+2026-11-27 02:35:38,562 auth cid=be4eae5b-13ec-4d77-830d-739d8533dc5e introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,563 gateway cid=be4eae5b-13ec-4d77-830d-739d8533dc5e Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,563 gateway cid=be4eae5b-13ec-4d77-830d-739d8533dc5e S21 permitido (cliente/admin), enrutado a orders POST /orders/PED-000003/cancel
+2026-11-27 02:35:38,571 inventory cid=be4eae5b-13ec-4d77-830d-739d8533dc5e secreto interno verificado
+2026-11-27 02:35:38,574 inventory cid=be4eae5b-13ec-4d77-830d-739d8533dc5e POST /internal/release/PED-000003 -> 200 (2.9 ms)
+2026-11-27 02:35:38,575 orders cid=be4eae5b-13ec-4d77-830d-739d8533dc5e POST /orders/PED-000003/cancel -> 200 (10.4 ms)
+2026-11-27 02:35:38,576 gateway cid=be4eae5b-13ec-4d77-830d-739d8533dc5e POST /api/v1/orders/PED-000003/cancel -> 200 (18.4 ms)
+2026-11-27 02:35:38,583 auth cid=7c717f75-8a5c-48b1-ad37-bfceaa4a4d53 POST /introspect -> 200 (2.0 ms)
+2026-11-27 02:35:38,583 auth cid=7c717f75-8a5c-48b1-ad37-bfceaa4a4d53 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,584 gateway cid=7c717f75-8a5c-48b1-ad37-bfceaa4a4d53 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,584 gateway cid=7c717f75-8a5c-48b1-ad37-bfceaa4a4d53 S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:35:38,590 orders cid=7c717f75-8a5c-48b1-ad37-bfceaa4a4d53 GET /orders -> 200 (3.3 ms)
+2026-11-27 02:35:38,592 gateway cid=7c717f75-8a5c-48b1-ad37-bfceaa4a4d53 POST /api/v1/graphql -> 200 (13.1 ms)
+2026-11-27 02:35:38,599 auth cid=2c14af1f-159a-453c-8302-a24c8915577b introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,600 auth cid=2c14af1f-159a-453c-8302-a24c8915577b POST /introspect -> 200 (2.1 ms)
+2026-11-27 02:35:38,601 gateway cid=2c14af1f-159a-453c-8302-a24c8915577b Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:35:38,601 gateway cid=2c14af1f-159a-453c-8302-a24c8915577b S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:35:38,605 orders cid=2c14af1f-159a-453c-8302-a24c8915577b GET /orders/PED-000003 -> 200 (2.0 ms)
+2026-11-27 02:35:38,608 inventory cid=2c14af1f-159a-453c-8302-a24c8915577b secreto interno verificado
+2026-11-27 02:35:38,609 inventory cid=2c14af1f-159a-453c-8302-a24c8915577b MongoDB fn_inventory.products find: filtro={'id': {'$in': [4]}} -> 1 productos
+2026-11-27 02:35:38,610 inventory cid=2c14af1f-159a-453c-8302-a24c8915577b GET /products -> 200 (2.3 ms)
+2026-11-27 02:35:38,610 payments cid=2c14af1f-159a-453c-8302-a24c8915577b GET /payments -> 200 (2.2 ms)
+2026-11-27 02:35:38,613 gateway cid=2c14af1f-159a-453c-8302-a24c8915577b POST /api/v1/graphql -> 200 (16.7 ms)
+cid=2c14af1f-159a-453c-8302-a24c8915577b POST / -> 200 (9 ms)
+cid=2c14af1f-159a-453c-8302-a24c8915577b inventory lote ids=4
+cid=7c717f75-8a5c-48b1-ad37-bfceaa4a4d53 POST / -> 200 (6 ms)
+cid=8a0d34a9-519e-4766-9ca7-12d01538fdcb POST / -> 200 (6 ms)
+cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 POST / -> 200 (9 ms)
+cid=d72a6079-76ea-48f5-a015-9306f0c5fc46 inventory lote ids=4

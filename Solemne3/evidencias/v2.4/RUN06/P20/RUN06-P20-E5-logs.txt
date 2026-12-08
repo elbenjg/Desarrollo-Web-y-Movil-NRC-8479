@@ -1,0 +1,10 @@
+2026-11-27 02:56:45,723 gateway cid=dd158371-c418-4155-bd6d-4cc033df6733 S09 permitido (anonimo), enrutado a clients POST /clients
+2026-11-27 02:56:45,763 auth cid=dd158371-c418-4155-bd6d-4cc033df6733 POST /users -> 201 (34.3 ms)
+2026-11-27 02:56:45,766 clients cid=dd158371-c418-4155-bd6d-4cc033df6733 POST /clients -> 201 (41.8 ms)
+2026-11-27 02:56:45,767 gateway cid=dd158371-c418-4155-bd6d-4cc033df6733 POST /api/v1/clients -> 201 (45.3 ms)
+2026-11-27 02:56:45,838 gateway cid=e8e15595-9462-4569-ae97-c6a4ef567c3b S10 permitido (anonimo), enrutado a clients POST /clients/verify-email
+2026-11-27 02:56:45,841 clients cid=e8e15595-9462-4569-ae97-c6a4ef567c3b POST /clients/verify-email -> 400 (1.9 ms)
+2026-11-27 02:56:45,843 gateway cid=e8e15595-9462-4569-ae97-c6a4ef567c3b POST /api/v1/clients/verify-email -> 400 (4.9 ms)
+2026-11-27 02:56:46,288 gateway cid=25dd1e6d-0d68-4d2f-9d85-db8375fc01d6 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-27 02:56:46,321 auth cid=25dd1e6d-0d68-4d2f-9d85-db8375fc01d6 POST /login -> 403 (32.3 ms)
+2026-11-27 02:56:46,323 gateway cid=25dd1e6d-0d68-4d2f-9d85-db8375fc01d6 POST /api/v1/auth/login -> 403 (35.8 ms)

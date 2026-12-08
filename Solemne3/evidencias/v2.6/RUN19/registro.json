@@ -1,0 +1,78 @@
+{
+  "Ejecución": "RUN19",
+  "Fecha y hora de inicio": "2026-11-28T15:04:18-03:00",
+  "Ejecutor": "Benjamín (script lanzado en su equipo)",
+  "Versión": "v2.6",
+  "Protocolo": "v1 (27-11-2026)",
+  "Entorno": "Docker Compose local, Windows 11; límite general del gateway 600/min (el de inicio de sesión se mantiene en 20/min)",
+  "Estado inicial": "Sin restaurar",
+  "Navegador": "Google Chrome 158.0.8127.88 controlado por Playwright",
+  "Viewport": "escritorio 1366 x 768",
+  "Pruebas": "P08",
+  "Fecha y hora de término": "2026-11-28T15:04:20-03:00",
+  "resultados": [
+    {
+      "prueba": "P08",
+      "flujo": "F03",
+      "criterio": "CA03",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-28T15:04:18-03:00",
+      "duracion_s": 2.5,
+      "esperado": [
+        "Los productos y precios de la carta son los de S01 con disponible=true.",
+        "Tras el cambio, el producto 6 no aparece."
+      ],
+      "observado": [
+        "La carta muestra los productos [1, 2, 3, 4, 5, 6, 7], los mismos de S01.",
+        "Los nombres de la carta coinciden con S01.",
+        "El admin marcó el producto 6 como no disponible.",
+        "Tras recargar, el producto 6 ya no aparece en la carta.",
+        "Restauración: el producto 6 vuelve a estar disponible."
+      ],
+      "cids_frontend": [
+        "2224eb8e-1e07-4d59-a329-11b171f667dc",
+        "8e124782-fdeb-43bb-968b-d2e8aabf7c62"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN19-P08-E1",
+          "tipo": "datos",
+          "descripcion": "Productos de S01 (available=true)",
+          "archivo": "evidencias/v2.6/RUN19/P08/RUN19-P08-E1-datos.json"
+        },
+        {
+          "id": "RUN19-P08-E2",
+          "tipo": "captura",
+          "descripcion": "Carta con todos los productos disponibles",
+          "archivo": "evidencias/v2.6/RUN19/P08/RUN19-P08-E2-captura.jpg"
+        },
+        {
+          "id": "RUN19-P08-E3",
+          "tipo": "captura",
+          "descripcion": "Carta sin el producto 6",
+          "archivo": "evidencias/v2.6/RUN19/P08/RUN19-P08-E3-captura.jpg"
+        },
+        {
+          "id": "RUN19-P08-E4",
+          "tipo": "datos",
+          "descripcion": "Producto 6 en MongoDB",
+          "archivo": "evidencias/v2.6/RUN19/P08/RUN19-P08-E4-datos.json"
+        },
+        {
+          "id": "RUN19-P08-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.6/RUN19/P08/RUN19-P08-E5-red.json"
+        },
+        {
+          "id": "RUN19-P08-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.6/RUN19/P08/RUN19-P08-E6-logs.txt"
+        }
+      ]
+    }
+  ]
+}

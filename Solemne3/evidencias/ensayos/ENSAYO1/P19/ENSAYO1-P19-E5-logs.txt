@@ -1,0 +1,13 @@
+2026-11-27 02:28:19,763 gateway cid=9b2cd659-9d36-413f-bb80-99e10aa68c34 S09 permitido (anonimo), enrutado a clients POST /clients
+2026-11-27 02:28:19,763 gateway cid=9b2cd659-9d36-413f-bb80-99e10aa68c34 Vault: secretos leídos de secret/gateway (caché 60 s)
+2026-11-27 02:28:19,822 auth cid=9b2cd659-9d36-413f-bb80-99e10aa68c34 POST /users -> 201 (35.0 ms)
+2026-11-27 02:28:19,837 clients cid=9b2cd659-9d36-413f-bb80-99e10aa68c34 POST /clients -> 201 (60.7 ms)
+2026-11-27 02:28:19,838 gateway cid=9b2cd659-9d36-413f-bb80-99e10aa68c34 POST /api/v1/clients -> 201 (79.1 ms)
+2026-11-27 02:28:19,922 gateway cid=0f76e384-5abe-4133-a0de-4eb0e1893730 S10 permitido (anonimo), enrutado a clients POST /clients/verify-email
+2026-11-27 02:28:19,927 auth cid=0f76e384-5abe-4133-a0de-4eb0e1893730 POST /internal/users/CLI-54335B5C/verify -> 200 (1.5 ms)
+2026-11-27 02:28:19,929 clients cid=0f76e384-5abe-4133-a0de-4eb0e1893730 POST /clients/verify-email -> 200 (6.5 ms)
+2026-11-27 02:28:19,930 gateway cid=0f76e384-5abe-4133-a0de-4eb0e1893730 POST /api/v1/clients/verify-email -> 200 (9.2 ms)
+2026-11-27 02:28:20,372 gateway cid=9bf5a776-557a-4738-ba9e-10adbf13cbf6 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-27 02:28:20,406 auth cid=9bf5a776-557a-4738-ba9e-10adbf13cbf6 POST /login -> 200 (32.3 ms)
+2026-11-27 02:28:20,406 auth cid=9bf5a776-557a-4738-ba9e-10adbf13cbf6 login correcto: sesión creada para user_id=CLI-54335B5C roles=cliente
+2026-11-27 02:28:20,407 gateway cid=9bf5a776-557a-4738-ba9e-10adbf13cbf6 POST /api/v1/auth/login -> 200 (35.4 ms)

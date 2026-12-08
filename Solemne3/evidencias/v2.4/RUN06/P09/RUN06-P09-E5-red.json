@@ -1,0 +1,38 @@
+[
+  {
+    "hora": "2026-11-26T23:56:21-03:00",
+    "metodo": "GET",
+    "ruta": "/products?available=true",
+    "estado": 200,
+    "cid": "ab38d9eb-f787-409f-86ea-fa7f0cb60246",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:56:22-03:00",
+    "metodo": "GET",
+    "ruta": "/products?available=true",
+    "estado": 200,
+    "cid": "f79ce406-2d56-42cc-a722-bd39cb391c09",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:56:22-03:00",
+    "metodo": "POST",
+    "ruta": "/orders",
+    "estado": 201,
+    "cid": "6fa50243-05de-4c9c-88d7-e05d760145fd",
+    "cuerpo_solicitud": "{\"items\":[{\"product_id\":1,\"cantidad\":2},{\"product_id\":3,\"cantidad\":1}],\"envio\":{\"comuna\":\"Maipú\",\"direccion\":\"Av. Pajaritos 1234\",\"region\":\"Metropolitana\",\"provincia\":\"Santiago\"}}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:56:22-03:00",
+    "metodo": "GET",
+    "ruta": "/orders/PED-000001",
+    "estado": 200,
+    "cid": "cd4cfae5-3ebb-439a-905b-42f1578c6c2e",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"id\":\"PED-000001\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"total\":12200,\"creado\":\"2026-11-27T02:56:22.492000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T02:56:22.492000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}"
+  }
+]

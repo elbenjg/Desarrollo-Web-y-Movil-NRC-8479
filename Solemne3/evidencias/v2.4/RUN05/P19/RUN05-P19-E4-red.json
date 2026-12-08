@@ -1,0 +1,29 @@
+[
+  {
+    "hora": "2026-11-26T23:54:39-03:00",
+    "metodo": "POST",
+    "ruta": "/clients",
+    "estado": 201,
+    "cid": "da915458-b059-492e-8be7-1d3bd0c768f3",
+    "cuerpo_solicitud": "{\"nombreCompleto\":\"Camila Rojas\",\"run\":\"20.748.079-7\",\"direccion\":\"Calle 1\",\"comuna\":\"Maipú\",\"region\":\"Metropolitana\",\"provincia\":\"Santiago\",\"fechaNacimiento\":\"2000-01-15\",\"sexo\":\"Femenino\",\"correo\":\"camila.run05.escritorio@correo.cl\",\"telefono\":\"+56 9 8765 4321\",\"clave\":\"<oculto>\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:54:39-03:00",
+    "metodo": "POST",
+    "ruta": "/clients/verify-email",
+    "estado": 200,
+    "cid": "d79172b9-ed72-41b7-a523-74955d7d08ed",
+    "cuerpo_solicitud": "{\"token\":\"<oculto>\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:54:39-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 200,
+    "cid": "7d452cf7-5f90-4644-b120-be9708eac462",
+    "cuerpo_solicitud": "{\"email\":\"camila.run05.escritorio@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  }
+]

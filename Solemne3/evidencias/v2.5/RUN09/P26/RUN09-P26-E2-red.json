@@ -1,0 +1,11 @@
+[
+  {
+    "hora": "2026-11-27T00:07:14-03:00",
+    "metodo": "GET",
+    "ruta": "/admin/users",
+    "estado": 403,
+    "cid": "94c529fe-e548-4bc0-bd5c-0f45b677519e",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"detail\":\"Rol sin permiso para esta operación\"}"
+  }
+]

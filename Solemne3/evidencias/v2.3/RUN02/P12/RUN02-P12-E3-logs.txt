@@ -1,0 +1,3 @@
+2026-11-27 02:37:00,827 gateway cid=aux-run02-p12-e61288ae S28 permitido (anonimo), enrutado a payments POST /webhook
+2026-11-27 02:37:00,831 payments cid=aux-run02-p12-e61288ae POST /webhook -> 200 (2.1 ms)
+2026-11-27 02:37:00,832 gateway cid=aux-run02-p12-e61288ae POST /api/v1/payments/webhook -> 200 (4.7 ms)

@@ -1,0 +1,5 @@
+Regresión del backend (pytest) sobre la versión v2.3, inicio 2026-11-26T23:39:59-03:00
+
+..........................................                               [100%]
+42 passed in 134.54s (0:02:14)
+

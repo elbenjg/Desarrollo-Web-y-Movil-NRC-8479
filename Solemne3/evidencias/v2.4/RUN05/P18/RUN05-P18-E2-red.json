@@ -1,0 +1,20 @@
+[
+  {
+    "hora": "2026-11-26T23:54:37-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "0a4a2178-f905-4b94-a998-cc4f8daa155b",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "{\"data\":{\"pedidos\":{\"total\":3,\"pedidos\":[{\"id\":\"PED-000004\",\"estado\":\"PENDIENTE_PAGO\",\"total\":6500,\"creado\":\"2026-11-27T02:54:37.750000+00:00\"},{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"total\":13000,\"creado\":\"2026-11-27T02:54:36.233000+00:00\"},{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T02:54:15.206000+00:00\"}]}}}\n"
+  },
+  {
+    "hora": "2026-11-26T23:54:38-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "4debc742-5328-4e3e-a8da-8954cc58cf83",
+    "cuerpo_solicitud": "{\"query\":\"query($id: ID!) {\\n  resumenPedido(id: $id) {\\n    id estado total creado motivoAnulacion\\n    items { nombre cantidad subtotal producto { categoria disponible } }\\n    pagos { estado metodo monto }\\n    envio { direccion comuna provincia region }\\n  }\\n}\",\"variables\":{\"id\":\"PED-000004\"}}",
+    "cuerpo_respuesta": "{\"data\":{\"resumenPedido\":{\"id\":\"PED-000004\",\"estado\":\"PENDIENTE_PAGO\",\"total\":6500,\"creado\":\"2026-11-27T02:54:37.750000+00:00\",\"motivoAnulacion\":null,\"items\":[{\"nombre\":\"Banana Split\",\"cantidad\":1,\"subtotal\":6500,\"producto\":{\"categoria\":\"Especialidades\",\"disponible\":true}}],\"pagos\":[],\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}}}\n"
+  }
+]

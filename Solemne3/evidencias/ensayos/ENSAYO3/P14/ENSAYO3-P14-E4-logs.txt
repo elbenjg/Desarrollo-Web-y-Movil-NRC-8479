@@ -1,0 +1,20 @@
+2026-11-27 02:33:05,798 auth cid=958862db-3fcc-4cfe-949b-73d1d81e7db0 POST /introspect -> 200 (2.2 ms)
+2026-11-27 02:33:05,798 auth cid=958862db-3fcc-4cfe-949b-73d1d81e7db0 introspect: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-27 02:33:05,799 gateway cid=958862db-3fcc-4cfe-949b-73d1d81e7db0 Auth Service: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-27 02:33:05,799 gateway cid=958862db-3fcc-4cfe-949b-73d1d81e7db0 S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:33:05,805 orders cid=958862db-3fcc-4cfe-949b-73d1d81e7db0 GET /orders -> 200 (2.9 ms)
+2026-11-27 02:33:05,808 gateway cid=958862db-3fcc-4cfe-949b-73d1d81e7db0 POST /api/v1/graphql -> 200 (14.1 ms)
+2026-11-27 02:33:06,381 auth cid=49e80372-dfa6-4cd3-a3bf-4cbeb696ff7c introspect: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-27 02:33:06,382 auth cid=49e80372-dfa6-4cd3-a3bf-4cbeb696ff7c POST /introspect -> 200 (2.2 ms)
+2026-11-27 02:33:06,382 gateway cid=49e80372-dfa6-4cd3-a3bf-4cbeb696ff7c Auth Service: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-27 02:33:06,383 gateway cid=49e80372-dfa6-4cd3-a3bf-4cbeb696ff7c S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:33:06,387 orders cid=49e80372-dfa6-4cd3-a3bf-4cbeb696ff7c GET /orders/PED-000001 -> 404 (1.5 ms)
+2026-11-27 02:33:06,389 gateway cid=49e80372-dfa6-4cd3-a3bf-4cbeb696ff7c POST /api/v1/graphql -> 200 (10.8 ms)
+2026-11-27 02:33:06,645 auth cid=aux-ensayo3-p14-396bebfc POST /introspect -> 200 (2.0 ms)
+2026-11-27 02:33:06,645 auth cid=aux-ensayo3-p14-396bebfc introspect: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-27 02:33:06,646 gateway cid=aux-ensayo3-p14-396bebfc Auth Service: token válido, user_id=CLI-PEDRO roles=cliente
+2026-11-27 02:33:06,646 gateway cid=aux-ensayo3-p14-396bebfc S20 permitido (sesion), enrutado a orders GET /orders/PED-000001
+2026-11-27 02:33:06,649 orders cid=aux-ensayo3-p14-396bebfc GET /orders/PED-000001 -> 404 (1.5 ms)
+2026-11-27 02:33:06,650 gateway cid=aux-ensayo3-p14-396bebfc GET /api/v1/orders/PED-000001 -> 404 (9.0 ms)
+cid=49e80372-dfa6-4cd3-a3bf-4cbeb696ff7c POST / -> 200 (5 ms)
+cid=958862db-3fcc-4cfe-949b-73d1d81e7db0 POST / -> 200 (7 ms)

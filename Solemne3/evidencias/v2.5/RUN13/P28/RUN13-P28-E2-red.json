@@ -1,0 +1,38 @@
+[
+  {
+    "hora": "2026-11-27T00:11:30-03:00",
+    "metodo": "GET",
+    "ruta": "/dispatch/events",
+    "estado": 200,
+    "cid": "d1a67d82-175e-40f3-8b77-597b610090a3",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(flujo SSE)"
+  },
+  {
+    "hora": "2026-11-27T00:11:30-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "bea29d15-a3b6-4ba5-93fb-a1969fc7a02a",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"EN_PREPARACION\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:11:27.669000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:11:27.669000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:11:28.402000+00:00\",\"por\":\"payments\"},{\"estado\":\"EN_PREPARACION\",\"fecha\":\"2026-11-27T03:11:29.854000+00:00\",\"por\":\"USR-DESPACHO\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-27T00:11:36-03:00",
+    "metodo": "GET",
+    "ruta": "/dispatch/events",
+    "estado": 200,
+    "cid": "1279d46d-8d6c-447e-8c09-fcdc870213f1",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(flujo SSE)"
+  },
+  {
+    "hora": "2026-11-27T00:11:36-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "e57c13a7-9368-4060-92d9-0d446f150968",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":2,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"EN_PREPARACION\",\"items\":[{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"precio_unitario\":3800,\"cantidad\":1,\"subtotal\":3800}],\"total\":3800,\"creado\":\"2026-11-27T03:11:27.669000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:11:27.669000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:11:28.402000+00:00\",\"por\":\"payments\"},{\"estado\":\"EN_PREPARACION\",\"fecha\":\"2026-11-27T03:11:29.854000+00:00\",\"por\":\"USR-DESPACHO\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"},{\"id\":\"PED-000002\",\"estado\":\"PAGADO\",\"items\":[{\"product_id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"precio_unitario\":7900,\"cantidad\":1,\"subtotal\":7900}],\"total\":7900,\"creado\":\"2026-11-27T03:11:35.382000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T03:11:35.382000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"PAGADO\",\"fecha\":\"2026-11-27T03:11:36.210000+00:00\",\"por\":\"payments\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  }
+]

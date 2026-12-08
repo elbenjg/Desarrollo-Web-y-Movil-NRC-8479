@@ -1,0 +1,38 @@
+[
+  {
+    "hora": "2026-11-26T23:57:47-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "a1a5d821-058b-41cf-9d4e-d2b3573e09de",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "(sin cuerpo disponible)"
+  },
+  {
+    "hora": "2026-11-26T23:57:50-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "5647eb6f-dd87-474a-a7dc-40f66650b74a",
+    "cuerpo_solicitud": "{\"query\":\"query($id: ID!) {\\n  resumenPedido(id: $id) {\\n    id estado total creado motivoAnulacion\\n    items { nombre cantidad subtotal producto { categoria disponible } }\\n    pagos { estado metodo monto }\\n    envio { direccion comuna provincia region }\\n  }\\n}\",\"variables\":{\"id\":\"PED-000001\"}}",
+    "cuerpo_respuesta": "{\"errors\":[{\"message\":\"Servicio inventory no disponible\",\"path\":[\"resumenPedido\",\"items\",0,\"producto\"],\"extensions\":{\"code\":\"SERVICE_UNAVAILABLE\"}},{\"message\":\"Servicio inventory no disponible\",\"path\":[\"resumenPedido\",\"items\",1,\"producto\"],\"extensions\":{\"code\":\"SERVICE_UNAVAILABLE\"}}],\"data\":{\"resumenPedido\":{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T02:57:35.716000+00:00\",\"motivoAnulacion\":null,\"items\":[{\"nombre\":\"Cono Vainilla Crunch\",\"cantidad\":2,\"subtotal\":7000,\"producto\":null},{\"nombre\":\"Copa Frutos Rojos\",\"cantidad\":1,\"subtotal\":5200,\"producto\":null}],\"pagos\":[{\"estado\":\"APROBADO\",\"metodo\":\"Webpay\",\"monto\":12200}],\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}}}\n"
+  },
+  {
+    "hora": "2026-11-26T23:57:54-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "bb8cc61d-4f59-4441-82f8-2c998fe23968",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "{\"data\":{\"pedidos\":{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T02:57:35.716000+00:00\"}]}}}\n"
+  },
+  {
+    "hora": "2026-11-26T23:57:55-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "60011958-9f45-4ff8-b332-4e186d6dcf3b",
+    "cuerpo_solicitud": "{\"query\":\"query($id: ID!) {\\n  resumenPedido(id: $id) {\\n    id estado total creado motivoAnulacion\\n    items { nombre cantidad subtotal producto { categoria disponible } }\\n    pagos { estado metodo monto }\\n    envio { direccion comuna provincia region }\\n  }\\n}\",\"variables\":{\"id\":\"PED-000001\"}}",
+    "cuerpo_respuesta": "{\"data\":{\"resumenPedido\":{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T02:57:35.716000+00:00\",\"motivoAnulacion\":null,\"items\":[{\"nombre\":\"Cono Vainilla Crunch\",\"cantidad\":2,\"subtotal\":7000,\"producto\":{\"categoria\":\"Conos Clásicos\",\"disponible\":true}},{\"nombre\":\"Copa Frutos Rojos\",\"cantidad\":1,\"subtotal\":5200,\"producto\":{\"categoria\":\"Especialidades\",\"disponible\":true}}],\"pagos\":[{\"estado\":\"APROBADO\",\"metodo\":\"Webpay\",\"monto\":12200}],\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}}}\n"
+  }
+]

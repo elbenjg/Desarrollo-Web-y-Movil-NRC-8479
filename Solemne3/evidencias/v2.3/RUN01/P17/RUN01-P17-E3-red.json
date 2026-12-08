@@ -1,0 +1,47 @@
+[
+  {
+    "hora": "2026-11-26T23:35:38-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "8a0d34a9-519e-4766-9ca7-12d01538fdcb",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "{\"data\":{\"pedidos\":{\"total\":2,\"pedidos\":[{\"id\":\"PED-000003\",\"estado\":\"PENDIENTE_PAGO\",\"total\":13000,\"creado\":\"2026-11-27T02:35:38.254000+00:00\"},{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T02:35:17.178000+00:00\"}]}}}\n"
+  },
+  {
+    "hora": "2026-11-26T23:35:38-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "d72a6079-76ea-48f5-a015-9306f0c5fc46",
+    "cuerpo_solicitud": "{\"query\":\"query($id: ID!) {\\n  resumenPedido(id: $id) {\\n    id estado total creado motivoAnulacion\\n    items { nombre cantidad subtotal producto { categoria disponible } }\\n    pagos { estado metodo monto }\\n    envio { direccion comuna provincia region }\\n  }\\n}\",\"variables\":{\"id\":\"PED-000003\"}}",
+    "cuerpo_respuesta": "{\"data\":{\"resumenPedido\":{\"id\":\"PED-000003\",\"estado\":\"PENDIENTE_PAGO\",\"total\":13000,\"creado\":\"2026-11-27T02:35:38.254000+00:00\",\"motivoAnulacion\":null,\"items\":[{\"nombre\":\"Banana Split\",\"cantidad\":2,\"subtotal\":13000,\"producto\":{\"categoria\":\"Especialidades\",\"disponible\":true}}],\"pagos\":[],\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}}}\n"
+  },
+  {
+    "hora": "2026-11-26T23:35:38-03:00",
+    "metodo": "POST",
+    "ruta": "/orders/PED-000003/cancel",
+    "estado": 200,
+    "cid": "be4eae5b-13ec-4d77-830d-739d8533dc5e",
+    "cuerpo_solicitud": "{\"motivo\":\"Me equivoqué de sabor\"}",
+    "cuerpo_respuesta": "{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"items\":[{\"product_id\":4,\"nombre\":\"Banana Split\",\"precio_unitario\":6500,\"cantidad\":2,\"subtotal\":13000}],\"total\":13000,\"creado\":\"2026-11-27T02:35:38.254000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T02:35:38.254000+00:00\",\"por\":\"CLI-ANA\"},{\"estado\":\"ANULADO\",\"fecha\":\"2026-11-27T02:35:38.567000+00:00\",\"por\":\"CLI-ANA\",\"motivo\":\"Me equivoqué de sabor\"}],\"motivo_anulacion\":\"Me equivoqué de sabor\",\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}"
+  },
+  {
+    "hora": "2026-11-26T23:35:38-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "7c717f75-8a5c-48b1-ad37-bfceaa4a4d53",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "{\"data\":{\"pedidos\":{\"total\":2,\"pedidos\":[{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"total\":13000,\"creado\":\"2026-11-27T02:35:38.254000+00:00\"},{\"id\":\"PED-000001\",\"estado\":\"PAGADO\",\"total\":12200,\"creado\":\"2026-11-27T02:35:17.178000+00:00\"}]}}}\n"
+  },
+  {
+    "hora": "2026-11-26T23:35:38-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "2c14af1f-159a-453c-8302-a24c8915577b",
+    "cuerpo_solicitud": "{\"query\":\"query($id: ID!) {\\n  resumenPedido(id: $id) {\\n    id estado total creado motivoAnulacion\\n    items { nombre cantidad subtotal producto { categoria disponible } }\\n    pagos { estado metodo monto }\\n    envio { direccion comuna provincia region }\\n  }\\n}\",\"variables\":{\"id\":\"PED-000003\"}}",
+    "cuerpo_respuesta": "{\"data\":{\"resumenPedido\":{\"id\":\"PED-000003\",\"estado\":\"ANULADO\",\"total\":13000,\"creado\":\"2026-11-27T02:35:38.254000+00:00\",\"motivoAnulacion\":\"Me equivoqué de sabor\",\"items\":[{\"nombre\":\"Banana Split\",\"cantidad\":2,\"subtotal\":13000,\"producto\":{\"categoria\":\"Especialidades\",\"disponible\":true}}],\"pagos\":[],\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}}}\n"
+  }
+]

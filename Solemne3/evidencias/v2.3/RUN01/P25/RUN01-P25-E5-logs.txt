@@ -1,0 +1,53 @@
+2026-11-27 02:35:49,862 auth cid=cba7cde1-4bd3-4654-b20e-ca74ed388281 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:49,862 auth cid=e0b2cfac-4b65-47ed-8367-f14eea7c1da9 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:49,863 auth cid=cba7cde1-4bd3-4654-b20e-ca74ed388281 POST /introspect -> 200 (3.3 ms)
+2026-11-27 02:35:49,863 auth cid=e0b2cfac-4b65-47ed-8367-f14eea7c1da9 POST /introspect -> 200 (3.5 ms)
+2026-11-27 02:35:49,864 gateway cid=cba7cde1-4bd3-4654-b20e-ca74ed388281 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:49,864 gateway cid=cba7cde1-4bd3-4654-b20e-ca74ed388281 S13 permitido (admin), enrutado a clients GET /clients
+2026-11-27 02:35:49,865 gateway cid=e0b2cfac-4b65-47ed-8367-f14eea7c1da9 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:49,865 gateway cid=e0b2cfac-4b65-47ed-8367-f14eea7c1da9 S29 permitido (admin), enrutado a auth GET /users
+2026-11-27 02:35:49,868 auth cid=e0b2cfac-4b65-47ed-8367-f14eea7c1da9 GET /users -> 200 (2.1 ms)
+2026-11-27 02:35:49,868 clients cid=cba7cde1-4bd3-4654-b20e-ca74ed388281 GET /clients -> 200 (2.1 ms)
+2026-11-27 02:35:49,870 gateway cid=cba7cde1-4bd3-4654-b20e-ca74ed388281 GET /api/v1/clients -> 200 (15.6 ms)
+2026-11-27 02:35:49,870 gateway cid=e0b2cfac-4b65-47ed-8367-f14eea7c1da9 GET /api/v1/admin/users -> 200 (15.4 ms)
+2026-11-27 02:35:50,171 auth cid=faad3a15-de94-4f26-8e17-b534593dc366 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:50,172 auth cid=faad3a15-de94-4f26-8e17-b534593dc366 POST /introspect -> 200 (2.6 ms)
+2026-11-27 02:35:50,173 gateway cid=faad3a15-de94-4f26-8e17-b534593dc366 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:50,173 gateway cid=faad3a15-de94-4f26-8e17-b534593dc366 S30 permitido (admin), enrutado a auth POST /users
+2026-11-27 02:35:50,209 auth cid=faad3a15-de94-4f26-8e17-b534593dc366 POST /users -> 201 (35.1 ms)
+2026-11-27 02:35:50,210 gateway cid=faad3a15-de94-4f26-8e17-b534593dc366 POST /api/v1/admin/users -> 201 (43.5 ms)
+2026-11-27 02:35:50,218 auth cid=3196c01a-e0d8-41de-8963-cdd001c09d5e POST /introspect -> 200 (2.1 ms)
+2026-11-27 02:35:50,218 auth cid=3196c01a-e0d8-41de-8963-cdd001c09d5e introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:50,219 gateway cid=3196c01a-e0d8-41de-8963-cdd001c09d5e Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:50,219 gateway cid=3196c01a-e0d8-41de-8963-cdd001c09d5e S29 permitido (admin), enrutado a auth GET /users
+2026-11-27 02:35:50,222 auth cid=3196c01a-e0d8-41de-8963-cdd001c09d5e GET /users -> 200 (1.5 ms)
+2026-11-27 02:35:50,222 gateway cid=3196c01a-e0d8-41de-8963-cdd001c09d5e GET /api/v1/admin/users -> 200 (7.8 ms)
+2026-11-27 02:35:50,652 auth cid=6b649d20-5d28-4180-979a-c634a162a2ae introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:50,653 auth cid=6b649d20-5d28-4180-979a-c634a162a2ae POST /introspect -> 200 (1.8 ms)
+2026-11-27 02:35:50,654 gateway cid=6b649d20-5d28-4180-979a-c634a162a2ae Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:50,654 gateway cid=6b649d20-5d28-4180-979a-c634a162a2ae S31 permitido (admin), enrutado a auth PUT /users/USR-C07C9B44
+2026-11-27 02:35:50,658 auth cid=6b649d20-5d28-4180-979a-c634a162a2ae PUT /users/USR-C07C9B44 -> 200 (3.0 ms)
+2026-11-27 02:35:50,659 gateway cid=6b649d20-5d28-4180-979a-c634a162a2ae PUT /api/v1/admin/users/USR-C07C9B44 -> 200 (9.3 ms)
+2026-11-27 02:35:50,665 auth cid=702e397a-7914-4fe0-8983-5f6f88291daf POST /introspect -> 200 (1.6 ms)
+2026-11-27 02:35:50,665 auth cid=702e397a-7914-4fe0-8983-5f6f88291daf introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:50,666 gateway cid=702e397a-7914-4fe0-8983-5f6f88291daf Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:35:50,666 gateway cid=702e397a-7914-4fe0-8983-5f6f88291daf S29 permitido (admin), enrutado a auth GET /users
+2026-11-27 02:35:50,668 auth cid=702e397a-7914-4fe0-8983-5f6f88291daf GET /users -> 200 (1.4 ms)
+2026-11-27 02:35:50,669 gateway cid=702e397a-7914-4fe0-8983-5f6f88291daf GET /api/v1/admin/users -> 200 (7.2 ms)
+2026-11-27 02:35:51,857 gateway cid=58823ec6-e3ee-43aa-b924-979eb0f4e3de S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-27 02:35:51,891 auth cid=58823ec6-e3ee-43aa-b924-979eb0f4e3de POST /login -> 200 (33.6 ms)
+2026-11-27 02:35:51,891 auth cid=58823ec6-e3ee-43aa-b924-979eb0f4e3de login correcto: sesión creada para user_id=USR-C07C9B44 roles=despacho
+2026-11-27 02:35:51,893 gateway cid=58823ec6-e3ee-43aa-b924-979eb0f4e3de POST /api/v1/auth/login -> 200 (36.7 ms)
+2026-11-27 02:35:51,918 auth cid=ddbdd6ab-515e-4025-9ba0-5bedf8bfe772 introspect: token válido, user_id=USR-C07C9B44 roles=despacho
+2026-11-27 02:35:51,919 auth cid=41c863f7-ab97-4e51-b99c-7c11bc871d23 POST /introspect -> 200 (3.3 ms)
+2026-11-27 02:35:51,919 auth cid=41c863f7-ab97-4e51-b99c-7c11bc871d23 introspect: token válido, user_id=USR-C07C9B44 roles=despacho
+2026-11-27 02:35:51,919 auth cid=ddbdd6ab-515e-4025-9ba0-5bedf8bfe772 POST /introspect -> 200 (3.4 ms)
+2026-11-27 02:35:51,921 gateway cid=41c863f7-ab97-4e51-b99c-7c11bc871d23 Auth Service: token válido, user_id=USR-C07C9B44 roles=despacho
+2026-11-27 02:35:51,921 gateway cid=41c863f7-ab97-4e51-b99c-7c11bc871d23 S33 permitido (despacho/admin), enrutado a orders-grpc GET SeguirEventos
+2026-11-27 02:35:51,925 gateway cid=ddbdd6ab-515e-4025-9ba0-5bedf8bfe772 Auth Service: token válido, user_id=USR-C07C9B44 roles=despacho
+2026-11-27 02:35:51,925 gateway cid=ddbdd6ab-515e-4025-9ba0-5bedf8bfe772 S19 permitido (sesion), enrutado a orders GET /orders
+2026-11-27 02:35:51,932 orders.grpc cid=41c863f7-ab97-4e51-b99c-7c11bc871d23 UltimoSeq consumidor=gateway
+2026-11-27 02:35:51,933 orders cid=ddbdd6ab-515e-4025-9ba0-5bedf8bfe772 GET /orders -> 200 (4.9 ms)
+2026-11-27 02:35:51,935 gateway cid=41c863f7-ab97-4e51-b99c-7c11bc871d23 GET /api/v1/dispatch/events -> 200 (21.6 ms)
+2026-11-27 02:35:51,935 gateway cid=ddbdd6ab-515e-4025-9ba0-5bedf8bfe772 GET /api/v1/orders -> 200 (21.9 ms)
+2026-11-27 02:35:51,936 orders.grpc cid=41c863f7-ab97-4e51-b99c-7c11bc871d23 SeguirEventos consumidor=gateway

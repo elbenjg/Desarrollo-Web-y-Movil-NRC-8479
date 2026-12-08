@@ -1,0 +1,92 @@
+[
+  {
+    "hora": "2026-11-26T23:36:13-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "ef3604f4-06db-45eb-b5f1-b342c0659434",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:13-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "60c9b5c5-8e2a-4e37-af24-d37cfbbe5e14",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:13-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "89191606-dd2e-4875-b384-a3661d007c0b",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:13-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "0155a0c0-7e44-4a90-bc6a-3d64bc50f457",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:14-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "f3e83bf4-f5a8-41d6-96c7-43038f5730c6",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:14-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "18711640-5ae5-4358-9cbb-a315d3456b44",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:14-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "3c3ab673-4df4-4f73-9c95-5c6d8b0812ac",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:14-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "0eafdce1-b2e6-4181-9505-27b5cd2f348c",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:14-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "99daf337-76ce-4683-825c-fc3874a36286",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  },
+  {
+    "hora": "2026-11-26T23:36:15-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 429,
+    "cid": "ab3088be-d3b0-47d0-b8aa-091420da446b",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Demasiadas solicitudes, intenta en un minuto\"}"
+  }
+]

@@ -1,0 +1,25 @@
+2026-11-27 02:33:04,150 auth cid=0af58b1c-f0e1-4a6c-8751-fb71bffeb03b POST /introspect -> 200 (2.1 ms)
+2026-11-27 02:33:04,150 auth cid=0af58b1c-f0e1-4a6c-8751-fb71bffeb03b introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:33:04,151 gateway cid=0af58b1c-f0e1-4a6c-8751-fb71bffeb03b Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:33:04,151 gateway cid=0af58b1c-f0e1-4a6c-8751-fb71bffeb03b S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:33:04,224 orders cid=0af58b1c-f0e1-4a6c-8751-fb71bffeb03b GET /orders -> 200 (3.7 ms)
+2026-11-27 02:33:04,240 gateway cid=0af58b1c-f0e1-4a6c-8751-fb71bffeb03b POST /api/v1/graphql -> 200 (95.4 ms)
+2026-11-27 02:33:04,419 auth cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 POST /introspect -> 200 (2.0 ms)
+2026-11-27 02:33:04,419 auth cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:33:04,420 gateway cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:33:04,421 gateway cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:33:04,429 orders cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 GET /orders/PED-000001 -> 200 (2.1 ms)
+2026-11-27 02:33:04,434 inventory cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 secreto interno verificado
+2026-11-27 02:33:04,436 inventory cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 GET /products -> 200 (2.4 ms)
+2026-11-27 02:33:04,436 inventory cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 MongoDB fn_inventory.products find: filtro={'id': {'$in': [1, 3]}} -> 2 productos
+2026-11-27 02:33:04,436 payments cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 GET /payments -> 200 (2.6 ms)
+2026-11-27 02:33:04,440 gateway cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 POST /api/v1/graphql -> 200 (24.0 ms)
+2026-11-27 02:33:04,710 auth cid=aux-ensayo3-p13-f482c1ec introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:33:04,711 auth cid=aux-ensayo3-p13-f482c1ec POST /introspect -> 200 (2.1 ms)
+2026-11-27 02:33:04,712 gateway cid=aux-ensayo3-p13-f482c1ec Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:33:04,712 gateway cid=aux-ensayo3-p13-f482c1ec S20 permitido (sesion), enrutado a orders GET /orders/PED-000001
+2026-11-27 02:33:04,715 orders cid=aux-ensayo3-p13-f482c1ec GET /orders/PED-000001 -> 200 (1.8 ms)
+2026-11-27 02:33:04,716 gateway cid=aux-ensayo3-p13-f482c1ec GET /api/v1/orders/PED-000001 -> 200 (8.7 ms)
+cid=0af58b1c-f0e1-4a6c-8751-fb71bffeb03b POST / -> 200 (81 ms)
+cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 POST / -> 200 (17 ms)
+cid=186b5fa1-9664-4efe-9030-fba0ddc8a295 inventory lote ids=1,3

@@ -1,0 +1,13 @@
+2026-11-27 02:58:33,939 auth cid=cc21d196-57c2-4bde-a57e-120c019f782c POST /introspect -> 200 (2.3 ms)
+2026-11-27 02:58:33,939 auth cid=cc21d196-57c2-4bde-a57e-120c019f782c introspect: token válido, user_id=USR-DUENO roles=dueno
+2026-11-27 02:58:33,940 gateway cid=cc21d196-57c2-4bde-a57e-120c019f782c Auth Service: token válido, user_id=USR-DUENO roles=dueno
+2026-11-27 02:58:33,940 gateway cid=cc21d196-57c2-4bde-a57e-120c019f782c S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 02:58:33,942 inventory cid=cc21d196-57c2-4bde-a57e-120c019f782c secreto interno verificado
+2026-11-27 02:58:33,944 inventory cid=cc21d196-57c2-4bde-a57e-120c019f782c GET /products -> 200 (2.5 ms)
+2026-11-27 02:58:33,944 inventory cid=cc21d196-57c2-4bde-a57e-120c019f782c MongoDB fn_inventory.products find: filtro={} -> 7 productos
+2026-11-27 02:58:33,945 gateway cid=cc21d196-57c2-4bde-a57e-120c019f782c GET /api/v1/products -> 200 (9.8 ms)
+2026-11-27 02:58:34,010 auth cid=ac44fdd8-9a47-4d5e-bdda-a8ae0da12817 POST /introspect -> 200 (1.9 ms)
+2026-11-27 02:58:34,010 auth cid=ac44fdd8-9a47-4d5e-bdda-a8ae0da12817 introspect: token válido, user_id=USR-DUENO roles=dueno
+2026-11-27 02:58:34,011 gateway cid=ac44fdd8-9a47-4d5e-bdda-a8ae0da12817 Auth Service: token válido, user_id=USR-DUENO roles=dueno
+2026-11-27 02:58:34,012 gateway cid=ac44fdd8-9a47-4d5e-bdda-a8ae0da12817 POST /api/v1/products -> 403 (4.6 ms)
+2026-11-27 02:58:34,012 gateway cid=ac44fdd8-9a47-4d5e-bdda-a8ae0da12817 S03 denegado: la ruta exige admin

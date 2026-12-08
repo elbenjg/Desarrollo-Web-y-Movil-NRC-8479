@@ -1,0 +1,21 @@
+2026-11-28 17:58:53,443 auth cid=8a70887b-5b59-47fd-b964-fdde6e4429bf POST /introspect -> 200 (2.0 ms)
+2026-11-28 17:58:53,443 auth cid=8a70887b-5b59-47fd-b964-fdde6e4429bf introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:58:53,444 gateway cid=8a70887b-5b59-47fd-b964-fdde6e4429bf Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:58:53,444 gateway cid=8a70887b-5b59-47fd-b964-fdde6e4429bf S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-28 17:58:53,445 inventory cid=8a70887b-5b59-47fd-b964-fdde6e4429bf secreto interno verificado
+2026-11-28 17:58:53,447 inventory cid=8a70887b-5b59-47fd-b964-fdde6e4429bf GET /products -> 200 (2.3 ms)
+2026-11-28 17:58:53,447 inventory cid=8a70887b-5b59-47fd-b964-fdde6e4429bf MongoDB fn_inventory.products find: filtro={} -> 7 productos
+2026-11-28 17:58:53,448 gateway cid=8a70887b-5b59-47fd-b964-fdde6e4429bf GET /api/v1/products -> 200 (8.6 ms)
+2026-11-28 17:58:54,625 auth cid=eaebc572-6c74-4584-a927-9d940e512e81 POST /introspect -> 200 (2.2 ms)
+2026-11-28 17:58:54,625 auth cid=eaebc572-6c74-4584-a927-9d940e512e81 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:58:54,627 gateway cid=eaebc572-6c74-4584-a927-9d940e512e81 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:58:54,627 gateway cid=eaebc572-6c74-4584-a927-9d940e512e81 S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-28 17:58:58,604 gateway cid=eaebc572-6c74-4584-a927-9d940e512e81 GET /api/v1/products -> 502 (3982.9 ms)
+2026-11-28 17:59:03,126 auth cid=48404384-8186-4671-a3a5-8f21889d5e3c POST /introspect -> 200 (2.2 ms)
+2026-11-28 17:59:03,126 auth cid=48404384-8186-4671-a3a5-8f21889d5e3c introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:59:03,127 gateway cid=48404384-8186-4671-a3a5-8f21889d5e3c Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:59:03,127 gateway cid=48404384-8186-4671-a3a5-8f21889d5e3c S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-28 17:59:03,129 inventory cid=48404384-8186-4671-a3a5-8f21889d5e3c secreto interno verificado
+2026-11-28 17:59:03,131 inventory cid=48404384-8186-4671-a3a5-8f21889d5e3c MongoDB fn_inventory.products find: filtro={} -> 7 productos
+2026-11-28 17:59:03,132 inventory cid=48404384-8186-4671-a3a5-8f21889d5e3c GET /products -> 200 (3.5 ms)
+2026-11-28 17:59:03,133 gateway cid=48404384-8186-4671-a3a5-8f21889d5e3c GET /api/v1/products -> 200 (12.2 ms)

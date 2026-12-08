@@ -1,0 +1,13 @@
+{
+  "cuerpo": {
+    "event_id": "354cfb6520154d7da32223281cc889a7",
+    "provider_ref": "SBX-b37a6a0efb76f693",
+    "estado": "APROBADO",
+    "monto": 12200
+  },
+  "estado": 200,
+  "respuesta": {
+    "procesado": true,
+    "estado": "APROBADO"
+  }
+}

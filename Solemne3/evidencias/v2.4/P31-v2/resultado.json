@@ -1,0 +1,253 @@
+{
+  "prueba": "P31",
+  "estado": "Aprobada",
+  "inicio": "2026-11-26T23:59:37-03:00",
+  "medicion": [
+    {
+      "pantalla": "index.html",
+      "cuenta": "sin sesión",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E1"
+    },
+    {
+      "pantalla": "pedidos_online.html",
+      "cuenta": "sin sesión",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E2"
+    },
+    {
+      "pantalla": "carrito.html",
+      "cuenta": "sin sesión",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E3"
+    },
+    {
+      "pantalla": "registrarse.html",
+      "cuenta": "sin sesión",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E4"
+    },
+    {
+      "pantalla": "verificar_correo.html",
+      "cuenta": "sin sesión",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E5"
+    },
+    {
+      "pantalla": "iniciar_sesion.html",
+      "cuenta": "sin sesión",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E6"
+    },
+    {
+      "pantalla": "contacto.html",
+      "cuenta": "sin sesión",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E7"
+    },
+    {
+      "pantalla": "pago.html",
+      "cuenta": "ana@correo.cl",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E8"
+    },
+    {
+      "pantalla": "mis_pedidos.html",
+      "cuenta": "ana@correo.cl",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E9"
+    },
+    {
+      "pantalla": "mi_cuenta.html",
+      "cuenta": "ana@correo.cl",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E10"
+    },
+    {
+      "pantalla": "inventario.html",
+      "cuenta": "admin@frionatural.cl",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E11"
+    },
+    {
+      "pantalla": "administracion.html",
+      "cuenta": "admin@frionatural.cl",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E12"
+    },
+    {
+      "pantalla": "despacho.html",
+      "cuenta": "despacho@frionatural.cl",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E13"
+    },
+    {
+      "pantalla": "cajero.html",
+      "cuenta": "cajero@frionatural.cl",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E14"
+    },
+    {
+      "pantalla": "reporte.html",
+      "cuenta": "dueno@frionatural.cl",
+      "ancho": 390,
+      "desborde_px": 0,
+      "controles_fuera": [],
+      "resultado": "Sin desborde",
+      "captura": "P31-v2-REV-E15"
+    }
+  ],
+  "evidencias": [
+    {
+      "id": "P31-v2-REV-E1",
+      "tipo": "captura",
+      "descripcion": "index.html en móvil 390 x 844",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E1-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E2",
+      "tipo": "captura",
+      "descripcion": "pedidos_online.html en móvil 390 x 844",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E2-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E3",
+      "tipo": "captura",
+      "descripcion": "carrito.html en móvil 390 x 844",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E3-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E4",
+      "tipo": "captura",
+      "descripcion": "registrarse.html en móvil 390 x 844",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E4-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E5",
+      "tipo": "captura",
+      "descripcion": "verificar_correo.html en móvil 390 x 844",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E5-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E6",
+      "tipo": "captura",
+      "descripcion": "iniciar_sesion.html en móvil 390 x 844",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E6-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E7",
+      "tipo": "captura",
+      "descripcion": "contacto.html en móvil 390 x 844",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E7-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E8",
+      "tipo": "captura",
+      "descripcion": "pago.html en móvil 390 x 844 como ana@correo.cl",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E8-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E9",
+      "tipo": "captura",
+      "descripcion": "mis_pedidos.html en móvil 390 x 844 como ana@correo.cl",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E9-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E10",
+      "tipo": "captura",
+      "descripcion": "mi_cuenta.html en móvil 390 x 844 como ana@correo.cl",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E10-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E11",
+      "tipo": "captura",
+      "descripcion": "inventario.html en móvil 390 x 844 como admin@frionatural.cl",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E11-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E12",
+      "tipo": "captura",
+      "descripcion": "administracion.html en móvil 390 x 844 como admin@frionatural.cl",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E12-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E13",
+      "tipo": "captura",
+      "descripcion": "despacho.html en móvil 390 x 844 como despacho@frionatural.cl",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E13-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E14",
+      "tipo": "captura",
+      "descripcion": "cajero.html en móvil 390 x 844 como cajero@frionatural.cl",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E14-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E15",
+      "tipo": "captura",
+      "descripcion": "reporte.html en móvil 390 x 844 como dueno@frionatural.cl",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E15-captura.jpg"
+    },
+    {
+      "id": "P31-v2-REV-E16",
+      "tipo": "red",
+      "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E16-red.json"
+    },
+    {
+      "id": "P31-v2-REV-E17",
+      "tipo": "logs",
+      "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+      "archivo": "evidencias/v2.4/P31-v2/P31-v2-REV-E17-logs.txt"
+    }
+  ],
+  "version": "v2.4",
+  "revision_manual": [
+    "inventario.html (P31-v2-REV-E11), mis_pedidos.html (E9) y administracion.html (E12): cada fila es una tarjeta con sus datos etiquetados; Stock, Disponible, Guardar, Editar, Eliminar, Cantidad y Subtotal se ven sin desplazarse hacia el costado.",
+    "Formularios, mensajes, cabecera y pie de las 15 pantallas se leen completos.",
+    "Límite de esta revisión: despacho.html (E13) y cajero.html (E14) se capturaron sin pedidos pagados, así que sus tablas no se vieron con filas. La revisión de la versión final se hace con un pedido pagado."
+  ],
+  "motivo": ""
+}

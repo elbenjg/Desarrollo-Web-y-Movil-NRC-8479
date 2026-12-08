@@ -1,0 +1,1120 @@
+{
+  "Ejecución": "RUN10",
+  "Fecha y hora de inicio": "2026-11-27T00:07:53-03:00",
+  "Ejecutor": "Benjamín (script lanzado en su equipo)",
+  "Versión": "v2.5",
+  "Protocolo": "v1 (27-11-2026)",
+  "Entorno": "Docker Compose local, Windows 11; límite general del gateway 600/min (el de inicio de sesión se mantiene en 20/min)",
+  "Estado inicial": "Restaurado con docker compose down -v y up (datos de seed.py)",
+  "Navegador": "Google Chrome 158.0.8127.88 controlado por Playwright",
+  "Viewport": "escritorio 1366 x 768",
+  "Pruebas": "P01, P02, P03, P04, P05, P06, P07, P08, P09, P10, P33, P11, P12, P13, P14, P15, P19, P20, P21, P22",
+  "Fecha y hora de término": "2026-11-27T00:08:42-03:00",
+  "resultados": [
+    {
+      "prueba": "P01",
+      "flujo": "F01",
+      "criterio": "CA01",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:07:53-03:00",
+      "duracion_s": 1.6,
+      "esperado": [
+        "admin llega a inventario.html y la cabecera muestra su correo y los enlaces de su rol.",
+        "ana llega a index.html con los enlaces Mis pedidos y Mi cuenta.",
+        "S07 responde 200 en ambos casos."
+      ],
+      "observado": [
+        "La página llega a /inventario.html.",
+        "La pantalla muestra \"admin@frionatural.cl\" en #top-auth-links.",
+        "La cabecera del admin incluye Administración.",
+        "La página llega a /index.html.",
+        "La página llega a /index.html.",
+        "La pantalla muestra \"Mis pedidos\" en #top-auth-links.",
+        "La cabecera de ana incluye Mi cuenta.",
+        "S07 respondió [200, 200] (se esperaba [200, 200])."
+      ],
+      "cids_frontend": [
+        "4ad1bbf5-3d99-44b3-876a-0c1b7d173e3d",
+        "654fce3d-c9e7-4d1d-af7f-b813f9f6047c",
+        "869b82b7-163f-4a14-974a-f3be91bc189d",
+        "c26bfda4-b4d2-4d68-98cb-eff988208eaa"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P01-E1",
+          "tipo": "captura",
+          "descripcion": "Destino del admin después de iniciar sesión",
+          "archivo": "evidencias/v2.5/RUN10/P01/RUN10-P01-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P01-E2",
+          "tipo": "captura",
+          "descripcion": "Destino de ana después de iniciar sesión",
+          "archivo": "evidencias/v2.5/RUN10/P01/RUN10-P01-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P01-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P01/RUN10-P01-E3-red.json"
+        },
+        {
+          "id": "RUN10-P01-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P01/RUN10-P01-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P02",
+      "flujo": "F01",
+      "criterio": "CA01",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:07:55-03:00",
+      "duracion_s": 0.9,
+      "esperado": [
+        "La interfaz muestra \"Correo o contraseña incorrectos.\"",
+        "S07 responde 401.",
+        "No queda sesión en el navegador."
+      ],
+      "observado": [
+        "La pantalla muestra \"Correo o contraseña incorrectos.\" en #error-login-general.",
+        "No queda sesión guardada en el navegador.",
+        "S07 respondió 401."
+      ],
+      "cids_frontend": [
+        "ab9a4e34-1cac-4065-99b4-dce6aa0d1fad"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P02-E1",
+          "tipo": "captura",
+          "descripcion": "Mensaje de credenciales incorrectas",
+          "archivo": "evidencias/v2.5/RUN10/P02/RUN10-P02-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P02-E2",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P02/RUN10-P02-E2-red.json"
+        },
+        {
+          "id": "RUN10-P02-E3",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P02/RUN10-P02-E3-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P03",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:07:56-03:00",
+      "duracion_s": 1.7,
+      "esperado": [
+        "Aviso \"Se actualizó …\".",
+        "S05 responde 200.",
+        "Tras recargar, la fila muestra 37 y no disponible.",
+        "fn_inventory.products tiene stock 37 y disponible=false para el producto 2."
+      ],
+      "observado": [
+        "La pantalla muestra \"Se actualizó\" en #aviso-inventario.",
+        "Tras recargar, el producto 2 muestra stock 37 y no disponible.",
+        "MongoDB: stock 37, disponible False.",
+        "S05 respondió 200.",
+        "La pantalla muestra \"Se actualizó\" en #aviso-inventario.",
+        "Restauración: el producto 2 vuelve a stock 50 y disponible."
+      ],
+      "cids_frontend": [
+        "1ea66d4a-355a-4bb4-aea6-1d246d44ce47",
+        "3d842abc-f3f5-4461-9b16-48007b2df623",
+        "42ddab0b-6b81-4b53-bc97-8b019c1d0e3d",
+        "8d923f82-5ba5-40ea-9959-a77f41846cce",
+        "bbd988ac-b9c7-4c8e-92b2-dc511eadde06",
+        "cfb1971e-6eac-466e-8c4a-531807ba48ac"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P03-E1",
+          "tipo": "captura",
+          "descripcion": "Inventario antes del cambio",
+          "archivo": "evidencias/v2.5/RUN10/P03/RUN10-P03-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P03-E2",
+          "tipo": "captura",
+          "descripcion": "Inventario después de recargar",
+          "archivo": "evidencias/v2.5/RUN10/P03/RUN10-P03-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P03-E3",
+          "tipo": "datos",
+          "descripcion": "Producto 2 en fn_inventory.products después del cambio",
+          "archivo": "evidencias/v2.5/RUN10/P03/RUN10-P03-E3-datos.json"
+        },
+        {
+          "id": "RUN10-P03-E4",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P03/RUN10-P03-E4-red.json"
+        },
+        {
+          "id": "RUN10-P03-E5",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P03/RUN10-P03-E5-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P04",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:07:58-03:00",
+      "duracion_s": 1.8,
+      "esperado": [
+        "Avisos de agregado, guardado y eliminado.",
+        "S03 201, S04 200, S06 204.",
+        "En MongoDB el producto existe con precio 4100 antes de eliminarlo y no existe después."
+      ],
+      "observado": [
+        "La pantalla muestra \"Se agregó Cono Menta\" en #aviso-inventario.",
+        "La pantalla muestra \"Se guardaron los cambios de Cono Menta\" en #aviso-inventario.",
+        "MongoDB: el producto 8 tiene precio 4100.",
+        "La pantalla muestra \"Se eliminó Cono Menta\" en #aviso-inventario.",
+        "MongoDB: el producto 8 ya no existe.",
+        "Respuestas de S03, S04 y S06: [('POST', 201), ('PUT', 200), ('DELETE', 204)]."
+      ],
+      "cids_frontend": [
+        "061c7456-cae8-410f-b629-fac52c09966b",
+        "1fd95ba5-8187-458c-bf1c-4c6df6754aee",
+        "2616628d-23d4-45c0-86a1-2f736255b978",
+        "48dc68f2-064d-4023-b177-541ab09f66f6",
+        "a59650f9-a9ac-44d4-b205-be96c092fecb",
+        "b68a25fb-bf81-48bc-bbee-d0aec091cf97",
+        "dbd3dc8e-5036-4201-baa9-f3ad0ac8b9f5"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P04-E1",
+          "tipo": "captura",
+          "descripcion": "Producto agregado",
+          "archivo": "evidencias/v2.5/RUN10/P04/RUN10-P04-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P04-E2",
+          "tipo": "datos",
+          "descripcion": "Producto 8 en MongoDB después de editarlo",
+          "archivo": "evidencias/v2.5/RUN10/P04/RUN10-P04-E2-datos.json"
+        },
+        {
+          "id": "RUN10-P04-E3",
+          "tipo": "captura",
+          "descripcion": "Producto eliminado",
+          "archivo": "evidencias/v2.5/RUN10/P04/RUN10-P04-E3-captura.jpg"
+        },
+        {
+          "id": "RUN10-P04-E4",
+          "tipo": "datos",
+          "descripcion": "Búsqueda del producto 8 en MongoDB después de eliminarlo",
+          "archivo": "evidencias/v2.5/RUN10/P04/RUN10-P04-E4-datos.json"
+        },
+        {
+          "id": "RUN10-P04-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P04/RUN10-P04-E5-red.json"
+        },
+        {
+          "id": "RUN10-P04-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P04/RUN10-P04-E6-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P05",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:07:59-03:00",
+      "duracion_s": 1.1,
+      "esperado": [
+        "La pantalla no muestra el formulario de productos.",
+        "S03 responde 403 \"Rol sin permiso para esta operación\".",
+        "No se crea ningún producto en MongoDB."
+      ],
+      "observado": [
+        "La pantalla del dueño no muestra el formulario de productos.",
+        "S03 forzado desde la consola respondió 403.",
+        "MongoDB sigue con 7 productos."
+      ],
+      "cids_frontend": [
+        "0b113af3-d7b7-4cfa-8b13-2046b2bed1b4",
+        "4f31301b-ec94-43c9-a778-20a83f110368"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P05-E1",
+          "tipo": "captura",
+          "descripcion": "Inventario visto por el dueño",
+          "archivo": "evidencias/v2.5/RUN10/P05/RUN10-P05-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P05-E2",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P05/RUN10-P05-E2-red.json"
+        },
+        {
+          "id": "RUN10-P05-E3",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P05/RUN10-P05-E3-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P06",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:00-03:00",
+      "duracion_s": 0.9,
+      "esperado": [
+        "Aviso \"El stock de … debe ser un número entero entre 0 y 100.000.\"",
+        "No se envía ninguna solicitud S05.",
+        "El stock del producto 3 no cambia en MongoDB."
+      ],
+      "observado": [
+        "La pantalla muestra \"debe ser un número entero entre 0 y 100.000\" en #aviso-inventario.",
+        "No se envió ninguna solicitud S05.",
+        "MongoDB: el stock del producto 3 sigue en 50."
+      ],
+      "cids_frontend": [
+        "a1ea8cc0-c483-4f85-9515-5af1225accf3"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P06-E1",
+          "tipo": "captura",
+          "descripcion": "Aviso de stock inválido",
+          "archivo": "evidencias/v2.5/RUN10/P06/RUN10-P06-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P06-E2",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P06/RUN10-P06-E2-red.json"
+        },
+        {
+          "id": "RUN10-P06-E3",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P06/RUN10-P06-E3-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P07",
+      "flujo": "F02",
+      "criterio": "CA02",
+      "critica": "RC2",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:01-03:00",
+      "duracion_s": 10.4,
+      "esperado": [
+        "Mensaje \"No se pudo cargar el inventario: Error al comunicarse con el servicio (ref. …)\" con el cid de la solicitud.",
+        "El gateway responde 502.",
+        "Al volver el servicio, la tabla muestra los productos."
+      ],
+      "observado": [
+        "Se detuvo el contenedor inventory.",
+        "La pantalla muestra \"No se pudo cargar el inventario: Error al comunicarse con el servicio\" en #estado-inventario.",
+        "El mensaje incluye la referencia de la solicitud.",
+        "El gateway respondió 502.",
+        "Se volvió a iniciar inventory.",
+        "Al volver el servicio, la tabla muestra los productos."
+      ],
+      "cids_frontend": [
+        "0ba9d5a4-c54b-4731-abae-de754bac9dfb",
+        "ad3441ea-4ea5-41fb-8a97-f7fa1fe50eb2",
+        "f25690ab-718e-4282-9137-48b83b6fe0ef"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P07-E1",
+          "tipo": "captura",
+          "descripcion": "Inventario con el servicio detenido",
+          "archivo": "evidencias/v2.5/RUN10/P07/RUN10-P07-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P07-E2",
+          "tipo": "captura",
+          "descripcion": "Inventario recuperado",
+          "archivo": "evidencias/v2.5/RUN10/P07/RUN10-P07-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P07-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P07/RUN10-P07-E3-red.json"
+        },
+        {
+          "id": "RUN10-P07-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P07/RUN10-P07-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P08",
+      "flujo": "F03",
+      "criterio": "CA03",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:12-03:00",
+      "duracion_s": 2.0,
+      "esperado": [
+        "Los productos y precios de la carta son los de S01 con disponible=true.",
+        "Tras el cambio, el producto 6 no aparece."
+      ],
+      "observado": [
+        "La carta muestra los productos [1, 2, 3, 4, 5, 6, 7], los mismos de S01.",
+        "Los nombres de la carta coinciden con S01.",
+        "El admin marcó el producto 6 como no disponible.",
+        "Tras recargar, el producto 6 ya no aparece en la carta.",
+        "Restauración: el producto 6 vuelve a estar disponible."
+      ],
+      "cids_frontend": [
+        "4db2d0f4-93cb-4d73-841c-985749bbbb3e",
+        "68e393ea-8db9-4370-bd3e-9a91b097d970"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P08-E1",
+          "tipo": "datos",
+          "descripcion": "Productos de S01 (available=true)",
+          "archivo": "evidencias/v2.5/RUN10/P08/RUN10-P08-E1-datos.json"
+        },
+        {
+          "id": "RUN10-P08-E2",
+          "tipo": "captura",
+          "descripcion": "Carta con todos los productos disponibles",
+          "archivo": "evidencias/v2.5/RUN10/P08/RUN10-P08-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P08-E3",
+          "tipo": "captura",
+          "descripcion": "Carta sin el producto 6",
+          "archivo": "evidencias/v2.5/RUN10/P08/RUN10-P08-E3-captura.jpg"
+        },
+        {
+          "id": "RUN10-P08-E4",
+          "tipo": "datos",
+          "descripcion": "Producto 6 en MongoDB",
+          "archivo": "evidencias/v2.5/RUN10/P08/RUN10-P08-E4-datos.json"
+        },
+        {
+          "id": "RUN10-P08-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P08/RUN10-P08-E5-red.json"
+        },
+        {
+          "id": "RUN10-P08-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P08/RUN10-P08-E6-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P09",
+      "flujo": "F04",
+      "criterio": "CA04",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:14-03:00",
+      "duracion_s": 1.7,
+      "esperado": [
+        "S18 responde 201 y la página pasa a pago.html?pedido=PED-…",
+        "El pedido queda PENDIENTE_PAGO con total 12.200 calculado por el servidor.",
+        "El stock de los productos 1 y 3 baja en 2 y 1."
+      ],
+      "observado": [
+        "La página llega a /pago.html?pedido=PED-000001.",
+        "MongoDB: PED-000001 en PENDIENTE_PAGO con total 12200.",
+        "El stock bajó de {1: 50, 3: 50} a {1: 48, 3: 49}.",
+        "S18 respondió 201."
+      ],
+      "cids_frontend": [
+        "0f6adc0a-c700-47ca-9d51-3fdb2ce8ef23",
+        "0fdc09e8-bc98-47b2-87a3-29ef0ab0e0d8",
+        "aa57c16a-4736-4b77-b5bf-d47b98cfd5a0",
+        "c37317ee-663b-4840-bc3b-7670ce169def"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P09-E1",
+          "tipo": "captura",
+          "descripcion": "Carrito con dos productos y datos de envío",
+          "archivo": "evidencias/v2.5/RUN10/P09/RUN10-P09-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P09-E2",
+          "tipo": "captura",
+          "descripcion": "Página de pago con el pedido creado",
+          "archivo": "evidencias/v2.5/RUN10/P09/RUN10-P09-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P09-E3",
+          "tipo": "datos",
+          "descripcion": "Pedido PED-000001 en fn_orders.orders",
+          "archivo": "evidencias/v2.5/RUN10/P09/RUN10-P09-E3-datos.json"
+        },
+        {
+          "id": "RUN10-P09-E4",
+          "tipo": "datos",
+          "descripcion": "Stock de los productos 1 y 3 antes y después",
+          "archivo": "evidencias/v2.5/RUN10/P09/RUN10-P09-E4-datos.json"
+        },
+        {
+          "id": "RUN10-P09-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P09/RUN10-P09-E5-red.json"
+        },
+        {
+          "id": "RUN10-P09-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P09/RUN10-P09-E6-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P10",
+      "flujo": "F04",
+      "criterio": "CA04",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:15-03:00",
+      "duracion_s": 1.5,
+      "esperado": [
+        "Mensaje \"No se pudo crear el pedido: Producto 5 sin stock o no disponible (ref. …)\".",
+        "S18 responde 409.",
+        "No se crea pedido y el stock del producto 5 sigue en 3."
+      ],
+      "observado": [
+        "Preparación: el admin dejó el producto 5 con stock 3.",
+        "La pantalla muestra \"Producto 5 sin stock o no disponible\" en #aviso-carrito.",
+        "S18 respondió 409.",
+        "No se creó ningún pedido.",
+        "El stock del producto 5 sigue en 3.",
+        "Restauración: el producto 5 vuelve a stock 50 y el carrito queda vacío."
+      ],
+      "cids_frontend": [
+        "da1d3bfd-a6d1-4bbd-83b9-4015c06e7d1b",
+        "f7ce261c-ffbf-4313-9185-4693959af517"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P10-E1",
+          "tipo": "captura",
+          "descripcion": "Rechazo por falta de stock",
+          "archivo": "evidencias/v2.5/RUN10/P10/RUN10-P10-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P10-E2",
+          "tipo": "datos",
+          "descripcion": "Producto 5 en MongoDB después del rechazo",
+          "archivo": "evidencias/v2.5/RUN10/P10/RUN10-P10-E2-datos.json"
+        },
+        {
+          "id": "RUN10-P10-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P10/RUN10-P10-E3-red.json"
+        },
+        {
+          "id": "RUN10-P10-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P10/RUN10-P10-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P33",
+      "flujo": "F04",
+      "criterio": "CA04",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:17-03:00",
+      "duracion_s": 0.9,
+      "esperado": [
+        "La cantidad queda en 50 y aparece el aviso \"Puedes pedir hasta 50 unidades de un producto.\"",
+        "No se envía ninguna solicitud al servidor."
+      ],
+      "observado": [
+        "La pantalla muestra \"Puedes pedir hasta 50 unidades de un producto.\" en #aviso-flotante.",
+        "El carrito quedó con [{'id': 1, 'cantidad': 50}].",
+        "La cantidad en pantalla quedó en 50.",
+        "No se envió ninguna solicitud al servidor."
+      ],
+      "cids_frontend": [
+        "b264a232-52f0-4dfe-ade2-13e97adebb89"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P33-E1",
+          "tipo": "datos",
+          "descripcion": "Carrito guardado en el navegador",
+          "archivo": "evidencias/v2.5/RUN10/P33/RUN10-P33-E1-datos.json"
+        },
+        {
+          "id": "RUN10-P33-E2",
+          "tipo": "captura",
+          "descripcion": "Cantidad limitada a 50",
+          "archivo": "evidencias/v2.5/RUN10/P33/RUN10-P33-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P33-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P33/RUN10-P33-E3-red.json"
+        },
+        {
+          "id": "RUN10-P33-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P33/RUN10-P33-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P11",
+      "flujo": "F05",
+      "criterio": "CA05",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:18-03:00",
+      "duracion_s": 3.2,
+      "esperado": [
+        "S26 201 con estado PENDIENTE y referencia SBX-…",
+        "La pantalla muestra \"Pago aprobado. Tu pedido … quedó pagado.\"",
+        "En MongoDB el pago queda APROBADO y el pedido PAGADO."
+      ],
+      "observado": [
+        "La pantalla muestra \"Esperando la confirmación del proveedor\" en #estado-pago.",
+        "S28 procesó el aviso APROBADO.",
+        "La pantalla muestra \"Pago aprobado. Tu pedido PED-000001 quedó pagado.\" en #estado-pago.",
+        "MongoDB: pago APROBADO, pedido PAGADO.",
+        "S26 respondió 201."
+      ],
+      "cids_frontend": [
+        "134e3dcd-5373-43b3-b967-6289475fde3a",
+        "c25a9525-22f1-447f-9aac-711bb05b0fc0",
+        "c5d92b1a-2a42-42ae-bdd2-d35363c0258c"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P11-E1",
+          "tipo": "captura",
+          "descripcion": "Pago iniciado, esperando al proveedor",
+          "archivo": "evidencias/v2.5/RUN10/P11/RUN10-P11-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P11-E2",
+          "tipo": "datos",
+          "descripcion": "Aviso firmado del proveedor de prueba y su respuesta",
+          "archivo": "evidencias/v2.5/RUN10/P11/RUN10-P11-E2-datos.json"
+        },
+        {
+          "id": "RUN10-P11-E3",
+          "tipo": "captura",
+          "descripcion": "Pago aprobado en la pantalla",
+          "archivo": "evidencias/v2.5/RUN10/P11/RUN10-P11-E3-captura.jpg"
+        },
+        {
+          "id": "RUN10-P11-E4",
+          "tipo": "datos",
+          "descripcion": "Pago y pedido en MongoDB después del aviso",
+          "archivo": "evidencias/v2.5/RUN10/P11/RUN10-P11-E4-datos.json"
+        },
+        {
+          "id": "RUN10-P11-E5",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P11/RUN10-P11-E5-red.json"
+        },
+        {
+          "id": "RUN10-P11-E6",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P11/RUN10-P11-E6-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P12",
+      "flujo": "F05",
+      "criterio": "CA05",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:21-03:00",
+      "duracion_s": 0.7,
+      "esperado": [
+        "S28 responde {\"procesado\": false, \"duplicado\": true}.",
+        "En MongoDB hay un solo pago para el pedido y su historial tiene un solo paso a PAGADO."
+      ],
+      "observado": [
+        "S28 respondió {'procesado': False, 'duplicado': True}.",
+        "Hay 1 pago y 1 paso a PAGADO."
+      ],
+      "cids_frontend": [],
+      "evidencias": [
+        {
+          "id": "RUN10-P12-E1",
+          "tipo": "datos",
+          "descripcion": "Reenvío del mismo aviso y su respuesta",
+          "archivo": "evidencias/v2.5/RUN10/P12/RUN10-P12-E1-datos.json"
+        },
+        {
+          "id": "RUN10-P12-E2",
+          "tipo": "datos",
+          "descripcion": "Pagos e historial del pedido después del reenvío",
+          "archivo": "evidencias/v2.5/RUN10/P12/RUN10-P12-E2-datos.json"
+        },
+        {
+          "id": "RUN10-P12-E3",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P12/RUN10-P12-E3-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P13",
+      "flujo": "F06",
+      "criterio": "CA06",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:22-03:00",
+      "duracion_s": 1.2,
+      "esperado": [
+        "La lista muestra el pedido con su estado y total.",
+        "El detalle (G01) muestra ítems con categoría, pago Webpay APROBADO y envío.",
+        "Los valores coinciden con S20 y con MongoDB."
+      ],
+      "observado": [
+        "El detalle muestra el estado PAGADO y el total $12.200.",
+        "El detalle muestra el pago Webpay APROBADO (payments).",
+        "El detalle muestra la categoría de cada producto (inventory).",
+        "El detalle no tiene avisos de información incompleta.",
+        "Las consultas GraphQL respondieron 200."
+      ],
+      "cids_frontend": [
+        "4466a889-7aad-46f2-bfae-b2a2d0300757",
+        "52de3e56-b162-4f9a-8722-bd892366907e"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P13-E1",
+          "tipo": "datos",
+          "descripcion": "S20 del pedido PED-000001 (lectura autorizada posterior)",
+          "archivo": "evidencias/v2.5/RUN10/P13/RUN10-P13-E1-datos.json"
+        },
+        {
+          "id": "RUN10-P13-E2",
+          "tipo": "captura",
+          "descripcion": "Detalle del pedido en Mis pedidos",
+          "archivo": "evidencias/v2.5/RUN10/P13/RUN10-P13-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P13-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P13/RUN10-P13-E3-red.json"
+        },
+        {
+          "id": "RUN10-P13-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P13/RUN10-P13-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P14",
+      "flujo": "F06",
+      "criterio": "CA06",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:23-03:00",
+      "duracion_s": 1.8,
+      "esperado": [
+        "La lista de pedro no incluye el pedido de ana.",
+        "El detalle muestra un error y no muestra ítems, pagos ni envío.",
+        "S20 directo responde 404."
+      ],
+      "observado": [
+        "La lista de pedro no incluye el pedido de ana.",
+        "La pantalla muestra \"No se pudo cargar el pedido\" en #cuerpo-detalle .alert-danger.",
+        "El detalle no revela pagos ni envío del pedido ajeno.",
+        "S20 directo respondió 404."
+      ],
+      "cids_frontend": [
+        "41663168-98b2-4ee4-ab67-f2d756261c2d",
+        "936dab1d-d5c1-44ed-b1a1-77daf1cdcc1f"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P14-E1",
+          "tipo": "datos",
+          "descripcion": "S20 del pedido de ana pedido por pedro",
+          "archivo": "evidencias/v2.5/RUN10/P14/RUN10-P14-E1-datos.json"
+        },
+        {
+          "id": "RUN10-P14-E2",
+          "tipo": "captura",
+          "descripcion": "Intento de ver un pedido ajeno",
+          "archivo": "evidencias/v2.5/RUN10/P14/RUN10-P14-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P14-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P14/RUN10-P14-E3-red.json"
+        },
+        {
+          "id": "RUN10-P14-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P14/RUN10-P14-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P15",
+      "flujo": "F06",
+      "criterio": "CA06",
+      "critica": "RC1",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:25-03:00",
+      "duracion_s": 10.0,
+      "esperado": [
+        "Aviso \"Parte de la información no está disponible…\" y categoría \"No disponible\"; pagos y envío sí aparecen.",
+        "La respuesta GraphQL trae errors con código SERVICE_UNAVAILABLE.",
+        "Al volver el servicio, el detalle sale completo y sin aviso."
+      ],
+      "observado": [
+        "Se detuvo el contenedor inventory.",
+        "La pantalla muestra \"Parte de la información no está disponible\" en #aviso-detalle-incompleto.",
+        "Los productos aparecen como No disponible; el pago sí aparece.",
+        "La respuesta GraphQL trae errors con SERVICE_UNAVAILABLE.",
+        "Se volvió a iniciar inventory.",
+        "Con inventory de vuelta, el detalle sale completo y sin aviso."
+      ],
+      "cids_frontend": [
+        "2b0a6d4c-8f85-41f6-88f8-0e14e2b0c19b",
+        "7cbc230f-dc1d-4034-bf42-e3ba057f3ed7",
+        "b6fb5f8b-72b4-44bf-97cc-7d6d539a0c71",
+        "efde8642-69e3-47a9-b7f3-b04aaa3da20f"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P15-E1",
+          "tipo": "captura",
+          "descripcion": "Detalle incompleto con inventory detenido",
+          "archivo": "evidencias/v2.5/RUN10/P15/RUN10-P15-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P15-E2",
+          "tipo": "captura",
+          "descripcion": "Detalle completo tras la recuperación",
+          "archivo": "evidencias/v2.5/RUN10/P15/RUN10-P15-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P15-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P15/RUN10-P15-E3-red.json"
+        },
+        {
+          "id": "RUN10-P15-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P15/RUN10-P15-E4-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P19",
+      "flujo": "F08",
+      "criterio": "CA08",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:35-03:00",
+      "duracion_s": 2.0,
+      "esperado": [
+        "S09 201 y paso a verificar_correo.html.",
+        "S10 200 con aviso de correo verificado.",
+        "S07 200 y sesión de cliente."
+      ],
+      "observado": [
+        "La página llega a /verificar_correo.html.",
+        "La pantalla muestra \"camila.run10.escritorio@correo.cl\" en #aviso-verificacion.",
+        "Se leyó el código de verificación desde la bandeja de prueba fn_clients.outbox (doble de prueba del correo).",
+        "La pantalla muestra \"Tu correo quedó verificado.\" en #aviso-verificacion.",
+        "La página llega a /index.html.",
+        "La pantalla muestra \"camila.run10.escritorio@correo.cl\" en #top-auth-links.",
+        "MongoDB: la cuenta quedó verificada en auth y clients.",
+        "Respuestas: [('/clients', 201), ('/clients/verify-email', 200), ('/auth/login', 200)]."
+      ],
+      "cids_frontend": [
+        "83b65116-50c9-47e5-9a3f-61cce99904d1",
+        "b18c74e3-3f54-4d61-829c-b96583599495",
+        "d21a9a25-0472-4492-843d-ea298ff73432"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P19-E1",
+          "tipo": "captura",
+          "descripcion": "Correo verificado",
+          "archivo": "evidencias/v2.5/RUN10/P19/RUN10-P19-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P19-E2",
+          "tipo": "datos",
+          "descripcion": "Usuario y cliente creados",
+          "archivo": "evidencias/v2.5/RUN10/P19/RUN10-P19-E2-datos.json"
+        },
+        {
+          "id": "RUN10-P19-E3",
+          "tipo": "captura",
+          "descripcion": "Sesión iniciada con la cuenta nueva",
+          "archivo": "evidencias/v2.5/RUN10/P19/RUN10-P19-E3-captura.jpg"
+        },
+        {
+          "id": "RUN10-P19-E4",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P19/RUN10-P19-E4-red.json"
+        },
+        {
+          "id": "RUN10-P19-E5",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P19/RUN10-P19-E5-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P20",
+      "flujo": "F08",
+      "criterio": "CA08",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:37-03:00",
+      "duracion_s": 2.4,
+      "esperado": [
+        "Mensaje \"RUT inválido. Formato: 12.345.678-5.\" sin enviar S09.",
+        "S07 403 \"Debes verificar tu correo antes de iniciar sesión\".",
+        "S10 400 y mensaje \"El código no es válido o ya se usó.\""
+      ],
+      "observado": [
+        "La pantalla muestra \"RUT inválido. Formato: 12.345.678-5.\" en #error-run.",
+        "No se envió S09 con el RUT inválido.",
+        "La página llega a /verificar_correo.html.",
+        "La pantalla muestra \"El código no es válido o ya se usó.\" en #aviso-verificacion.",
+        "La pantalla muestra \"Debes verificar tu correo antes de iniciar sesión\" en #error-login-general.",
+        "Respuestas: [('/clients', 201), ('/clients/verify-email', 400), ('/auth/login', 403)].",
+        "MongoDB: la cuenta sigue sin verificar."
+      ],
+      "cids_frontend": [
+        "562fb4ec-06c4-4b93-a53c-5339bd878c68",
+        "8812f076-3b59-4b53-9e97-b93b4d83057b",
+        "cb433636-fb65-41eb-a284-da760f317e82"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P20-E1",
+          "tipo": "captura",
+          "descripcion": "RUT inválido rechazado",
+          "archivo": "evidencias/v2.5/RUN10/P20/RUN10-P20-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P20-E2",
+          "tipo": "captura",
+          "descripcion": "Código inválido rechazado",
+          "archivo": "evidencias/v2.5/RUN10/P20/RUN10-P20-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P20-E3",
+          "tipo": "captura",
+          "descripcion": "Inicio de sesión sin verificar rechazado",
+          "archivo": "evidencias/v2.5/RUN10/P20/RUN10-P20-E3-captura.jpg"
+        },
+        {
+          "id": "RUN10-P20-E4",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P20/RUN10-P20-E4-red.json"
+        },
+        {
+          "id": "RUN10-P20-E5",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P20/RUN10-P20-E5-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P21",
+      "flujo": "F09",
+      "criterio": "CA09",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:39-03:00",
+      "duracion_s": 1.5,
+      "esperado": [
+        "Aviso \"Tus datos quedaron guardados.\" y S12 200.",
+        "En la nueva sesión el teléfono sigue cambiado.",
+        "fn_clients.clients tiene el teléfono nuevo."
+      ],
+      "observado": [
+        "La pantalla muestra \"Tus datos quedaron guardados.\" en #aviso-cuenta.",
+        "La página llega a /index.html.",
+        "La página llega a /index.html.",
+        "En la nueva sesión el teléfono sigue cambiado.",
+        "MongoDB tiene el teléfono nuevo."
+      ],
+      "cids_frontend": [
+        "02d91319-14f6-4e3b-a721-2ae3686bcb38",
+        "1e95fef0-04cc-4945-bc53-e722a3095f32",
+        "77ddb2db-1296-45a7-a5cd-62f27ad94607",
+        "850a1c0c-d164-4eb3-8607-fbb437f88de3",
+        "d7e099a8-f79d-44a8-b8f9-4dc1bd835107"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P21-E1",
+          "tipo": "captura",
+          "descripcion": "Datos guardados",
+          "archivo": "evidencias/v2.5/RUN10/P21/RUN10-P21-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P21-E2",
+          "tipo": "captura",
+          "descripcion": "Mi cuenta en una nueva sesión",
+          "archivo": "evidencias/v2.5/RUN10/P21/RUN10-P21-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P21-E3",
+          "tipo": "datos",
+          "descripcion": "Cliente ana en fn_clients.clients",
+          "archivo": "evidencias/v2.5/RUN10/P21/RUN10-P21-E3-datos.json"
+        },
+        {
+          "id": "RUN10-P21-E4",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P21/RUN10-P21-E4-red.json"
+        },
+        {
+          "id": "RUN10-P21-E5",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P21/RUN10-P21-E5-logs.txt"
+        }
+      ]
+    },
+    {
+      "prueba": "P22",
+      "flujo": "F09",
+      "criterio": "CA09",
+      "critica": "RC3",
+      "estado": "Aprobada",
+      "motivo": "",
+      "inicio": "2026-11-27T00:08:41-03:00",
+      "duracion_s": 1.4,
+      "esperado": [
+        "Mensaje \"Para ver esta página debes iniciar sesión.\" sin llamadas a S11.",
+        "La acción con la sesión revocada recibe 401 y la página vuelve al login con \"Tu sesión expiró. Inicia sesión de nuevo.\""
+      ],
+      "observado": [
+        "La pantalla muestra \"Para ver esta página debes iniciar sesión.\" en #aviso-cuenta.",
+        "No se llamó a S11 sin sesión.",
+        "La página llega a /index.html.",
+        "Se revocaron en el servidor las 3 sesiones de ana (fn_auth.sessions).",
+        "La página llega a /iniciar_sesion.html?expirada=1.",
+        "La pantalla muestra \"Tu sesión expiró. Inicia sesión de nuevo.\" en #error-login-general.",
+        "S12 con la sesión revocada respondió 401."
+      ],
+      "cids_frontend": [
+        "421e5118-48d6-41ae-8717-338dfddd517a",
+        "4484e89f-7b23-42d2-ab05-e58ca4e98e1c",
+        "74a73261-5d6d-46e1-90b7-2c588aea2b6a"
+      ],
+      "evidencias": [
+        {
+          "id": "RUN10-P22-E1",
+          "tipo": "captura",
+          "descripcion": "Mi cuenta sin sesión",
+          "archivo": "evidencias/v2.5/RUN10/P22/RUN10-P22-E1-captura.jpg"
+        },
+        {
+          "id": "RUN10-P22-E2",
+          "tipo": "captura",
+          "descripcion": "Vuelta al login con la sesión revocada",
+          "archivo": "evidencias/v2.5/RUN10/P22/RUN10-P22-E2-captura.jpg"
+        },
+        {
+          "id": "RUN10-P22-E3",
+          "tipo": "red",
+          "descripcion": "Solicitudes del frontend al API Gateway durante la prueba (sin credenciales)",
+          "archivo": "evidencias/v2.5/RUN10/P22/RUN10-P22-E3-red.json"
+        },
+        {
+          "id": "RUN10-P22-E4",
+          "tipo": "logs",
+          "descripcion": "Líneas de los logs de los contenedores con los identificadores de correlación de la prueba",
+          "archivo": "evidencias/v2.5/RUN10/P22/RUN10-P22-E4-logs.txt"
+        }
+      ]
+    }
+  ]
+}

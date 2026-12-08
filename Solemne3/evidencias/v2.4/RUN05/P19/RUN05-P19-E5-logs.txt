@@ -1,0 +1,12 @@
+2026-11-27 02:54:39,171 gateway cid=da915458-b059-492e-8be7-1d3bd0c768f3 S09 permitido (anonimo), enrutado a clients POST /clients
+2026-11-27 02:54:39,230 auth cid=da915458-b059-492e-8be7-1d3bd0c768f3 POST /users -> 201 (35.8 ms)
+2026-11-27 02:54:39,247 clients cid=da915458-b059-492e-8be7-1d3bd0c768f3 POST /clients -> 201 (62.7 ms)
+2026-11-27 02:54:39,248 gateway cid=da915458-b059-492e-8be7-1d3bd0c768f3 POST /api/v1/clients -> 201 (77.3 ms)
+2026-11-27 02:54:39,337 gateway cid=d79172b9-ed72-41b7-a523-74955d7d08ed S10 permitido (anonimo), enrutado a clients POST /clients/verify-email
+2026-11-27 02:54:39,343 auth cid=d79172b9-ed72-41b7-a523-74955d7d08ed POST /internal/users/CLI-A54A4015/verify -> 200 (1.6 ms)
+2026-11-27 02:54:39,345 clients cid=d79172b9-ed72-41b7-a523-74955d7d08ed POST /clients/verify-email -> 200 (7.1 ms)
+2026-11-27 02:54:39,347 gateway cid=d79172b9-ed72-41b7-a523-74955d7d08ed POST /api/v1/clients/verify-email -> 200 (10.6 ms)
+2026-11-27 02:54:39,787 gateway cid=7d452cf7-5f90-4644-b120-be9708eac462 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-27 02:54:39,821 auth cid=7d452cf7-5f90-4644-b120-be9708eac462 login correcto: sesión creada para user_id=CLI-A54A4015 roles=cliente
+2026-11-27 02:54:39,822 auth cid=7d452cf7-5f90-4644-b120-be9708eac462 POST /login -> 200 (33.7 ms)
+2026-11-27 02:54:39,823 gateway cid=7d452cf7-5f90-4644-b120-be9708eac462 POST /api/v1/auth/login -> 200 (36.7 ms)

@@ -1,0 +1,5 @@
+2026-11-28 17:55:38,677 auth cid=96fafc49-1a4d-4190-bad3-a5b3fd8fb429 POST /introspect -> 200 (1.9 ms)
+2026-11-28 17:55:38,677 auth cid=96fafc49-1a4d-4190-bad3-a5b3fd8fb429 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-28 17:55:38,678 gateway cid=96fafc49-1a4d-4190-bad3-a5b3fd8fb429 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-28 17:55:38,678 gateway cid=96fafc49-1a4d-4190-bad3-a5b3fd8fb429 GET /api/v1/admin/users -> 403 (5.0 ms)
+2026-11-28 17:55:38,678 gateway cid=96fafc49-1a4d-4190-bad3-a5b3fd8fb429 S29 denegado: la ruta exige admin

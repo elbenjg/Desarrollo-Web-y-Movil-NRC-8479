@@ -1,0 +1,7 @@
+{
+  "estado": 200,
+  "respuesta": {
+    "procesado": false,
+    "duplicado": true
+  }
+}

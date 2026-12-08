@@ -1,0 +1,10 @@
+{
+  "id": 6,
+  "nombre": "Cono Pistacho",
+  "categoria": "Conos Clásicos",
+  "precio": 4200,
+  "imagen": "https://thumbs.dreamstime.com/b/una-bola-de-helado-pistacho-en-un-cono-waffle-rodeada-pistachos-crujientes-sobre-superficie-verde-brillante-imagen-creada-con-420490286.jpg",
+  "descripcion": "Cono Pistacho artesanal",
+  "disponible": false,
+  "stock": 50
+}

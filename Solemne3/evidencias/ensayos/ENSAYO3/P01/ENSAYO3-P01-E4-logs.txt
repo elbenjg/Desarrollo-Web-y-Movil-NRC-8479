@@ -1,0 +1,22 @@
+2026-11-27 02:32:31,799 gateway cid=b3cd25f0-bb90-4983-9ecc-951531d76ce1 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-27 02:32:31,861 auth cid=b3cd25f0-bb90-4983-9ecc-951531d76ce1 POST /login -> 200 (47.8 ms)
+2026-11-27 02:32:31,861 auth cid=b3cd25f0-bb90-4983-9ecc-951531d76ce1 login correcto: sesión creada para user_id=USR-ADMIN roles=admin
+2026-11-27 02:32:31,863 gateway cid=b3cd25f0-bb90-4983-9ecc-951531d76ce1 POST /api/v1/auth/login -> 200 (64.7 ms)
+2026-11-27 02:32:31,892 auth cid=86fb75af-10d6-4b9e-932e-acfb0b8241cb POST /introspect -> 200 (3.0 ms)
+2026-11-27 02:32:31,892 auth cid=86fb75af-10d6-4b9e-932e-acfb0b8241cb introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:32:31,893 gateway cid=86fb75af-10d6-4b9e-932e-acfb0b8241cb Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:32:31,893 gateway cid=86fb75af-10d6-4b9e-932e-acfb0b8241cb S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 02:32:31,895 inventory cid=86fb75af-10d6-4b9e-932e-acfb0b8241cb secreto interno verificado
+2026-11-27 02:32:31,898 inventory cid=86fb75af-10d6-4b9e-932e-acfb0b8241cb MongoDB fn_inventory.products find: filtro={} -> 7 productos
+2026-11-27 02:32:31,899 inventory cid=86fb75af-10d6-4b9e-932e-acfb0b8241cb GET /products -> 200 (4.6 ms)
+2026-11-27 02:32:31,901 gateway cid=86fb75af-10d6-4b9e-932e-acfb0b8241cb GET /api/v1/products -> 200 (14.0 ms)
+2026-11-27 02:32:32,475 auth cid=ad990dbf-4297-4288-b9da-a630291a807f introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:32:32,476 auth cid=ad990dbf-4297-4288-b9da-a630291a807f POST /introspect -> 200 (2.2 ms)
+2026-11-27 02:32:32,477 gateway cid=ad990dbf-4297-4288-b9da-a630291a807f Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 02:32:32,477 gateway cid=ad990dbf-4297-4288-b9da-a630291a807f S08 permitido (sesion), enrutado a auth POST /logout
+2026-11-27 02:32:32,480 auth cid=ad990dbf-4297-4288-b9da-a630291a807f POST /logout -> 200 (1.7 ms)
+2026-11-27 02:32:32,480 gateway cid=ad990dbf-4297-4288-b9da-a630291a807f POST /api/v1/auth/logout -> 200 (8.5 ms)
+2026-11-27 02:32:32,622 gateway cid=2c347a8a-3cb1-42cd-999e-7d034687aae6 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-27 02:32:32,658 auth cid=2c347a8a-3cb1-42cd-999e-7d034687aae6 POST /login -> 200 (34.6 ms)
+2026-11-27 02:32:32,658 auth cid=2c347a8a-3cb1-42cd-999e-7d034687aae6 login correcto: sesión creada para user_id=CLI-ANA roles=cliente
+2026-11-27 02:32:32,659 gateway cid=2c347a8a-3cb1-42cd-999e-7d034687aae6 POST /api/v1/auth/login -> 200 (37.5 ms)

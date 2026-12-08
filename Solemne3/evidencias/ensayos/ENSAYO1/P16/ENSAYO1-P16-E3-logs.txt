@@ -1,0 +1,13 @@
+2026-11-27 02:28:15,749 auth cid=f1cf3cc0-6843-4869-8b07-36a8fc20e1fd POST /introspect -> 200 (1.8 ms)
+2026-11-27 02:28:15,749 auth cid=f1cf3cc0-6843-4869-8b07-36a8fc20e1fd introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:28:15,750 gateway cid=f1cf3cc0-6843-4869-8b07-36a8fc20e1fd Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:28:15,750 gateway cid=f1cf3cc0-6843-4869-8b07-36a8fc20e1fd S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:28:15,756 orders cid=f1cf3cc0-6843-4869-8b07-36a8fc20e1fd GET /orders -> 200 (2.9 ms)
+2026-11-27 02:28:15,759 gateway cid=f1cf3cc0-6843-4869-8b07-36a8fc20e1fd POST /api/v1/graphql -> 200 (13.5 ms)
+2026-11-27 02:28:16,275 auth cid=3ed10863-6d66-45a7-a888-2260d6733bf9 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:28:16,276 auth cid=3ed10863-6d66-45a7-a888-2260d6733bf9 POST /introspect -> 200 (1.8 ms)
+2026-11-27 02:28:16,276 gateway cid=3ed10863-6d66-45a7-a888-2260d6733bf9 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:28:16,276 gateway cid=3ed10863-6d66-45a7-a888-2260d6733bf9 S32 permitido (sesion), enrutado a graphql POST /graphql
+2026-11-27 02:28:16,282 gateway cid=3ed10863-6d66-45a7-a888-2260d6733bf9 POST /api/v1/graphql -> 400 (9.8 ms)
+cid=3ed10863-6d66-45a7-a888-2260d6733bf9 POST / -> 400 (4 ms)
+cid=f1cf3cc0-6843-4869-8b07-36a8fc20e1fd POST / -> 200 (7 ms)

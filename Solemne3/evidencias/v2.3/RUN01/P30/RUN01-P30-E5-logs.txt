@@ -1,0 +1,11 @@
+2026-11-27 02:36:11,834 auth cid=4667af9c-e4eb-4c01-af78-9e774bbb27ce POST /introspect -> 200 (2.3 ms)
+2026-11-27 02:36:11,834 auth cid=4667af9c-e4eb-4c01-af78-9e774bbb27ce introspect: token válido, user_id=USR-DUENO roles=dueno
+2026-11-27 02:36:11,835 gateway cid=4667af9c-e4eb-4c01-af78-9e774bbb27ce Auth Service: token válido, user_id=USR-DUENO roles=dueno
+2026-11-27 02:36:11,836 gateway cid=4667af9c-e4eb-4c01-af78-9e774bbb27ce S25 permitido (dueno/admin), enrutado a analytics GET /reports/sales
+2026-11-27 02:36:11,854 analytics cid=4667af9c-e4eb-4c01-af78-9e774bbb27ce GET /reports/sales -> 200 (5.6 ms)
+2026-11-27 02:36:11,856 gateway cid=4667af9c-e4eb-4c01-af78-9e774bbb27ce GET /api/v1/reports/sales -> 200 (27.1 ms)
+2026-11-27 02:36:12,457 auth cid=1f45ab77-16a4-4e34-9786-999e5c714d40 POST /introspect -> 200 (2.2 ms)
+2026-11-27 02:36:12,457 auth cid=1f45ab77-16a4-4e34-9786-999e5c714d40 introspect: token válido, user_id=USR-CAJERO roles=cajero
+2026-11-27 02:36:12,458 gateway cid=1f45ab77-16a4-4e34-9786-999e5c714d40 Auth Service: token válido, user_id=USR-CAJERO roles=cajero
+2026-11-27 02:36:12,458 gateway cid=1f45ab77-16a4-4e34-9786-999e5c714d40 GET /api/v1/reports/sales -> 403 (4.9 ms)
+2026-11-27 02:36:12,458 gateway cid=1f45ab77-16a4-4e34-9786-999e5c714d40 S25 denegado: la ruta exige dueno/admin

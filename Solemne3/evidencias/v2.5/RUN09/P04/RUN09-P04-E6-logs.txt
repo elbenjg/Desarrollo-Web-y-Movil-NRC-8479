@@ -1,0 +1,56 @@
+2026-11-27 03:06:21,831 auth cid=7a1148ae-61c3-43bc-972c-0dfd97392c46 POST /introspect -> 200 (2.4 ms)
+2026-11-27 03:06:21,831 auth cid=7a1148ae-61c3-43bc-972c-0dfd97392c46 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:21,832 gateway cid=7a1148ae-61c3-43bc-972c-0dfd97392c46 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:21,832 gateway cid=7a1148ae-61c3-43bc-972c-0dfd97392c46 S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 03:06:21,834 inventory cid=7a1148ae-61c3-43bc-972c-0dfd97392c46 secreto interno verificado
+2026-11-27 03:06:21,835 inventory cid=7a1148ae-61c3-43bc-972c-0dfd97392c46 MongoDB fn_inventory.products find: filtro={} -> 7 productos
+2026-11-27 03:06:21,836 inventory cid=7a1148ae-61c3-43bc-972c-0dfd97392c46 GET /products -> 200 (2.4 ms)
+2026-11-27 03:06:21,837 gateway cid=7a1148ae-61c3-43bc-972c-0dfd97392c46 GET /api/v1/products -> 200 (9.8 ms)
+2026-11-27 03:06:21,953 auth cid=acb76528-f6d4-46ab-8a54-53818c3bc33a POST /introspect -> 200 (2.1 ms)
+2026-11-27 03:06:21,953 auth cid=acb76528-f6d4-46ab-8a54-53818c3bc33a introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:21,954 gateway cid=acb76528-f6d4-46ab-8a54-53818c3bc33a Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:21,954 gateway cid=acb76528-f6d4-46ab-8a54-53818c3bc33a S03 permitido (admin), enrutado a inventory POST /products
+2026-11-27 03:06:21,956 inventory cid=acb76528-f6d4-46ab-8a54-53818c3bc33a secreto interno verificado
+2026-11-27 03:06:21,958 inventory cid=acb76528-f6d4-46ab-8a54-53818c3bc33a MongoDB fn_inventory.products insert_one: id=8 nombre='Cono Menta'
+2026-11-27 03:06:21,959 inventory cid=acb76528-f6d4-46ab-8a54-53818c3bc33a POST /products -> 201 (3.7 ms)
+2026-11-27 03:06:21,960 gateway cid=acb76528-f6d4-46ab-8a54-53818c3bc33a POST /api/v1/products -> 201 (10.7 ms)
+2026-11-27 03:06:21,966 auth cid=21c50409-8c34-42cf-8cd2-4ffee8338f87 POST /introspect -> 200 (1.9 ms)
+2026-11-27 03:06:21,966 auth cid=21c50409-8c34-42cf-8cd2-4ffee8338f87 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:21,967 gateway cid=21c50409-8c34-42cf-8cd2-4ffee8338f87 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:21,967 gateway cid=21c50409-8c34-42cf-8cd2-4ffee8338f87 S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 03:06:21,969 inventory cid=21c50409-8c34-42cf-8cd2-4ffee8338f87 secreto interno verificado
+2026-11-27 03:06:21,970 inventory cid=21c50409-8c34-42cf-8cd2-4ffee8338f87 GET /products -> 200 (2.0 ms)
+2026-11-27 03:06:21,970 inventory cid=21c50409-8c34-42cf-8cd2-4ffee8338f87 MongoDB fn_inventory.products find: filtro={} -> 8 productos
+2026-11-27 03:06:21,971 gateway cid=21c50409-8c34-42cf-8cd2-4ffee8338f87 GET /api/v1/products -> 200 (8.3 ms)
+2026-11-27 03:06:22,436 auth cid=07f14c57-2219-4a0d-bc18-48008ddad6d4 POST /introspect -> 200 (2.1 ms)
+2026-11-27 03:06:22,436 auth cid=07f14c57-2219-4a0d-bc18-48008ddad6d4 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:22,437 gateway cid=07f14c57-2219-4a0d-bc18-48008ddad6d4 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:22,437 gateway cid=07f14c57-2219-4a0d-bc18-48008ddad6d4 S04 permitido (admin), enrutado a inventory PUT /products/8
+2026-11-27 03:06:22,439 inventory cid=07f14c57-2219-4a0d-bc18-48008ddad6d4 secreto interno verificado
+2026-11-27 03:06:22,440 inventory cid=07f14c57-2219-4a0d-bc18-48008ddad6d4 MongoDB fn_inventory.products update_one: id=8 reemplazo -> modificados=1
+2026-11-27 03:06:22,441 inventory cid=07f14c57-2219-4a0d-bc18-48008ddad6d4 PUT /products/8 -> 200 (3.3 ms)
+2026-11-27 03:06:22,442 gateway cid=07f14c57-2219-4a0d-bc18-48008ddad6d4 PUT /api/v1/products/8 -> 200 (10.4 ms)
+2026-11-27 03:06:22,449 auth cid=e63120d1-4741-4ca1-b08c-8d41eb2fe8a8 POST /introspect -> 200 (1.8 ms)
+2026-11-27 03:06:22,449 auth cid=e63120d1-4741-4ca1-b08c-8d41eb2fe8a8 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:22,450 gateway cid=e63120d1-4741-4ca1-b08c-8d41eb2fe8a8 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:22,450 gateway cid=e63120d1-4741-4ca1-b08c-8d41eb2fe8a8 S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 03:06:22,451 inventory cid=e63120d1-4741-4ca1-b08c-8d41eb2fe8a8 secreto interno verificado
+2026-11-27 03:06:22,453 inventory cid=e63120d1-4741-4ca1-b08c-8d41eb2fe8a8 GET /products -> 200 (2.0 ms)
+2026-11-27 03:06:22,453 inventory cid=e63120d1-4741-4ca1-b08c-8d41eb2fe8a8 MongoDB fn_inventory.products find: filtro={} -> 8 productos
+2026-11-27 03:06:22,454 gateway cid=e63120d1-4741-4ca1-b08c-8d41eb2fe8a8 GET /api/v1/products -> 200 (8.5 ms)
+2026-11-27 03:06:22,751 auth cid=98213b17-03b3-45e3-af8e-93af03a08a0b POST /introspect -> 200 (2.4 ms)
+2026-11-27 03:06:22,751 auth cid=98213b17-03b3-45e3-af8e-93af03a08a0b introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:22,752 gateway cid=98213b17-03b3-45e3-af8e-93af03a08a0b Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:22,752 gateway cid=98213b17-03b3-45e3-af8e-93af03a08a0b S06 permitido (admin), enrutado a inventory DELETE /products/8
+2026-11-27 03:06:22,754 inventory cid=98213b17-03b3-45e3-af8e-93af03a08a0b secreto interno verificado
+2026-11-27 03:06:22,755 inventory cid=98213b17-03b3-45e3-af8e-93af03a08a0b MongoDB fn_inventory.products delete_one: id=8 -> eliminados=1
+2026-11-27 03:06:22,756 gateway cid=98213b17-03b3-45e3-af8e-93af03a08a0b DELETE /api/v1/products/8 -> 204 (9.2 ms)
+2026-11-27 03:06:22,756 inventory cid=98213b17-03b3-45e3-af8e-93af03a08a0b DELETE /products/8 -> 204 (2.1 ms)
+2026-11-27 03:06:22,766 auth cid=672e7830-e41b-4bf9-8680-641ef9d5ceb5 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:22,767 auth cid=672e7830-e41b-4bf9-8680-641ef9d5ceb5 POST /introspect -> 200 (2.5 ms)
+2026-11-27 03:06:22,767 gateway cid=672e7830-e41b-4bf9-8680-641ef9d5ceb5 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-27 03:06:22,768 gateway cid=672e7830-e41b-4bf9-8680-641ef9d5ceb5 S01 permitido (anonimo), enrutado a inventory GET /products
+2026-11-27 03:06:22,769 inventory cid=672e7830-e41b-4bf9-8680-641ef9d5ceb5 secreto interno verificado
+2026-11-27 03:06:22,770 inventory cid=672e7830-e41b-4bf9-8680-641ef9d5ceb5 GET /products -> 200 (2.1 ms)
+2026-11-27 03:06:22,770 inventory cid=672e7830-e41b-4bf9-8680-641ef9d5ceb5 MongoDB fn_inventory.products find: filtro={} -> 7 productos
+2026-11-27 03:06:22,771 gateway cid=672e7830-e41b-4bf9-8680-641ef9d5ceb5 GET /api/v1/products -> 200 (8.8 ms)

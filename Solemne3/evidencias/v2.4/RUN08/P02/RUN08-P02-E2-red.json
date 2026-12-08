@@ -1,0 +1,11 @@
+[
+  {
+    "hora": "2026-11-26T23:58:22-03:00",
+    "metodo": "POST",
+    "ruta": "/auth/login",
+    "estado": 401,
+    "cid": "63bbf4d4-316b-4b32-b529-47b3781b290d",
+    "cuerpo_solicitud": "{\"email\":\"ana@correo.cl\",\"password\":\"<oculto>\"}",
+    "cuerpo_respuesta": "{\"detail\":\"Credenciales inválidas\"}"
+  }
+]

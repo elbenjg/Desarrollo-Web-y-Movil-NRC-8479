@@ -1,0 +1,27 @@
+{
+  "cliente": {
+    "user_id": "CLI-PEDRO",
+    "run": "22222222-2",
+    "nombreCompleto": "Pedro González Rojas",
+    "correo": "pedro@correo.cl",
+    "direccion": "Los Pinos 456",
+    "comuna": "Ñuñoa",
+    "provincia": "Santiago",
+    "region": "Metropolitana",
+    "fechaNacimiento": "1995-05-10",
+    "sexo": "Prefiero no decirlo",
+    "telefono": "+56 9 1234 5678",
+    "email_verificado": true,
+    "activo": false,
+    "creado": "2026-11-28 17:54:37.172000+00:00"
+  },
+  "usuario": {
+    "user_id": "CLI-PEDRO",
+    "email": "pedro@correo.cl",
+    "roles": [
+      "cliente"
+    ],
+    "activo": false,
+    "email_verificado": true
+  }
+}

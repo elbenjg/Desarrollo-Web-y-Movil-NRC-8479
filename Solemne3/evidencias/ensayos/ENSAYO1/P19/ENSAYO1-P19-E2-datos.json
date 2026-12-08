@@ -1,0 +1,27 @@
+{
+  "usuario": {
+    "user_id": "CLI-54335B5C",
+    "email": "camila.ensayo1.escritorio@correo.cl",
+    "roles": [
+      "cliente"
+    ],
+    "activo": true,
+    "email_verificado": true
+  },
+  "cliente": {
+    "nombreCompleto": "Camila Rojas",
+    "direccion": "Calle 1",
+    "comuna": "Maipú",
+    "provincia": "Santiago",
+    "region": "Metropolitana",
+    "fechaNacimiento": "2000-01-15",
+    "sexo": "Femenino",
+    "telefono": "+56 9 8765 4321",
+    "run": "20746499-6",
+    "correo": "camila.ensayo1.escritorio@correo.cl",
+    "user_id": "CLI-54335B5C",
+    "email_verificado": true,
+    "activo": true,
+    "creado": "2026-11-27 02:28:19.783000+00:00"
+  }
+}

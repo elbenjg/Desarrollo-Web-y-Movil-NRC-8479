@@ -1,0 +1,20 @@
+[
+  {
+    "hora": "2026-11-27T00:07:33-03:00",
+    "metodo": "GET",
+    "ruta": "/reports/sales?desde=2026-11-01&hasta=2026-11-27",
+    "estado": 200,
+    "cid": "88c16715-f789-43df-a792-afe323e2c334",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"desde\":\"2026-11-01\",\"hasta\":\"2026-11-27\",\"total_ventas\":23900,\"cantidad_pedidos\":3,\"por_producto\":[{\"product_id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"cantidad\":1,\"monto\":7900},{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"cantidad\":2,\"monto\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"cantidad\":1,\"monto\":5200},{\"product_id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"cantidad\":1,\"monto\":3800}],\"actualizado_hasta_seq\":10,\"retraso_aceptado_s\":5}"
+  },
+  {
+    "hora": "2026-11-27T00:07:34-03:00",
+    "metodo": "GET",
+    "ruta": "/reports/sales?desde=2026-11-01&hasta=2026-11-30",
+    "estado": 403,
+    "cid": "ec1fcfc1-bde7-4236-86bb-e3355fe4858c",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"detail\":\"Rol sin permiso para esta operación\"}"
+  }
+]

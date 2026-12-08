@@ -1,0 +1,10 @@
+{
+  "id": 8,
+  "nombre": "Cono Menta",
+  "categoria": "Conos Clásicos",
+  "precio": 4100,
+  "imagen": "",
+  "descripcion": "Cono de menta artesanal",
+  "disponible": true,
+  "stock": 10
+}

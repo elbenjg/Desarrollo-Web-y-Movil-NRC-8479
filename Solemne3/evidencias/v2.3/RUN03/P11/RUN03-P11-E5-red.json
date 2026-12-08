@@ -1,0 +1,29 @@
+[
+  {
+    "hora": "2026-11-26T23:38:08-03:00",
+    "metodo": "GET",
+    "ruta": "/orders/PED-000001",
+    "estado": 200,
+    "cid": "6cdd6b9e-0b4d-4fe5-baee-4a0acabb08db",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"id\":\"PED-000001\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":2,\"subtotal\":7000},{\"product_id\":3,\"nombre\":\"Copa Frutos Rojos\",\"precio_unitario\":5200,\"cantidad\":1,\"subtotal\":5200}],\"total\":12200,\"creado\":\"2026-11-27T02:38:04.428000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T02:38:04.428000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}"
+  },
+  {
+    "hora": "2026-11-26T23:38:08-03:00",
+    "metodo": "POST",
+    "ruta": "/payments",
+    "estado": 201,
+    "cid": "3f206999-d8c5-4052-ac63-a5077d5a5860",
+    "cuerpo_solicitud": "{\"order_id\":\"PED-000001\",\"metodo\":\"Webpay\"}",
+    "cuerpo_respuesta": "{\"id\":\"PAG-6ACDE2EC72\",\"order_id\":\"PED-000001\",\"monto\":12200,\"metodo\":\"Webpay\",\"estado\":\"PENDIENTE\",\"provider_ref\":\"SBX-a7d8f043d4397ced\",\"creado\":\"2026-11-27T02:38:08.224011+00:00\",\"checkout_url\":\"https://sandbox.proveedor.example/pay/SBX-a7d8f043d4397ced\"}"
+  },
+  {
+    "hora": "2026-11-26T23:38:10-03:00",
+    "metodo": "GET",
+    "ruta": "/payments/PAG-6ACDE2EC72",
+    "estado": 200,
+    "cid": "3d4c2160-a90c-47db-8047-361c07eb1202",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"id\":\"PAG-6ACDE2EC72\",\"order_id\":\"PED-000001\",\"monto\":12200,\"metodo\":\"Webpay\",\"estado\":\"APROBADO\",\"provider_ref\":\"SBX-a7d8f043d4397ced\",\"creado\":\"2026-11-27T02:38:08.224000+00:00\"}"
+  }
+]

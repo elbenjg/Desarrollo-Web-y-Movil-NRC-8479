@@ -1,0 +1,11 @@
+[
+  {
+    "hora": "2026-11-26T23:28:26-03:00",
+    "metodo": "POST",
+    "ruta": "/contact",
+    "estado": 201,
+    "cid": "77d28555-4377-486c-8790-cc57d9b1940e",
+    "cuerpo_solicitud": "{\"nombre\":\"Camila\",\"correo\":\"contacto.ensayo1@correo.cl\",\"asunto\":\"Horarios\",\"mensaje\":\"¿Abren los domingos?\"}",
+    "cuerpo_respuesta": "{\"mensaje\":\"Recibimos tu mensaje y te responderemos a la brevedad\"}"
+  }
+]

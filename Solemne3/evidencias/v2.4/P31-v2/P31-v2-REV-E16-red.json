@@ -1,0 +1,119 @@
+[
+  {
+    "hora": "2026-11-26T23:59:40-03:00",
+    "metodo": "GET",
+    "ruta": "/products?available=true",
+    "estado": 200,
+    "cid": "0dc7910f-b0c1-482a-a754-5ef01b8df3d0",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"categoria\":\"Conos Clásicos\",\"precio\":3500,\"imagen\":\"https://static.vecteezy.com/system/resources/thumbnails/015/762/278/small/vanilla-ice-cream-scoop-in-a-waffle-cone-photo.jpg\",\"descripcion\":\"Cono Vainilla Crunch artesanal\",\"disponible\":true},{\"id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"categoria\":\"Conos Clásicos\",\"precio\":3800,\"imagen\":\"https://images.unsplash.com/photo-1559703248-dcaaec9fab78?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Cono Chocolate Suizo artesanal\",\"disponible\":true},{\"id\":3,\"nombre\":\"Copa Frutos Rojos\",\"categoria\":\"Especialidades\",\"precio\":5200,\"imagen\":\"https://es.hellorecipes.net/thumb/768/helado-de-frutos-rojos-saludable.webp\",\"descripcion\":\"Copa Frutos Rojos artesanal\",\"disponible\":true},{\"id\":4,\"nombre\":\"Banana Split\",\"categoria\":\"Especialidades\",\"precio\":6500,\"imagen\":\"https://thumbs.dreamstime.com/b/banana-split-sundae-dessert-umbrella-48261592.jpg\",\"descripcion\":\"Banana Split artesanal\",\"disponible\":true},{\"id\":5,\"nombre\":\"Pote Familiar 1L\",\"categoria\":\"Para Llevar\",\"precio\":12900,\"imagen\":\"https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Pote Familiar 1L artesanal\",\"disponible\":true},{\"id\":6,\"nombre\":\"Cono Pistacho\",\"categoria\":\"Conos Clásicos\",\"precio\":4200,\"imagen\":\"https://thumbs.dreamstime.com/b/una-bola-de-helado-pistacho-en-un-cono-waffle-rodeada-pistachos-crujientes-sobre-superficie-verde-brillante-imagen-creada-con-420490286.jpg\",\"descripcion\":\"Cono Pistacho artesanal\",\"disponible\":true},{\"id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"categoria\":\"Para Llevar\",\"precio\":7900,\"imagen\":\"https://img.magnific.com/fotos-premium/tres-cucharadas-helado-chocolate-taza-marron_1077802-451766.jpg?semt=ais_hybrid&w=740&q=80\",\"descripcion\":\"Envase 500ml Chocolate artesanal\",\"disponible\":true}]"
+  },
+  {
+    "hora": "2026-11-26T23:59:42-03:00",
+    "metodo": "GET",
+    "ruta": "/products?available=true",
+    "estado": 200,
+    "cid": "3dc2366f-e9ea-47cf-af6c-e740e845cdde",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"categoria\":\"Conos Clásicos\",\"precio\":3500,\"imagen\":\"https://static.vecteezy.com/system/resources/thumbnails/015/762/278/small/vanilla-ice-cream-scoop-in-a-waffle-cone-photo.jpg\",\"descripcion\":\"Cono Vainilla Crunch artesanal\",\"disponible\":true},{\"id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"categoria\":\"Conos Clásicos\",\"precio\":3800,\"imagen\":\"https://images.unsplash.com/photo-1559703248-dcaaec9fab78?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Cono Chocolate Suizo artesanal\",\"disponible\":true},{\"id\":3,\"nombre\":\"Copa Frutos Rojos\",\"categoria\":\"Especialidades\",\"precio\":5200,\"imagen\":\"https://es.hellorecipes.net/thumb/768/helado-de-frutos-rojos-saludable.webp\",\"descripcion\":\"Copa Frutos Rojos artesanal\",\"disponible\":true},{\"id\":4,\"nombre\":\"Banana Split\",\"categoria\":\"Especialidades\",\"precio\":6500,\"imagen\":\"https://thumbs.dreamstime.com/b/banana-split-sundae-dessert-umbrella-48261592.jpg\",\"descripcion\":\"Banana Split artesanal\",\"disponible\":true},{\"id\":5,\"nombre\":\"Pote Familiar 1L\",\"categoria\":\"Para Llevar\",\"precio\":12900,\"imagen\":\"https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Pote Familiar 1L artesanal\",\"disponible\":true},{\"id\":6,\"nombre\":\"Cono Pistacho\",\"categoria\":\"Conos Clásicos\",\"precio\":4200,\"imagen\":\"https://thumbs.dreamstime.com/b/una-bola-de-helado-pistacho-en-un-cono-waffle-rodeada-pistachos-crujientes-sobre-superficie-verde-brillante-imagen-creada-con-420490286.jpg\",\"descripcion\":\"Cono Pistacho artesanal\",\"disponible\":true},{\"id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"categoria\":\"Para Llevar\",\"precio\":7900,\"imagen\":\"https://img.magnific.com/fotos-premium/tres-cucharadas-helado-chocolate-taza-marron_1077802-451766.jpg?semt=ais_hybrid&w=740&q=80\",\"descripcion\":\"Envase 500ml Chocolate artesanal\",\"disponible\":true}]"
+  },
+  {
+    "hora": "2026-11-26T23:59:53-03:00",
+    "metodo": "GET",
+    "ruta": "/orders/PED-000001",
+    "estado": 200,
+    "cid": "30eb6177-e866-4087-b446-0df6562d4aab",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"id\":\"PED-000001\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":1,\"subtotal\":3500}],\"total\":3500,\"creado\":\"2026-11-27T02:59:37.950000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T02:59:37.950000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}"
+  },
+  {
+    "hora": "2026-11-26T23:59:55-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "eb54c269-8e41-4389-a5cc-9ac11a63f88d",
+    "cuerpo_solicitud": "{\"query\":\"query($pagina: Int, $porPagina: Int) {\\n  pedidos(pagina: $pagina, porPagina: $porPagina) { total pedidos { id estado total creado } }\\n}\",\"variables\":{\"pagina\":1,\"porPagina\":5}}",
+    "cuerpo_respuesta": "{\"data\":{\"pedidos\":{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PENDIENTE_PAGO\",\"total\":3500,\"creado\":\"2026-11-27T02:59:37.950000+00:00\"}]}}}\n"
+  },
+  {
+    "hora": "2026-11-26T23:59:57-03:00",
+    "metodo": "POST",
+    "ruta": "/graphql",
+    "estado": 200,
+    "cid": "cf94df3f-9bc0-42d0-a570-dea5d13cd46f",
+    "cuerpo_solicitud": "{\"query\":\"query($id: ID!) {\\n  resumenPedido(id: $id) {\\n    id estado total creado motivoAnulacion\\n    items { nombre cantidad subtotal producto { categoria disponible } }\\n    pagos { estado metodo monto }\\n    envio { direccion comuna provincia region }\\n  }\\n}\",\"variables\":{\"id\":\"PED-000001\"}}",
+    "cuerpo_respuesta": "{\"data\":{\"resumenPedido\":{\"id\":\"PED-000001\",\"estado\":\"PENDIENTE_PAGO\",\"total\":3500,\"creado\":\"2026-11-27T02:59:37.950000+00:00\",\"motivoAnulacion\":null,\"items\":[{\"nombre\":\"Cono Vainilla Crunch\",\"cantidad\":1,\"subtotal\":3500,\"producto\":{\"categoria\":\"Conos Clásicos\",\"disponible\":true}}],\"pagos\":[],\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"}}}}\n"
+  },
+  {
+    "hora": "2026-11-26T23:59:57-03:00",
+    "metodo": "GET",
+    "ruta": "/clients/me",
+    "estado": 200,
+    "cid": "41027022-c014-4a83-9f25-5704baf7580b",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"user_id\":\"CLI-ANA\",\"run\":\"11111111-1\",\"nombreCompleto\":\"Ana Pérez Soto\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"ana@correo.cl\",\"telefono\":\"+56 9 1234 5678\",\"email_verificado\":true,\"activo\":true}"
+  },
+  {
+    "hora": "2026-11-27T00:00:00-03:00",
+    "metodo": "GET",
+    "ruta": "/products",
+    "estado": 200,
+    "cid": "eca5b0db-ec37-4c0b-9785-ed2a5cc62ec5",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"categoria\":\"Conos Clásicos\",\"precio\":3500,\"imagen\":\"https://static.vecteezy.com/system/resources/thumbnails/015/762/278/small/vanilla-ice-cream-scoop-in-a-waffle-cone-photo.jpg\",\"descripcion\":\"Cono Vainilla Crunch artesanal\",\"disponible\":true,\"stock\":49},{\"id\":2,\"nombre\":\"Cono Chocolate Suizo\",\"categoria\":\"Conos Clásicos\",\"precio\":3800,\"imagen\":\"https://images.unsplash.com/photo-1559703248-dcaaec9fab78?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Cono Chocolate Suizo artesanal\",\"disponible\":true,\"stock\":50},{\"id\":3,\"nombre\":\"Copa Frutos Rojos\",\"categoria\":\"Especialidades\",\"precio\":5200,\"imagen\":\"https://es.hellorecipes.net/thumb/768/helado-de-frutos-rojos-saludable.webp\",\"descripcion\":\"Copa Frutos Rojos artesanal\",\"disponible\":true,\"stock\":50},{\"id\":4,\"nombre\":\"Banana Split\",\"categoria\":\"Especialidades\",\"precio\":6500,\"imagen\":\"https://thumbs.dreamstime.com/b/banana-split-sundae-dessert-umbrella-48261592.jpg\",\"descripcion\":\"Banana Split artesanal\",\"disponible\":true,\"stock\":50},{\"id\":5,\"nombre\":\"Pote Familiar 1L\",\"categoria\":\"Para Llevar\",\"precio\":12900,\"imagen\":\"https://images.unsplash.com/photo-1501443762994-82bd5dace89a?ixlib=rb-4.0.3&auto=format&fit=crop&w=500&q=60\",\"descripcion\":\"Pote Familiar 1L artesanal\",\"disponible\":true,\"stock\":50},{\"id\":6,\"nombre\":\"Cono Pistacho\",\"categoria\":\"Conos Clásicos\",\"precio\":4200,\"imagen\":\"https://thumbs.dreamstime.com/b/una-bola-de-helado-pistacho-en-un-cono-waffle-rodeada-pistachos-crujientes-sobre-superficie-verde-brillante-imagen-creada-con-420490286.jpg\",\"descripcion\":\"Cono Pistacho artesanal\",\"disponible\":true,\"stock\":50},{\"id\":7,\"nombre\":\"Envase 500ml Chocolate\",\"categoria\":\"Para Llevar\",\"precio\":7900,\"imagen\":\"https://img.magnific.com/fotos-premium/tres-cucharadas-helado-chocolate-taza-marron_1077802-451766.jpg?semt=ais_hybrid&w=740&q=80\",\"descripcion\":\"Envase 500ml Chocolate artesanal\",\"disponible\":true,\"stock\":50}]"
+  },
+  {
+    "hora": "2026-11-27T00:00:02-03:00",
+    "metodo": "GET",
+    "ruta": "/clients?skip=0&limit=10",
+    "estado": 200,
+    "cid": "85948c5b-8f99-435e-8b32-f6dab603e2d7",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"CLI-ANA\",\"run\":\"11111111-1\",\"nombreCompleto\":\"Ana Pérez Soto\",\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"ana@correo.cl\",\"telefono\":\"+56 9 1234 5678\",\"email_verificado\":true,\"activo\":true},{\"user_id\":\"CLI-PEDRO\",\"run\":\"22222222-2\",\"nombreCompleto\":\"Pedro González Rojas\",\"direccion\":\"Los Pinos 456\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\",\"fechaNacimiento\":\"1995-05-10\",\"sexo\":\"Prefiero no decirlo\",\"correo\":\"pedro@correo.cl\",\"telefono\":\"+56 9 1234 5678\",\"email_verificado\":true,\"activo\":true}]"
+  },
+  {
+    "hora": "2026-11-27T00:00:02-03:00",
+    "metodo": "GET",
+    "ruta": "/admin/users",
+    "estado": 200,
+    "cid": "bfc78e85-f3c3-4baa-92cc-2954be253cd7",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "[{\"user_id\":\"USR-ADMIN\",\"email\":\"admin@frionatural.cl\",\"roles\":[\"admin\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-ANA\",\"email\":\"ana@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-CAJERO\",\"email\":\"cajero@frionatural.cl\",\"roles\":[\"cajero\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DESPACHO\",\"email\":\"despacho@frionatural.cl\",\"roles\":[\"despacho\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"USR-DUENO\",\"email\":\"dueno@frionatural.cl\",\"roles\":[\"dueno\"],\"activo\":true,\"email_verificado\":true},{\"user_id\":\"CLI-PEDRO\",\"email\":\"pedro@correo.cl\",\"roles\":[\"cliente\"],\"activo\":true,\"email_verificado\":true}]"
+  },
+  {
+    "hora": "2026-11-27T00:00:04-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "5e327978-584f-4027-9c32-851508d506b3",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":1,\"subtotal\":3500}],\"total\":3500,\"creado\":\"2026-11-27T02:59:37.950000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T02:59:37.950000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"envio\":{\"direccion\":\"Av. Pajaritos 1234\",\"comuna\":\"Maipú\",\"provincia\":\"Santiago\",\"region\":\"Metropolitana\"},\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-27T00:00:04-03:00",
+    "metodo": "GET",
+    "ruta": "/dispatch/events",
+    "estado": 200,
+    "cid": "5d511591-ffcd-468c-9575-b80f035470bc",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "(flujo SSE)"
+  },
+  {
+    "hora": "2026-11-27T00:00:07-03:00",
+    "metodo": "GET",
+    "ruta": "/orders?limit=100",
+    "estado": 200,
+    "cid": "c084945e-a4d1-4d5f-a4c6-667ad1a9ea9a",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"total\":1,\"pedidos\":[{\"id\":\"PED-000001\",\"estado\":\"PENDIENTE_PAGO\",\"items\":[{\"product_id\":1,\"nombre\":\"Cono Vainilla Crunch\",\"precio_unitario\":3500,\"cantidad\":1,\"subtotal\":3500}],\"total\":3500,\"creado\":\"2026-11-27T02:59:37.950000+00:00\",\"historial\":[{\"estado\":\"PENDIENTE_PAGO\",\"fecha\":\"2026-11-27T02:59:37.950000+00:00\",\"por\":\"CLI-ANA\"}],\"motivo_anulacion\":null,\"user_id\":\"CLI-ANA\"}]}"
+  },
+  {
+    "hora": "2026-11-27T00:00:10-03:00",
+    "metodo": "GET",
+    "ruta": "/reports/sales?desde=2026-11-01&hasta=2026-11-27",
+    "estado": 200,
+    "cid": "badfa235-cea2-4fe6-93f9-af374a8f3089",
+    "cuerpo_solicitud": null,
+    "cuerpo_respuesta": "{\"desde\":\"2026-11-01\",\"hasta\":\"2026-11-27\",\"total_ventas\":0,\"cantidad_pedidos\":0,\"por_producto\":[],\"actualizado_hasta_seq\":1,\"retraso_aceptado_s\":5}"
+  }
+]

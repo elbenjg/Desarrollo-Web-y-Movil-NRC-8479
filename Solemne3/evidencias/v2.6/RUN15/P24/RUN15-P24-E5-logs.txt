@@ -1,0 +1,40 @@
+2026-11-28 17:55:34,288 auth cid=bbb63e9c-7ba8-407d-9490-07ed99b023d1 POST /introspect -> 200 (3.7 ms)
+2026-11-28 17:55:34,288 auth cid=bbb63e9c-7ba8-407d-9490-07ed99b023d1 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,289 auth cid=870a5e9c-8409-4694-9e49-d5d082372884 POST /introspect -> 200 (2.2 ms)
+2026-11-28 17:55:34,289 auth cid=870a5e9c-8409-4694-9e49-d5d082372884 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,290 gateway cid=bbb63e9c-7ba8-407d-9490-07ed99b023d1 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,290 gateway cid=bbb63e9c-7ba8-407d-9490-07ed99b023d1 S13 permitido (admin), enrutado a clients GET /clients
+2026-11-28 17:55:34,291 gateway cid=870a5e9c-8409-4694-9e49-d5d082372884 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,291 gateway cid=870a5e9c-8409-4694-9e49-d5d082372884 S29 permitido (admin), enrutado a auth GET /users
+2026-11-28 17:55:34,293 clients cid=bbb63e9c-7ba8-407d-9490-07ed99b023d1 GET /clients -> 200 (2.3 ms)
+2026-11-28 17:55:34,294 auth cid=870a5e9c-8409-4694-9e49-d5d082372884 GET /users -> 200 (2.0 ms)
+2026-11-28 17:55:34,295 gateway cid=870a5e9c-8409-4694-9e49-d5d082372884 GET /api/v1/admin/users -> 200 (12.0 ms)
+2026-11-28 17:55:34,295 gateway cid=bbb63e9c-7ba8-407d-9490-07ed99b023d1 GET /api/v1/clients -> 200 (12.1 ms)
+2026-11-28 17:55:34,444 auth cid=9cb2532b-a1dc-4d09-a7a6-4fcd209224d1 POST /introspect -> 200 (2.1 ms)
+2026-11-28 17:55:34,444 auth cid=9cb2532b-a1dc-4d09-a7a6-4fcd209224d1 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,445 gateway cid=9cb2532b-a1dc-4d09-a7a6-4fcd209224d1 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,445 gateway cid=9cb2532b-a1dc-4d09-a7a6-4fcd209224d1 S15 permitido (admin), enrutado a clients PUT /clients/CLI-PEDRO
+2026-11-28 17:55:34,449 clients cid=9cb2532b-a1dc-4d09-a7a6-4fcd209224d1 PUT /clients/CLI-PEDRO -> 200 (3.1 ms)
+2026-11-28 17:55:34,450 gateway cid=9cb2532b-a1dc-4d09-a7a6-4fcd209224d1 PUT /api/v1/clients/CLI-PEDRO -> 200 (9.9 ms)
+2026-11-28 17:55:34,456 auth cid=1557fc7c-6598-4c28-93fc-153105e61a8c POST /introspect -> 200 (2.2 ms)
+2026-11-28 17:55:34,456 auth cid=1557fc7c-6598-4c28-93fc-153105e61a8c introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,457 gateway cid=1557fc7c-6598-4c28-93fc-153105e61a8c Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,458 gateway cid=1557fc7c-6598-4c28-93fc-153105e61a8c S13 permitido (admin), enrutado a clients GET /clients
+2026-11-28 17:55:34,461 clients cid=1557fc7c-6598-4c28-93fc-153105e61a8c GET /clients -> 200 (2.0 ms)
+2026-11-28 17:55:34,462 gateway cid=1557fc7c-6598-4c28-93fc-153105e61a8c GET /api/v1/clients -> 200 (8.7 ms)
+2026-11-28 17:55:34,540 auth cid=050a28b9-0c79-4f5c-99e7-d4cad84a902a POST /introspect -> 200 (2.0 ms)
+2026-11-28 17:55:34,540 auth cid=050a28b9-0c79-4f5c-99e7-d4cad84a902a introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,541 gateway cid=050a28b9-0c79-4f5c-99e7-d4cad84a902a Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,541 gateway cid=050a28b9-0c79-4f5c-99e7-d4cad84a902a S16 permitido (admin), enrutado a clients DELETE /clients/CLI-PEDRO
+2026-11-28 17:55:34,548 auth cid=050a28b9-0c79-4f5c-99e7-d4cad84a902a POST /internal/users/CLI-PEDRO/disable -> 200 (2.0 ms)
+2026-11-28 17:55:34,549 clients cid=050a28b9-0c79-4f5c-99e7-d4cad84a902a DELETE /clients/CLI-PEDRO -> 204 (7.2 ms)
+2026-11-28 17:55:34,550 gateway cid=050a28b9-0c79-4f5c-99e7-d4cad84a902a DELETE /api/v1/clients/CLI-PEDRO -> 204 (14.0 ms)
+2026-11-28 17:55:34,556 auth cid=7159a939-d8fc-4164-9b0e-6b25c04504b1 POST /introspect -> 200 (1.9 ms)
+2026-11-28 17:55:34,556 auth cid=7159a939-d8fc-4164-9b0e-6b25c04504b1 introspect: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,557 gateway cid=7159a939-d8fc-4164-9b0e-6b25c04504b1 Auth Service: token válido, user_id=USR-ADMIN roles=admin
+2026-11-28 17:55:34,557 gateway cid=7159a939-d8fc-4164-9b0e-6b25c04504b1 S13 permitido (admin), enrutado a clients GET /clients
+2026-11-28 17:55:34,560 clients cid=7159a939-d8fc-4164-9b0e-6b25c04504b1 GET /clients -> 200 (2.1 ms)
+2026-11-28 17:55:34,561 gateway cid=7159a939-d8fc-4164-9b0e-6b25c04504b1 GET /api/v1/clients -> 200 (8.2 ms)
+2026-11-28 17:55:35,176 gateway cid=e20f2fa6-2f72-443d-85d9-1c6c335f8b10 S07 permitido (anonimo), enrutado a auth POST /login
+2026-11-28 17:55:35,213 auth cid=e20f2fa6-2f72-443d-85d9-1c6c335f8b10 POST /login -> 403 (35.5 ms)
+2026-11-28 17:55:35,215 gateway cid=e20f2fa6-2f72-443d-85d9-1c6c335f8b10 POST /api/v1/auth/login -> 403 (39.0 ms)

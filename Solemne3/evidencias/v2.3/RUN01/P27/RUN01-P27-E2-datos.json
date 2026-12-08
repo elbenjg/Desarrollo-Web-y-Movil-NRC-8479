@@ -1,0 +1,20 @@
+{
+  "estado": "EN_PREPARACION",
+  "historial": [
+    {
+      "estado": "PENDIENTE_PAGO",
+      "fecha": "2026-11-27 02:35:54.353000+00:00",
+      "por": "CLI-ANA"
+    },
+    {
+      "estado": "PAGADO",
+      "fecha": "2026-11-27 02:35:55.086000+00:00",
+      "por": "payments"
+    },
+    {
+      "estado": "EN_PREPARACION",
+      "fecha": "2026-11-27 02:35:56.012000+00:00",
+      "por": "USR-DESPACHO"
+    }
+  ]
+}

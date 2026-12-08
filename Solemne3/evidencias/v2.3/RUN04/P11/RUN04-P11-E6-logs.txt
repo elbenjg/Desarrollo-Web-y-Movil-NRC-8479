@@ -1,0 +1,23 @@
+2026-11-27 02:39:18,045 auth cid=4268bc3c-1ca7-4f64-adff-96421e06810a POST /introspect -> 200 (2.6 ms)
+2026-11-27 02:39:18,045 auth cid=4268bc3c-1ca7-4f64-adff-96421e06810a introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:39:18,046 gateway cid=4268bc3c-1ca7-4f64-adff-96421e06810a Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:39:18,046 gateway cid=4268bc3c-1ca7-4f64-adff-96421e06810a S20 permitido (sesion), enrutado a orders GET /orders/PED-000001
+2026-11-27 02:39:18,049 orders cid=4268bc3c-1ca7-4f64-adff-96421e06810a GET /orders/PED-000001 -> 200 (1.9 ms)
+2026-11-27 02:39:18,051 gateway cid=4268bc3c-1ca7-4f64-adff-96421e06810a GET /api/v1/orders/PED-000001 -> 200 (10.1 ms)
+2026-11-27 02:39:18,154 auth cid=859d49df-76a0-4623-a2ed-2df729889e43 POST /introspect -> 200 (2.4 ms)
+2026-11-27 02:39:18,154 auth cid=859d49df-76a0-4623-a2ed-2df729889e43 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:39:18,156 gateway cid=859d49df-76a0-4623-a2ed-2df729889e43 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:39:18,156 gateway cid=859d49df-76a0-4623-a2ed-2df729889e43 S26 permitido (cliente), enrutado a payments POST /payments
+2026-11-27 02:39:18,183 orders cid=859d49df-76a0-4623-a2ed-2df729889e43 GET /orders/PED-000001 -> 200 (2.1 ms)
+2026-11-27 02:39:18,191 payments cid=859d49df-76a0-4623-a2ed-2df729889e43 POST /payments -> 201 (17.0 ms)
+2026-11-27 02:39:18,192 gateway cid=859d49df-76a0-4623-a2ed-2df729889e43 POST /api/v1/payments -> 201 (42.2 ms)
+2026-11-27 02:39:19,158 gateway cid=aux-run04-p11-e1282c79 S28 permitido (anonimo), enrutado a payments POST /webhook
+2026-11-27 02:39:19,168 orders cid=aux-run04-p11-e1282c79 POST /internal/orders/PED-000001/paid -> 200 (4.1 ms)
+2026-11-27 02:39:19,170 payments cid=aux-run04-p11-e1282c79 POST /webhook -> 200 (10.6 ms)
+2026-11-27 02:39:19,172 gateway cid=aux-run04-p11-e1282c79 POST /api/v1/payments/webhook -> 200 (13.6 ms)
+2026-11-27 02:39:20,209 auth cid=3f6bfb90-8c69-4891-8446-2573f10fed66 POST /introspect -> 200 (1.8 ms)
+2026-11-27 02:39:20,209 auth cid=3f6bfb90-8c69-4891-8446-2573f10fed66 introspect: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:39:20,210 gateway cid=3f6bfb90-8c69-4891-8446-2573f10fed66 Auth Service: token válido, user_id=CLI-ANA roles=cliente
+2026-11-27 02:39:20,210 gateway cid=3f6bfb90-8c69-4891-8446-2573f10fed66 S27 permitido (sesion), enrutado a payments GET /payments/PAG-FE4707F44D
+2026-11-27 02:39:20,213 payments cid=3f6bfb90-8c69-4891-8446-2573f10fed66 GET /payments/PAG-FE4707F44D -> 200 (1.8 ms)
+2026-11-27 02:39:20,214 gateway cid=3f6bfb90-8c69-4891-8446-2573f10fed66 GET /api/v1/payments/PAG-FE4707F44D -> 200 (8.7 ms)
